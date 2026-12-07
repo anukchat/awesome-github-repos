@@ -8,44 +8,44 @@
 
 | Repository | Stars | Language | Updated | Description |
 | :--- | ---: | :--- | :--- | :--- |
-| [**ollama/ollama**](https://github.com/ollama/ollama) | ⭐ 189k | Go | 2026-12-04 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma a... |
-| [**ggml-org/llama.cpp**](https://github.com/ggml-org/llama.cpp) | ⭐ 137k | C++ | 2026-12-04 | LLM inference in C/C++ |
+| [**ollama/ollama**](https://github.com/ollama/ollama) | ⭐ 189k | Go | 2026-12-07 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma a... |
+| [**ggml-org/llama.cpp**](https://github.com/ggml-org/llama.cpp) | ⭐ 138k | C++ | 2026-12-07 | LLM inference in C/C++ |
 | [**deepseek-ai/DeepSeek-V3**](https://github.com/deepseek-ai/DeepSeek-V3) | ⭐ 105k | Python | 2025-08-28 | Official repository for DeepSeek-V3, a strong Mixture-of-Experts (MoE) large language... |
-| [**unslothai/unsloth**](https://github.com/unslothai/unsloth) | ⭐ 81k | Python | 2026-12-04 | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepS... |
+| [**unslothai/unsloth**](https://github.com/unslothai/unsloth) | ⭐ 82k | Python | 2026-12-07 | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepS... |
 | [**karpathy/nanoGPT**](https://github.com/karpathy/nanoGPT) | ⭐ 65k | Python | 2025-11-12 | The simplest, fastest repository for training/finetuning medium-sized GPTs. |
-| [**shiyu-coder/Kronos**](https://github.com/shiyu-coder/Kronos) | ⭐ 48k | Python | 2026-04-13 | Kronos: A Foundation Model for the Language of Financial Markets |
-| [**lyogavin/airllm**](https://github.com/lyogavin/airllm) | ⭐ 44k | Jupyter Notebook | 2026-12-04 | AirLLM 2.8T LLM inference with single 4GB GPU |
+| [**shiyu-coder/Kronos**](https://github.com/shiyu-coder/Kronos) | ⭐ 49k | Python | 2026-04-13 | Kronos: A Foundation Model for the Language of Financial Markets |
+| [**lyogavin/airllm**](https://github.com/lyogavin/airllm) | ⭐ 44k | Jupyter Notebook | 2026-12-07 | AirLLM 2.8T LLM inference with single 4GB GPU |
 | [**microsoft/BitNet**](https://github.com/microsoft/BitNet) | ⭐ 43k | C++ | 2026-07-27 | Official inference framework for 1-bit LLMs |
 | [**SillyTavern/SillyTavern**](https://github.com/SillyTavern/SillyTavern) | ⭐ 36k | JavaScript | 2026-11-22 | LLM Frontend for Power Users. |
 | [**tatsu-lab/stanford_alpaca**](https://github.com/tatsu-lab/stanford_alpaca) | ⭐ 30k | Python | 2024-07-17 | Code and documentation to train Stanford's Alpaca models, and generate the data. |
 | [**QwenLM/Qwen3**](https://github.com/QwenLM/Qwen3) | ⭐ 28k | Python | 2026-01-09 | Qwen3 is the large language model series developed by Qwen team, Alibaba Cloud. |
 | [**karpathy/minGPT**](https://github.com/karpathy/minGPT) | ⭐ 25k | Python | 2024-08-15 | A minimal PyTorch re-implementation of the OpenAI GPT (Generative Pretrained Transfor... |
-| [**dyad-sh/dyad**](https://github.com/dyad-sh/dyad) | ⭐ 23k | TypeScript | 2026-12-03 | Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alte... |
+| [**dyad-sh/dyad**](https://github.com/dyad-sh/dyad) | ⭐ 23k | TypeScript | 2026-12-05 | Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alte... |
 | [**kvcache-ai/ktransformers**](https://github.com/kvcache-ai/ktransformers) | ⭐ 20k | Python | 2026-11-26 | A Flexible Framework for Experiencing Heterogeneous LLM Inference/Fine-tune Optimizat... |
 | [**meta-llama/llama-cookbook**](https://github.com/meta-llama/llama-cookbook) | ⭐ 19k | Jupyter Notebook | 2026-05-19 | Welcome to the Llama Cookbook! This is your go to guide for Building with Llama: Gett... |
 | [**QwenLM/Qwen3-Coder**](https://github.com/QwenLM/Qwen3-Coder) | ⭐ 17k | Python | 2026-03-24 | Qwen3-Coder is the code version of Qwen3, the large language model series developed b... |
 | [**GeeeekExplorer/nano-vllm**](https://github.com/GeeeekExplorer/nano-vllm) | ⭐ 17k | Python | 2026-04-26 | Nano vLLM |
-| [**NVIDIA/TensorRT-LLM**](https://github.com/NVIDIA/TensorRT-LLM) | ⭐ 15k | Python | 2026-12-04 | TensorRT LLM provides users with an easy-to-use Python API to define Large Language M... |
+| [**NVIDIA/TensorRT-LLM**](https://github.com/NVIDIA/TensorRT-LLM) | ⭐ 15k | Python | 2026-12-07 | TensorRT LLM provides users with an easy-to-use Python API to define Large Language M... |
 | [**Lightning-AI/litgpt**](https://github.com/Lightning-AI/litgpt) | ⭐ 14k | Python | 2026-12-03 | 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale. |
 | [**sapientinc/HRM**](https://github.com/sapientinc/HRM) | ⭐ 13k | Python | 2026-03-31 | Hierarchical Reasoning Model Official Release |
 | [**PKU-YuanGroup/Open-Sora-Plan**](https://github.com/PKU-YuanGroup/Open-Sora-Plan) | ⭐ 12k | Python | 2026-11-18 | This project aim to reproduce Sora (Open AI T2V model), we wish the open source commu... |
 | [**MoonshotAI/Kimi-K2**](https://github.com/MoonshotAI/Kimi-K2) | ⭐ 11k | — | 2026-01-21 | Kimi K2 is the large language model series developed by Moonshot AI team |
-| [**oumi-ai/oumi**](https://github.com/oumi-ai/oumi) | ⭐ 9.4k | Python | 2026-12-04 | Easily fine-tune (SFT/RL), evaluate, and deploy Qwen, Gemma, or any open agentic LLM/... |
+| [**oumi-ai/oumi**](https://github.com/oumi-ai/oumi) | ⭐ 9.4k | Python | 2026-12-05 | Easily fine-tune (SFT/RL), evaluate, and deploy Qwen, Gemma, or any open agentic LLM/... |
 | [**bytedance/Dolphin**](https://github.com/bytedance/Dolphin) | ⭐ 9.1k | Python | 2026-03-25 | The official repo for “Dolphin: Document Image Parsing via Heterogeneous Anchor Promp... |
 | [**togethercomputer/OpenChatKit**](https://github.com/togethercomputer/OpenChatKit) | ⭐ 9k | Python | 2024-04-09 | Open-source toolkit and base models for building specialized and general-purpose chat... |
 | [**markqvist/Reticulum**](https://github.com/markqvist/Reticulum) | ⭐ 7.8k | Python | 2026-12-02 | The cryptography-based networking stack for building unstoppable networks with LoRa,... |
-| [**The-Vibe-Company/megaparse**](https://github.com/The-Vibe-Company/megaparse) | ⭐ 7.4k | Python | 2026-10-15 | File Parser optimised for LLM Ingestion with no loss 🧠 Parse PDFs, Docx, PPTx in a f... |
 | [**LargeWorldModel/LWM**](https://github.com/LargeWorldModel/LWM) | ⭐ 7.4k | Python | 2024-10-19 | Large World Model -- Modeling Text and Video with Millions Context |
+| [**The-Vibe-Company/megaparse**](https://github.com/The-Vibe-Company/megaparse) | ⭐ 7.4k | Python | 2026-10-15 | File Parser optimised for LLM Ingestion with no loss 🧠 Parse PDFs, Docx, PPTx in a f... |
 | [**antvis/Infographic**](https://github.com/antvis/Infographic) | ⭐ 7.2k | TypeScript | 2026-12-02 | 🦋 An Infographic Generation and Rendering Framework, bring words to life with AI! |
 | [**Eigenwise/atomic-agents**](https://github.com/Eigenwise/atomic-agents) | ⭐ 6.4k | Python | 2026-11-22 | Building AI agents, atomically |
-| [**pytorch/torchtitan**](https://github.com/pytorch/torchtitan) | ⭐ 6.1k | Python | 2026-12-04 | A PyTorch native platform for training generative AI models |
+| [**pytorch/torchtitan**](https://github.com/pytorch/torchtitan) | ⭐ 6.1k | Python | 2026-12-07 | A PyTorch native platform for training generative AI models |
 | [**ML-GSAI/LLaDA**](https://github.com/ML-GSAI/LLaDA) | ⭐ 4k | Python | 2026-07-15 | Official PyTorch implementation for &quot;Large Language Diffusion Models&quot; |
 | [**huggingface/smollm**](https://github.com/huggingface/smollm) | ⭐ 4k | Python | 2026-10-06 | Everything about the SmolLM and SmolVLM family of models |
-| [**pytorch/ao**](https://github.com/pytorch/ao) | ⭐ 3k | Python | 2026-12-02 | PyTorch native quantization for training and inference |
+| [**pytorch/ao**](https://github.com/pytorch/ao) | ⭐ 3k | Python | 2026-12-06 | PyTorch native quantization for training and inference |
 | [**ashishpatel26/LLM-Finetuning**](https://github.com/ashishpatel26/LLM-Finetuning) | ⭐ 3k | Jupyter Notebook | 2025-08-01 | LLM Finetuning with peft |
 | [**MarkPDFdown/markpdfdown**](https://github.com/MarkPDFdown/markpdfdown) | ⭐ 2.3k | Python | 2026-09-23 | A high-quality PDF to Markdown tool based on large language model visual recognition.... |
-| [**deepseek-ai/ESFT**](https://github.com/deepseek-ai/ESFT) | ⭐ 758 | Python | 2025-05-22 | Expert Specialized Fine-Tuning |
-| [**composio-community/open-dot**](https://github.com/composio-community/open-dot) | ⭐ 738 | TypeScript | 2026-09-30 | Open-source personal AI agents that work on their own, on their own computers. Mac ap... |
+| [**deepseek-ai/ESFT**](https://github.com/deepseek-ai/ESFT) | ⭐ 759 | Python | 2025-05-22 | Expert Specialized Fine-Tuning |
+| [**composio-community/open-dot**](https://github.com/composio-community/open-dot) | ⭐ 740 | TypeScript | 2026-09-30 | Open-source personal AI agents that work on their own, on their own computers. Mac ap... |
 | [**huggingface/huggingface-llama-recipes**](https://github.com/huggingface/huggingface-llama-recipes) | ⭐ 714 | Jupyter Notebook | 2026-08-24 | Fine-tuning, quantization, and inference recipes for Llama models using Hugging Face. |
 | [**Nutlope/gloss**](https://github.com/Nutlope/gloss) | ⭐ 340 | TypeScript | 2026-10-29 | A reader that writes answers in the margin. Select any line, ask, and an open model o... |
 | [**dvgodoy/LLM-visuals**](https://github.com/dvgodoy/LLM-visuals) | ⭐ 26 | — | 2025-02-18 | Over 60 figures and diagrams of LLMs, quantization, low-rank adapters (LoRA), and cha... |
@@ -56,19 +56,19 @@
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/151674099?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/ollama/ollama">ollama/ollama</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</em><br/><small><code>Go</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-04</small><br/><small>🏷️ <code>deepseek</code> <code>gemma</code> <code>glm</code> <code>go</code> <code>golang</code> <code>gpt-oss</code></small><br/><br/>
+<em>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</em><br/><small><code>Go</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-07</small><br/><small>🏷️ <code>deepseek</code> <code>gemma</code> <code>glm</code> <code>go</code> <code>golang</code> <code>gpt-oss</code></small><br/><br/>
 <span>
-<a href="https://github.com/ollama/ollama/stargazers"><img src="https://img.shields.io/github/stars/ollama/ollama?style=flat-square&labelColor=343b41" alt="Stars: 189094"></a>
-<a href="https://github.com/ollama/ollama/network/members"><img src="https://img.shields.io/github/forks/ollama/ollama?style=flat-square&labelColor=343b41" alt="Forks: 19384"></a>
+<a href="https://github.com/ollama/ollama/stargazers"><img src="https://img.shields.io/github/stars/ollama/ollama?style=flat-square&labelColor=343b41" alt="Stars: 189411"></a>
+<a href="https://github.com/ollama/ollama/network/members"><img src="https://img.shields.io/github/forks/ollama/ollama?style=flat-square&labelColor=343b41" alt="Forks: 19444"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/134263123?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/ggml-org/llama.cpp">ggml-org/llama.cpp</a> 🔥🔥🔥</strong> <br/><br/>
-<em>LLM inference in C/C++</em><br/><small><code>C++</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-04</small><br/><small>🏷️ <code>ggml</code></small><br/><br/>
+<em>LLM inference in C/C++</em><br/><small><code>C++</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-07</small><br/><small>🏷️ <code>ggml</code></small><br/><br/>
 <span>
-<a href="https://github.com/ggml-org/llama.cpp/stargazers"><img src="https://img.shields.io/github/stars/ggml-org/llama.cpp?style=flat-square&labelColor=343b41" alt="Stars: 137243"></a>
-<a href="https://github.com/ggml-org/llama.cpp/network/members"><img src="https://img.shields.io/github/forks/ggml-org/llama.cpp?style=flat-square&labelColor=343b41" alt="Forks: 26510"></a>
+<a href="https://github.com/ggml-org/llama.cpp/stargazers"><img src="https://img.shields.io/github/stars/ggml-org/llama.cpp?style=flat-square&labelColor=343b41" alt="Stars: 137979"></a>
+<a href="https://github.com/ggml-org/llama.cpp/network/members"><img src="https://img.shields.io/github/forks/ggml-org/llama.cpp?style=flat-square&labelColor=343b41" alt="Forks: 26747"></a>
 </span>
 </div><br/>
 
@@ -76,17 +76,17 @@
 <img src="https://avatars.githubusercontent.com/u/148330874?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/deepseek-ai/DeepSeek-V3">deepseek-ai/DeepSeek-V3</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Official repository for DeepSeek-V3, a strong Mixture-of-Experts (MoE) large language model.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2025-08-28</small><br/><br/>
 <span>
-<a href="https://github.com/deepseek-ai/DeepSeek-V3/stargazers"><img src="https://img.shields.io/github/stars/deepseek-ai/DeepSeek-V3?style=flat-square&labelColor=343b41" alt="Stars: 104967"></a>
-<a href="https://github.com/deepseek-ai/DeepSeek-V3/network/members"><img src="https://img.shields.io/github/forks/deepseek-ai/DeepSeek-V3?style=flat-square&labelColor=343b41" alt="Forks: 16741"></a>
+<a href="https://github.com/deepseek-ai/DeepSeek-V3/stargazers"><img src="https://img.shields.io/github/stars/deepseek-ai/DeepSeek-V3?style=flat-square&labelColor=343b41" alt="Stars: 104981"></a>
+<a href="https://github.com/deepseek-ai/DeepSeek-V3/network/members"><img src="https://img.shields.io/github/forks/deepseek-ai/DeepSeek-V3?style=flat-square&labelColor=343b41" alt="Forks: 16740"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/150920049?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/unslothai/unsloth">unslothai/unsloth</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-04</small><br/><small>🏷️ <code>agent</code> <code>ai</code> <code>chatgpt</code> <code>deepseek</code> <code>fine-tuning</code> <code>gemma</code></small><br/><br/>
+<em>Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-07</small><br/><small>🏷️ <code>agent</code> <code>ai</code> <code>chatgpt</code> <code>deepseek</code> <code>fine-tuning</code> <code>gemma</code></small><br/><br/>
 <span>
-<a href="https://github.com/unslothai/unsloth/stargazers"><img src="https://img.shields.io/github/stars/unslothai/unsloth?style=flat-square&labelColor=343b41" alt="Stars: 80789"></a>
-<a href="https://github.com/unslothai/unsloth/network/members"><img src="https://img.shields.io/github/forks/unslothai/unsloth?style=flat-square&labelColor=343b41" alt="Forks: 7569"></a>
+<a href="https://github.com/unslothai/unsloth/stargazers"><img src="https://img.shields.io/github/stars/unslothai/unsloth?style=flat-square&labelColor=343b41" alt="Stars: 81790"></a>
+<a href="https://github.com/unslothai/unsloth/network/members"><img src="https://img.shields.io/github/forks/unslothai/unsloth?style=flat-square&labelColor=343b41" alt="Forks: 7769"></a>
 </span>
 </div><br/>
 
@@ -94,8 +94,8 @@
 <img src="https://avatars.githubusercontent.com/u/241138?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/karpathy/nanoGPT">karpathy/nanoGPT</a> 🔥🔥🔥</strong> <br/><br/>
 <em>The simplest, fastest repository for training/finetuning medium-sized GPTs.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2025-11-12</small><br/><br/>
 <span>
-<a href="https://github.com/karpathy/nanoGPT/stargazers"><img src="https://img.shields.io/github/stars/karpathy/nanoGPT?style=flat-square&labelColor=343b41" alt="Stars: 65335"></a>
-<a href="https://github.com/karpathy/nanoGPT/network/members"><img src="https://img.shields.io/github/forks/karpathy/nanoGPT?style=flat-square&labelColor=343b41" alt="Forks: 11233"></a>
+<a href="https://github.com/karpathy/nanoGPT/stargazers"><img src="https://img.shields.io/github/stars/karpathy/nanoGPT?style=flat-square&labelColor=343b41" alt="Stars: 65405"></a>
+<a href="https://github.com/karpathy/nanoGPT/network/members"><img src="https://img.shields.io/github/forks/karpathy/nanoGPT?style=flat-square&labelColor=343b41" alt="Forks: 11245"></a>
 </span>
 </div><br/>
 
@@ -103,17 +103,17 @@
 <img src="https://avatars.githubusercontent.com/u/65760973?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/shiyu-coder/Kronos">shiyu-coder/Kronos</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Kronos: A Foundation Model for the Language of Financial Markets</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-04-13</small><br/><br/>
 <span>
-<a href="https://github.com/shiyu-coder/Kronos/stargazers"><img src="https://img.shields.io/github/stars/shiyu-coder/Kronos?style=flat-square&labelColor=343b41" alt="Stars: 48468"></a>
-<a href="https://github.com/shiyu-coder/Kronos/network/members"><img src="https://img.shields.io/github/forks/shiyu-coder/Kronos?style=flat-square&labelColor=343b41" alt="Forks: 8024"></a>
+<a href="https://github.com/shiyu-coder/Kronos/stargazers"><img src="https://img.shields.io/github/stars/shiyu-coder/Kronos?style=flat-square&labelColor=343b41" alt="Stars: 48518"></a>
+<a href="https://github.com/shiyu-coder/Kronos/network/members"><img src="https://img.shields.io/github/forks/shiyu-coder/Kronos?style=flat-square&labelColor=343b41" alt="Forks: 8036"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/1113905?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/lyogavin/airllm">lyogavin/airllm</a> 🔥🔥🔥</strong> <br/><br/>
-<em>AirLLM 2.8T LLM inference with single 4GB GPU</em><br/><small><code>Jupyter Notebook</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-04</small><br/><small>🏷️ <code>chinese-llm</code> <code>chinese-nlp</code> <code>finetune</code> <code>generative-ai</code> <code>instruct-gpt</code> <code>instruction-set</code></small><br/><br/>
+<em>AirLLM 2.8T LLM inference with single 4GB GPU</em><br/><small><code>Jupyter Notebook</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-07</small><br/><small>🏷️ <code>chinese-llm</code> <code>chinese-nlp</code> <code>finetune</code> <code>generative-ai</code> <code>instruct-gpt</code> <code>instruction-set</code></small><br/><br/>
 <span>
-<a href="https://github.com/lyogavin/airllm/stargazers"><img src="https://img.shields.io/github/stars/lyogavin/airllm?style=flat-square&labelColor=343b41" alt="Stars: 43919"></a>
-<a href="https://github.com/lyogavin/airllm/network/members"><img src="https://img.shields.io/github/forks/lyogavin/airllm?style=flat-square&labelColor=343b41" alt="Forks: 4557"></a>
+<a href="https://github.com/lyogavin/airllm/stargazers"><img src="https://img.shields.io/github/stars/lyogavin/airllm?style=flat-square&labelColor=343b41" alt="Stars: 44009"></a>
+<a href="https://github.com/lyogavin/airllm/network/members"><img src="https://img.shields.io/github/forks/lyogavin/airllm?style=flat-square&labelColor=343b41" alt="Forks: 4566"></a>
 </span>
 </div><br/>
 
@@ -121,8 +121,8 @@
 <img src="https://avatars.githubusercontent.com/u/6154722?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/microsoft/BitNet">microsoft/BitNet</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Official inference framework for 1-bit LLMs</em><br/><small><code>C++</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-07-27</small><br/><br/>
 <span>
-<a href="https://github.com/microsoft/BitNet/stargazers"><img src="https://img.shields.io/github/stars/microsoft/BitNet?style=flat-square&labelColor=343b41" alt="Stars: 42665"></a>
-<a href="https://github.com/microsoft/BitNet/network/members"><img src="https://img.shields.io/github/forks/microsoft/BitNet?style=flat-square&labelColor=343b41" alt="Forks: 4037"></a>
+<a href="https://github.com/microsoft/BitNet/stargazers"><img src="https://img.shields.io/github/stars/microsoft/BitNet?style=flat-square&labelColor=343b41" alt="Stars: 42724"></a>
+<a href="https://github.com/microsoft/BitNet/network/members"><img src="https://img.shields.io/github/forks/microsoft/BitNet?style=flat-square&labelColor=343b41" alt="Forks: 4044"></a>
 </span>
 </div><br/>
 
@@ -130,8 +130,8 @@
 <img src="https://avatars.githubusercontent.com/u/134869877?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/SillyTavern/SillyTavern">SillyTavern/SillyTavern</a> 🔥🔥🔥</strong> <br/><br/>
 <em>LLM Frontend for Power Users.</em><br/><small><code>JavaScript</code> &nbsp;•&nbsp; ⚖️ AGPL-3.0 &nbsp;•&nbsp; 🕒 Updated 2026-11-22</small><br/><small>🏷️ <code>ai</code> <code>chat</code> <code>llm</code></small><br/><br/>
 <span>
-<a href="https://github.com/SillyTavern/SillyTavern/stargazers"><img src="https://img.shields.io/github/stars/SillyTavern/SillyTavern?style=flat-square&labelColor=343b41" alt="Stars: 36380"></a>
-<a href="https://github.com/SillyTavern/SillyTavern/network/members"><img src="https://img.shields.io/github/forks/SillyTavern/SillyTavern?style=flat-square&labelColor=343b41" alt="Forks: 6812"></a>
+<a href="https://github.com/SillyTavern/SillyTavern/stargazers"><img src="https://img.shields.io/github/stars/SillyTavern/SillyTavern?style=flat-square&labelColor=343b41" alt="Stars: 36484"></a>
+<a href="https://github.com/SillyTavern/SillyTavern/network/members"><img src="https://img.shields.io/github/forks/SillyTavern/SillyTavern?style=flat-square&labelColor=343b41" alt="Forks: 6811"></a>
 </span>
 </div><br/>
 
@@ -139,8 +139,8 @@
 <img src="https://avatars.githubusercontent.com/u/61893194?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/tatsu-lab/stanford_alpaca">tatsu-lab/stanford_alpaca</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Code and documentation to train Stanford's Alpaca models, and generate the data.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2024-07-17</small><br/><small>🏷️ <code>deep-learning</code> <code>instruction-following</code> <code>language-model</code></small><br/><br/>
 <span>
-<a href="https://github.com/tatsu-lab/stanford_alpaca/stargazers"><img src="https://img.shields.io/github/stars/tatsu-lab/stanford_alpaca?style=flat-square&labelColor=343b41" alt="Stars: 30209"></a>
-<a href="https://github.com/tatsu-lab/stanford_alpaca/network/members"><img src="https://img.shields.io/github/forks/tatsu-lab/stanford_alpaca?style=flat-square&labelColor=343b41" alt="Forks: 3945"></a>
+<a href="https://github.com/tatsu-lab/stanford_alpaca/stargazers"><img src="https://img.shields.io/github/stars/tatsu-lab/stanford_alpaca?style=flat-square&labelColor=343b41" alt="Stars: 30211"></a>
+<a href="https://github.com/tatsu-lab/stanford_alpaca/network/members"><img src="https://img.shields.io/github/forks/tatsu-lab/stanford_alpaca?style=flat-square&labelColor=343b41" alt="Forks: 3944"></a>
 </span>
 </div><br/>
 
@@ -148,7 +148,7 @@
 <img src="https://avatars.githubusercontent.com/u/141221163?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/QwenLM/Qwen3">QwenLM/Qwen3</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Qwen3 is the large language model series developed by Qwen team, Alibaba Cloud.</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-01-09</small><br/><br/>
 <span>
-<a href="https://github.com/QwenLM/Qwen3/stargazers"><img src="https://img.shields.io/github/stars/QwenLM/Qwen3?style=flat-square&labelColor=343b41" alt="Stars: 27799"></a>
+<a href="https://github.com/QwenLM/Qwen3/stargazers"><img src="https://img.shields.io/github/stars/QwenLM/Qwen3?style=flat-square&labelColor=343b41" alt="Stars: 27797"></a>
 <a href="https://github.com/QwenLM/Qwen3/network/members"><img src="https://img.shields.io/github/forks/QwenLM/Qwen3?style=flat-square&labelColor=343b41" alt="Forks: 2114"></a>
 </span>
 </div><br/>
@@ -157,17 +157,17 @@
 <img src="https://avatars.githubusercontent.com/u/241138?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/karpathy/minGPT">karpathy/minGPT</a> 🔥🔥🔥</strong> <br/><br/>
 <em>A minimal PyTorch re-implementation of the OpenAI GPT (Generative Pretrained Transformer) training</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2024-08-15</small><br/><br/>
 <span>
-<a href="https://github.com/karpathy/minGPT/stargazers"><img src="https://img.shields.io/github/stars/karpathy/minGPT?style=flat-square&labelColor=343b41" alt="Stars: 25075"></a>
+<a href="https://github.com/karpathy/minGPT/stargazers"><img src="https://img.shields.io/github/stars/karpathy/minGPT?style=flat-square&labelColor=343b41" alt="Stars: 25084"></a>
 <a href="https://github.com/karpathy/minGPT/network/members"><img src="https://img.shields.io/github/forks/karpathy/minGPT?style=flat-square&labelColor=343b41" alt="Forks: 3335"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/183970190?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/dyad-sh/dyad">dyad-sh/dyad</a> 🔥🔥</strong> <br/><br/>
-<em>Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it!</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-03</small><br/><small>🏷️ <code>ai-app-builder</code> <code>anthropic</code> <code>artificial-intelligence</code> <code>bolt</code> <code>deepseek</code> <code>gemini</code></small><br/><br/>
+<em>Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it!</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-05</small><br/><small>🏷️ <code>ai-app-builder</code> <code>anthropic</code> <code>artificial-intelligence</code> <code>bolt</code> <code>deepseek</code> <code>gemini</code></small><br/><br/>
 <span>
-<a href="https://github.com/dyad-sh/dyad/stargazers"><img src="https://img.shields.io/github/stars/dyad-sh/dyad?style=flat-square&labelColor=343b41" alt="Stars: 22521"></a>
-<a href="https://github.com/dyad-sh/dyad/network/members"><img src="https://img.shields.io/github/forks/dyad-sh/dyad?style=flat-square&labelColor=343b41" alt="Forks: 2862"></a>
+<a href="https://github.com/dyad-sh/dyad/stargazers"><img src="https://img.shields.io/github/stars/dyad-sh/dyad?style=flat-square&labelColor=343b41" alt="Stars: 22536"></a>
+<a href="https://github.com/dyad-sh/dyad/network/members"><img src="https://img.shields.io/github/forks/dyad-sh/dyad?style=flat-square&labelColor=343b41" alt="Forks: 2866"></a>
 </span>
 </div><br/>
 
@@ -175,8 +175,8 @@
 <img src="https://avatars.githubusercontent.com/u/170996193?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/kvcache-ai/ktransformers">kvcache-ai/ktransformers</a> 🔥🔥</strong> <br/><br/>
 <em>A Flexible Framework for Experiencing Heterogeneous LLM Inference/Fine-tune Optimizations</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-11-26</small><br/><br/>
 <span>
-<a href="https://github.com/kvcache-ai/ktransformers/stargazers"><img src="https://img.shields.io/github/stars/kvcache-ai/ktransformers?style=flat-square&labelColor=343b41" alt="Stars: 19728"></a>
-<a href="https://github.com/kvcache-ai/ktransformers/network/members"><img src="https://img.shields.io/github/forks/kvcache-ai/ktransformers?style=flat-square&labelColor=343b41" alt="Forks: 1611"></a>
+<a href="https://github.com/kvcache-ai/ktransformers/stargazers"><img src="https://img.shields.io/github/stars/kvcache-ai/ktransformers?style=flat-square&labelColor=343b41" alt="Stars: 19737"></a>
+<a href="https://github.com/kvcache-ai/ktransformers/network/members"><img src="https://img.shields.io/github/forks/kvcache-ai/ktransformers?style=flat-square&labelColor=343b41" alt="Forks: 1614"></a>
 </span>
 </div><br/>
 
@@ -184,8 +184,8 @@
 <img src="https://avatars.githubusercontent.com/u/153379578?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/meta-llama/llama-cookbook">meta-llama/llama-cookbook</a> 🔥🔥</strong> <br/><br/>
 <em>Welcome to the Llama Cookbook! This is your go to guide for Building with Llama: Getting started with Inference, Fine-Tuning, RAG. We also show you how to solve end to end problems using Llama model family and using them on various provider services</em><br/><small><code>Jupyter Notebook</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-05-19</small><br/><small>🏷️ <code>ai</code> <code>finetuning</code> <code>langchain</code> <code>llama</code> <code>llama2</code> <code>llm</code></small><br/><br/>
 <span>
-<a href="https://github.com/meta-llama/llama-cookbook/stargazers"><img src="https://img.shields.io/github/stars/meta-llama/llama-cookbook?style=flat-square&labelColor=343b41" alt="Stars: 18604"></a>
-<a href="https://github.com/meta-llama/llama-cookbook/network/members"><img src="https://img.shields.io/github/forks/meta-llama/llama-cookbook?style=flat-square&labelColor=343b41" alt="Forks: 2762"></a>
+<a href="https://github.com/meta-llama/llama-cookbook/stargazers"><img src="https://img.shields.io/github/stars/meta-llama/llama-cookbook?style=flat-square&labelColor=343b41" alt="Stars: 18605"></a>
+<a href="https://github.com/meta-llama/llama-cookbook/network/members"><img src="https://img.shields.io/github/forks/meta-llama/llama-cookbook?style=flat-square&labelColor=343b41" alt="Forks: 2763"></a>
 </span>
 </div><br/>
 
@@ -194,7 +194,7 @@
 <em>Qwen3-Coder is the code version of Qwen3, the large language model series developed by Qwen team.</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-03-24</small><br/><br/>
 <span>
 <a href="https://github.com/QwenLM/Qwen3-Coder/stargazers"><img src="https://img.shields.io/github/stars/QwenLM/Qwen3-Coder?style=flat-square&labelColor=343b41" alt="Stars: 16874"></a>
-<a href="https://github.com/QwenLM/Qwen3-Coder/network/members"><img src="https://img.shields.io/github/forks/QwenLM/Qwen3-Coder?style=flat-square&labelColor=343b41" alt="Forks: 1274"></a>
+<a href="https://github.com/QwenLM/Qwen3-Coder/network/members"><img src="https://img.shields.io/github/forks/QwenLM/Qwen3-Coder?style=flat-square&labelColor=343b41" alt="Forks: 1276"></a>
 </span>
 </div><br/>
 
@@ -202,17 +202,17 @@
 <img src="https://avatars.githubusercontent.com/u/38156925?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/GeeeekExplorer/nano-vllm">GeeeekExplorer/nano-vllm</a> 🔥🔥</strong> <br/><br/>
 <em>Nano vLLM</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-04-26</small><br/><small>🏷️ <code>deep-learning</code> <code>inference</code> <code>llm</code> <code>nlp</code> <code>pytorch</code> <code>transformer</code></small><br/><br/>
 <span>
-<a href="https://github.com/GeeeekExplorer/nano-vllm/stargazers"><img src="https://img.shields.io/github/stars/GeeeekExplorer/nano-vllm?style=flat-square&labelColor=343b41" alt="Stars: 16711"></a>
-<a href="https://github.com/GeeeekExplorer/nano-vllm/network/members"><img src="https://img.shields.io/github/forks/GeeeekExplorer/nano-vllm?style=flat-square&labelColor=343b41" alt="Forks: 2931"></a>
+<a href="https://github.com/GeeeekExplorer/nano-vllm/stargazers"><img src="https://img.shields.io/github/stars/GeeeekExplorer/nano-vllm?style=flat-square&labelColor=343b41" alt="Stars: 16737"></a>
+<a href="https://github.com/GeeeekExplorer/nano-vllm/network/members"><img src="https://img.shields.io/github/forks/GeeeekExplorer/nano-vllm?style=flat-square&labelColor=343b41" alt="Forks: 2940"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/1728152?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/NVIDIA/TensorRT-LLM">NVIDIA/TensorRT-LLM</a> 🔥🔥</strong> <br/><br/>
-<em>TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-04</small><br/><small>🏷️ <code>blackwell</code> <code>cuda</code> <code>llm-serving</code> <code>moe</code> <code>pytorch</code></small><br/><br/>
+<em>TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-07</small><br/><small>🏷️ <code>blackwell</code> <code>cuda</code> <code>llm-serving</code> <code>moe</code> <code>pytorch</code></small><br/><br/>
 <span>
-<a href="https://github.com/NVIDIA/TensorRT-LLM/stargazers"><img src="https://img.shields.io/github/stars/NVIDIA/TensorRT-LLM?style=flat-square&labelColor=343b41" alt="Stars: 15194"></a>
-<a href="https://github.com/NVIDIA/TensorRT-LLM/network/members"><img src="https://img.shields.io/github/forks/NVIDIA/TensorRT-LLM?style=flat-square&labelColor=343b41" alt="Forks: 2995"></a>
+<a href="https://github.com/NVIDIA/TensorRT-LLM/stargazers"><img src="https://img.shields.io/github/stars/NVIDIA/TensorRT-LLM?style=flat-square&labelColor=343b41" alt="Stars: 15215"></a>
+<a href="https://github.com/NVIDIA/TensorRT-LLM/network/members"><img src="https://img.shields.io/github/forks/NVIDIA/TensorRT-LLM?style=flat-square&labelColor=343b41" alt="Forks: 3003"></a>
 </span>
 </div><br/>
 
@@ -220,8 +220,8 @@
 <img src="https://avatars.githubusercontent.com/u/58386951?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/Lightning-AI/litgpt">Lightning-AI/litgpt</a> 🔥🔥</strong> <br/><br/>
 <em>20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-03</small><br/><small>🏷️ <code>ai</code> <code>artificial-intelligence</code> <code>deep-learning</code> <code>large-language-models</code> <code>llm</code> <code>llm-inference</code></small><br/><br/>
 <span>
-<a href="https://github.com/Lightning-AI/litgpt/stargazers"><img src="https://img.shields.io/github/stars/Lightning-AI/litgpt?style=flat-square&labelColor=343b41" alt="Stars: 13773"></a>
-<a href="https://github.com/Lightning-AI/litgpt/network/members"><img src="https://img.shields.io/github/forks/Lightning-AI/litgpt?style=flat-square&labelColor=343b41" alt="Forks: 1564"></a>
+<a href="https://github.com/Lightning-AI/litgpt/stargazers"><img src="https://img.shields.io/github/stars/Lightning-AI/litgpt?style=flat-square&labelColor=343b41" alt="Stars: 13776"></a>
+<a href="https://github.com/Lightning-AI/litgpt/network/members"><img src="https://img.shields.io/github/forks/Lightning-AI/litgpt?style=flat-square&labelColor=343b41" alt="Forks: 1565"></a>
 </span>
 </div><br/>
 
@@ -238,8 +238,8 @@
 <img src="https://avatars.githubusercontent.com/u/135824553?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/PKU-YuanGroup/Open-Sora-Plan">PKU-YuanGroup/Open-Sora-Plan</a> 🔥🔥</strong> <br/><br/>
 <em>This project aim to reproduce Sora (Open AI T2V model), we wish the open source community contribute to this project.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-11-18</small><br/><br/>
 <span>
-<a href="https://github.com/PKU-YuanGroup/Open-Sora-Plan/stargazers"><img src="https://img.shields.io/github/stars/PKU-YuanGroup/Open-Sora-Plan?style=flat-square&labelColor=343b41" alt="Stars: 12202"></a>
-<a href="https://github.com/PKU-YuanGroup/Open-Sora-Plan/network/members"><img src="https://img.shields.io/github/forks/PKU-YuanGroup/Open-Sora-Plan?style=flat-square&labelColor=343b41" alt="Forks: 1072"></a>
+<a href="https://github.com/PKU-YuanGroup/Open-Sora-Plan/stargazers"><img src="https://img.shields.io/github/stars/PKU-YuanGroup/Open-Sora-Plan?style=flat-square&labelColor=343b41" alt="Stars: 12201"></a>
+<a href="https://github.com/PKU-YuanGroup/Open-Sora-Plan/network/members"><img src="https://img.shields.io/github/forks/PKU-YuanGroup/Open-Sora-Plan?style=flat-square&labelColor=343b41" alt="Forks: 1073"></a>
 </span>
 </div><br/>
 
@@ -247,16 +247,16 @@
 <img src="https://avatars.githubusercontent.com/u/129152888?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/MoonshotAI/Kimi-K2">MoonshotAI/Kimi-K2</a> 🔥🔥</strong> <br/><br/>
 <em>Kimi K2 is the large language model series developed by Moonshot AI team</em><br/><small>🕒 Updated 2026-01-21</small><br/><br/>
 <span>
-<a href="https://github.com/MoonshotAI/Kimi-K2/stargazers"><img src="https://img.shields.io/github/stars/MoonshotAI/Kimi-K2?style=flat-square&labelColor=343b41" alt="Stars: 11124"></a>
-<a href="https://github.com/MoonshotAI/Kimi-K2/network/members"><img src="https://img.shields.io/github/forks/MoonshotAI/Kimi-K2?style=flat-square&labelColor=343b41" alt="Forks: 913"></a>
+<a href="https://github.com/MoonshotAI/Kimi-K2/stargazers"><img src="https://img.shields.io/github/stars/MoonshotAI/Kimi-K2?style=flat-square&labelColor=343b41" alt="Stars: 11122"></a>
+<a href="https://github.com/MoonshotAI/Kimi-K2/network/members"><img src="https://img.shields.io/github/forks/MoonshotAI/Kimi-K2?style=flat-square&labelColor=343b41" alt="Forks: 910"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/167452922?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/oumi-ai/oumi">oumi-ai/oumi</a> 🔥🔥</strong> <br/><br/>
-<em>Easily fine-tune (SFT/RL), evaluate, and deploy Qwen, Gemma, or any open agentic LLM/VLM!</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-04</small><br/><small>🏷️ <code>agentic-ai</code> <code>dpo</code> <code>fine-tuning</code> <code>gemma</code> <code>gpt-oss</code> <code>grpo</code></small><br/><br/>
+<em>Easily fine-tune (SFT/RL), evaluate, and deploy Qwen, Gemma, or any open agentic LLM/VLM!</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-05</small><br/><small>🏷️ <code>agentic-ai</code> <code>dpo</code> <code>fine-tuning</code> <code>gemma</code> <code>gpt-oss</code> <code>grpo</code></small><br/><br/>
 <span>
-<a href="https://github.com/oumi-ai/oumi/stargazers"><img src="https://img.shields.io/github/stars/oumi-ai/oumi?style=flat-square&labelColor=343b41" alt="Stars: 9441"></a>
+<a href="https://github.com/oumi-ai/oumi/stargazers"><img src="https://img.shields.io/github/stars/oumi-ai/oumi?style=flat-square&labelColor=343b41" alt="Stars: 9440"></a>
 <a href="https://github.com/oumi-ai/oumi/network/members"><img src="https://img.shields.io/github/forks/oumi-ai/oumi?style=flat-square&labelColor=343b41" alt="Forks: 805"></a>
 </span>
 </div><br/>
@@ -265,7 +265,7 @@
 <img src="https://avatars.githubusercontent.com/u/4158466?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/bytedance/Dolphin">bytedance/Dolphin</a> 🔥🔥</strong> <br/><br/>
 <em>The official repo for “Dolphin: Document Image Parsing via Heterogeneous Anchor Prompting”, ACL, 2025.</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-03-25</small><br/><small>🏷️ <code>document-analysis</code> <code>layout-analysis</code> <code>ocr</code> <code>parser</code> <code>pdf</code> <code>pdf-converter</code></small><br/><br/>
 <span>
-<a href="https://github.com/bytedance/Dolphin/stargazers"><img src="https://img.shields.io/github/stars/bytedance/Dolphin?style=flat-square&labelColor=343b41" alt="Stars: 9063"></a>
+<a href="https://github.com/bytedance/Dolphin/stargazers"><img src="https://img.shields.io/github/stars/bytedance/Dolphin?style=flat-square&labelColor=343b41" alt="Stars: 9064"></a>
 <a href="https://github.com/bytedance/Dolphin/network/members"><img src="https://img.shields.io/github/forks/bytedance/Dolphin?style=flat-square&labelColor=343b41" alt="Forks: 773"></a>
 </span>
 </div><br/>
@@ -274,7 +274,7 @@
 <img src="https://avatars.githubusercontent.com/u/109101822?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/togethercomputer/OpenChatKit">togethercomputer/OpenChatKit</a> 🔥🔥</strong> <br/><br/>
 <em>Open-source toolkit and base models for building specialized and general-purpose chat applications.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2024-04-09</small><br/><br/>
 <span>
-<a href="https://github.com/togethercomputer/OpenChatKit/stargazers"><img src="https://img.shields.io/github/stars/togethercomputer/OpenChatKit?style=flat-square&labelColor=343b41" alt="Stars: 8969"></a>
+<a href="https://github.com/togethercomputer/OpenChatKit/stargazers"><img src="https://img.shields.io/github/stars/togethercomputer/OpenChatKit?style=flat-square&labelColor=343b41" alt="Stars: 8968"></a>
 <a href="https://github.com/togethercomputer/OpenChatKit/network/members"><img src="https://img.shields.io/github/forks/togethercomputer/OpenChatKit?style=flat-square&labelColor=343b41" alt="Forks: 988"></a>
 </span>
 </div><br/>
@@ -283,17 +283,8 @@
 <img src="https://avatars.githubusercontent.com/u/1438012?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/markqvist/Reticulum">markqvist/Reticulum</a> 🔥🔥</strong> <br/><br/>
 <em>The cryptography-based networking stack for building unstoppable networks with LoRa, Packet Radio, WiFi and everything in between.</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-02</small><br/><small>🏷️ <code>lora</code> <code>mesh</code> <code>mesh-networks</code> <code>network</code> <code>networking-stack</code> <code>packet-radio</code></small><br/><br/>
 <span>
-<a href="https://github.com/markqvist/Reticulum/stargazers"><img src="https://img.shields.io/github/stars/markqvist/Reticulum?style=flat-square&labelColor=343b41" alt="Stars: 7819"></a>
-<a href="https://github.com/markqvist/Reticulum/network/members"><img src="https://img.shields.io/github/forks/markqvist/Reticulum?style=flat-square&labelColor=343b41" alt="Forks: 583"></a>
-</span>
-</div><br/>
-
-<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
-<img src="https://avatars.githubusercontent.com/u/252322352?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/The-Vibe-Company/megaparse">The-Vibe-Company/megaparse</a> 🔥🔥</strong> <br/><br/>
-<em>File Parser optimised for LLM Ingestion with no loss 🧠 Parse PDFs, Docx, PPTx in a format that is ideal for LLMs.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-10-15</small><br/><small>🏷️ <code>docx</code> <code>llm</code> <code>parser</code> <code>pdf</code> <code>powerpoint</code></small><br/><br/>
-<span>
-<a href="https://github.com/The-Vibe-Company/megaparse/stargazers"><img src="https://img.shields.io/github/stars/The-Vibe-Company/megaparse?style=flat-square&labelColor=343b41" alt="Stars: 7418"></a>
-<a href="https://github.com/The-Vibe-Company/megaparse/network/members"><img src="https://img.shields.io/github/forks/The-Vibe-Company/megaparse?style=flat-square&labelColor=343b41" alt="Forks: 414"></a>
+<a href="https://github.com/markqvist/Reticulum/stargazers"><img src="https://img.shields.io/github/stars/markqvist/Reticulum?style=flat-square&labelColor=343b41" alt="Stars: 7830"></a>
+<a href="https://github.com/markqvist/Reticulum/network/members"><img src="https://img.shields.io/github/forks/markqvist/Reticulum?style=flat-square&labelColor=343b41" alt="Forks: 586"></a>
 </span>
 </div><br/>
 
@@ -301,8 +292,17 @@
 <img src="https://avatars.githubusercontent.com/u/157873899?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/LargeWorldModel/LWM">LargeWorldModel/LWM</a> 🔥🔥</strong> <br/><br/>
 <em>Large World Model -- Modeling Text and Video with Millions Context</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2024-10-19</small><br/><br/>
 <span>
-<a href="https://github.com/LargeWorldModel/LWM/stargazers"><img src="https://img.shields.io/github/stars/LargeWorldModel/LWM?style=flat-square&labelColor=343b41" alt="Stars: 7417"></a>
+<a href="https://github.com/LargeWorldModel/LWM/stargazers"><img src="https://img.shields.io/github/stars/LargeWorldModel/LWM?style=flat-square&labelColor=343b41" alt="Stars: 7416"></a>
 <a href="https://github.com/LargeWorldModel/LWM/network/members"><img src="https://img.shields.io/github/forks/LargeWorldModel/LWM?style=flat-square&labelColor=343b41" alt="Forks: 562"></a>
+</span>
+</div><br/>
+
+<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
+<img src="https://avatars.githubusercontent.com/u/252322352?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/The-Vibe-Company/megaparse">The-Vibe-Company/megaparse</a> 🔥🔥</strong> <br/><br/>
+<em>File Parser optimised for LLM Ingestion with no loss 🧠 Parse PDFs, Docx, PPTx in a format that is ideal for LLMs.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-10-15</small><br/><small>🏷️ <code>docx</code> <code>llm</code> <code>parser</code> <code>pdf</code> <code>powerpoint</code></small><br/><br/>
+<span>
+<a href="https://github.com/The-Vibe-Company/megaparse/stargazers"><img src="https://img.shields.io/github/stars/The-Vibe-Company/megaparse?style=flat-square&labelColor=343b41" alt="Stars: 7415"></a>
+<a href="https://github.com/The-Vibe-Company/megaparse/network/members"><img src="https://img.shields.io/github/forks/The-Vibe-Company/megaparse?style=flat-square&labelColor=343b41" alt="Forks: 414"></a>
 </span>
 </div><br/>
 
@@ -310,7 +310,7 @@
 <img src="https://avatars.githubusercontent.com/u/19199542?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/antvis/Infographic">antvis/Infographic</a> 🔥🔥</strong> <br/><br/>
 <em>🦋 An Infographic Generation and Rendering Framework, bring words to life with AI!</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-02</small><br/><small>🏷️ <code>ai</code> <code>antv</code> <code>infographic</code> <code>llm</code> <code>visualization</code></small><br/><br/>
 <span>
-<a href="https://github.com/antvis/Infographic/stargazers"><img src="https://img.shields.io/github/stars/antvis/Infographic?style=flat-square&labelColor=343b41" alt="Stars: 7217"></a>
+<a href="https://github.com/antvis/Infographic/stargazers"><img src="https://img.shields.io/github/stars/antvis/Infographic?style=flat-square&labelColor=343b41" alt="Stars: 7227"></a>
 <a href="https://github.com/antvis/Infographic/network/members"><img src="https://img.shields.io/github/forks/antvis/Infographic?style=flat-square&labelColor=343b41" alt="Forks: 575"></a>
 </span>
 </div><br/>
@@ -320,16 +320,16 @@
 <em>Building AI agents, atomically</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-11-22</small><br/><small>🏷️ <code>ai</code> <code>artificial-intelligence</code> <code>large-language-model</code> <code>large-language-models</code> <code>llms</code> <code>openai</code></small><br/><br/>
 <span>
 <a href="https://github.com/Eigenwise/atomic-agents/stargazers"><img src="https://img.shields.io/github/stars/Eigenwise/atomic-agents?style=flat-square&labelColor=343b41" alt="Stars: 6354"></a>
-<a href="https://github.com/Eigenwise/atomic-agents/network/members"><img src="https://img.shields.io/github/forks/Eigenwise/atomic-agents?style=flat-square&labelColor=343b41" alt="Forks: 587"></a>
+<a href="https://github.com/Eigenwise/atomic-agents/network/members"><img src="https://img.shields.io/github/forks/Eigenwise/atomic-agents?style=flat-square&labelColor=343b41" alt="Forks: 588"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/21003710?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/pytorch/torchtitan">pytorch/torchtitan</a> 🔥🔥</strong> <br/><br/>
-<em>A PyTorch native platform for training generative AI models</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ BSD-3-Clause &nbsp;•&nbsp; 🕒 Updated 2026-12-04</small><br/><br/>
+<em>A PyTorch native platform for training generative AI models</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ BSD-3-Clause &nbsp;•&nbsp; 🕒 Updated 2026-12-07</small><br/><br/>
 <span>
-<a href="https://github.com/pytorch/torchtitan/stargazers"><img src="https://img.shields.io/github/stars/pytorch/torchtitan?style=flat-square&labelColor=343b41" alt="Stars: 6056"></a>
-<a href="https://github.com/pytorch/torchtitan/network/members"><img src="https://img.shields.io/github/forks/pytorch/torchtitan?style=flat-square&labelColor=343b41" alt="Forks: 1124"></a>
+<a href="https://github.com/pytorch/torchtitan/stargazers"><img src="https://img.shields.io/github/stars/pytorch/torchtitan?style=flat-square&labelColor=343b41" alt="Stars: 6065"></a>
+<a href="https://github.com/pytorch/torchtitan/network/members"><img src="https://img.shields.io/github/forks/pytorch/torchtitan?style=flat-square&labelColor=343b41" alt="Forks: 1128"></a>
 </span>
 </div><br/>
 
@@ -337,7 +337,7 @@
 <img src="https://avatars.githubusercontent.com/u/108261537?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/ML-GSAI/LLaDA">ML-GSAI/LLaDA</a> 🔥</strong> <br/><br/>
 <em>Official PyTorch implementation for &quot;Large Language Diffusion Models&quot;</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-07-15</small><br/><br/>
 <span>
-<a href="https://github.com/ML-GSAI/LLaDA/stargazers"><img src="https://img.shields.io/github/stars/ML-GSAI/LLaDA?style=flat-square&labelColor=343b41" alt="Stars: 4031"></a>
+<a href="https://github.com/ML-GSAI/LLaDA/stargazers"><img src="https://img.shields.io/github/stars/ML-GSAI/LLaDA?style=flat-square&labelColor=343b41" alt="Stars: 4032"></a>
 <a href="https://github.com/ML-GSAI/LLaDA/network/members"><img src="https://img.shields.io/github/forks/ML-GSAI/LLaDA?style=flat-square&labelColor=343b41" alt="Forks: 291"></a>
 </span>
 </div><br/>
@@ -346,17 +346,17 @@
 <img src="https://avatars.githubusercontent.com/u/25720743?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/huggingface/smollm">huggingface/smollm</a> 🔥</strong> <br/><br/>
 <em>Everything about the SmolLM and SmolVLM family of models</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-10-06</small><br/><br/>
 <span>
-<a href="https://github.com/huggingface/smollm/stargazers"><img src="https://img.shields.io/github/stars/huggingface/smollm?style=flat-square&labelColor=343b41" alt="Stars: 3970"></a>
+<a href="https://github.com/huggingface/smollm/stargazers"><img src="https://img.shields.io/github/stars/huggingface/smollm?style=flat-square&labelColor=343b41" alt="Stars: 3973"></a>
 <a href="https://github.com/huggingface/smollm/network/members"><img src="https://img.shields.io/github/forks/huggingface/smollm?style=flat-square&labelColor=343b41" alt="Forks: 336"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/21003710?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/pytorch/ao">pytorch/ao</a> 🔥</strong> <br/><br/>
-<em>PyTorch native quantization for training and inference</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-02</small><br/><small>🏷️ <code>brrr</code> <code>cuda</code> <code>dtypes</code> <code>float8</code> <code>inference</code> <code>llama</code></small><br/><br/>
+<em>PyTorch native quantization for training and inference</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-06</small><br/><small>🏷️ <code>brrr</code> <code>cuda</code> <code>dtypes</code> <code>float8</code> <code>inference</code> <code>llama</code></small><br/><br/>
 <span>
-<a href="https://github.com/pytorch/ao/stargazers"><img src="https://img.shields.io/github/stars/pytorch/ao?style=flat-square&labelColor=343b41" alt="Stars: 3043"></a>
-<a href="https://github.com/pytorch/ao/network/members"><img src="https://img.shields.io/github/forks/pytorch/ao?style=flat-square&labelColor=343b41" alt="Forks: 712"></a>
+<a href="https://github.com/pytorch/ao/stargazers"><img src="https://img.shields.io/github/stars/pytorch/ao?style=flat-square&labelColor=343b41" alt="Stars: 3042"></a>
+<a href="https://github.com/pytorch/ao/network/members"><img src="https://img.shields.io/github/forks/pytorch/ao?style=flat-square&labelColor=343b41" alt="Forks: 713"></a>
 </span>
 </div><br/>
 
@@ -373,7 +373,7 @@
 <img src="https://avatars.githubusercontent.com/u/204117714?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/MarkPDFdown/markpdfdown">MarkPDFdown/markpdfdown</a> 🔥</strong> <br/><br/>
 <em>A high-quality PDF to Markdown tool based on large language model visual recognition. 一款基于大模型视觉识别的高质量PDF转Markdown工具</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-09-23</small><br/><small>🏷️ <code>llm</code> <code>markdown</code> <code>pdf</code> <code>pdf-converter</code> <code>pdf-markdown</code> <code>pdf2markdown</code></small><br/><br/>
 <span>
-<a href="https://github.com/MarkPDFdown/markpdfdown/stargazers"><img src="https://img.shields.io/github/stars/MarkPDFdown/markpdfdown?style=flat-square&labelColor=343b41" alt="Stars: 2330"></a>
+<a href="https://github.com/MarkPDFdown/markpdfdown/stargazers"><img src="https://img.shields.io/github/stars/MarkPDFdown/markpdfdown?style=flat-square&labelColor=343b41" alt="Stars: 2332"></a>
 <a href="https://github.com/MarkPDFdown/markpdfdown/network/members"><img src="https://img.shields.io/github/forks/MarkPDFdown/markpdfdown?style=flat-square&labelColor=343b41" alt="Forks: 187"></a>
 </span>
 </div><br/>
@@ -382,7 +382,7 @@
 <img src="https://avatars.githubusercontent.com/u/148330874?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/deepseek-ai/ESFT">deepseek-ai/ESFT</a> </strong> <br/><br/>
 <em>Expert Specialized Fine-Tuning</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2025-05-22</small><br/><br/>
 <span>
-<a href="https://github.com/deepseek-ai/ESFT/stargazers"><img src="https://img.shields.io/github/stars/deepseek-ai/ESFT?style=flat-square&labelColor=343b41" alt="Stars: 758"></a>
+<a href="https://github.com/deepseek-ai/ESFT/stargazers"><img src="https://img.shields.io/github/stars/deepseek-ai/ESFT?style=flat-square&labelColor=343b41" alt="Stars: 759"></a>
 <a href="https://github.com/deepseek-ai/ESFT/network/members"><img src="https://img.shields.io/github/forks/deepseek-ai/ESFT?style=flat-square&labelColor=343b41" alt="Forks: 270"></a>
 </span>
 </div><br/>
@@ -391,8 +391,8 @@
 <img src="https://avatars.githubusercontent.com/u/267807433?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/composio-community/open-dot">composio-community/open-dot</a> </strong> <br/><br/>
 <em>Open-source personal AI agents that work on their own, on their own computers. Mac app, OpenAI + Composio.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; 🕒 Updated 2026-09-30</small><br/><br/>
 <span>
-<a href="https://github.com/composio-community/open-dot/stargazers"><img src="https://img.shields.io/github/stars/composio-community/open-dot?style=flat-square&labelColor=343b41" alt="Stars: 738"></a>
-<a href="https://github.com/composio-community/open-dot/network/members"><img src="https://img.shields.io/github/forks/composio-community/open-dot?style=flat-square&labelColor=343b41" alt="Forks: 128"></a>
+<a href="https://github.com/composio-community/open-dot/stargazers"><img src="https://img.shields.io/github/stars/composio-community/open-dot?style=flat-square&labelColor=343b41" alt="Stars: 740"></a>
+<a href="https://github.com/composio-community/open-dot/network/members"><img src="https://img.shields.io/github/forks/composio-community/open-dot?style=flat-square&labelColor=343b41" alt="Forks: 130"></a>
 </span>
 </div><br/>
 
@@ -410,7 +410,7 @@
 <em>A reader that writes answers in the margin. Select any line, ask, and an open model on Together AI answers beside it.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; 🕒 Updated 2026-10-29</small><br/><br/>
 <span>
 <a href="https://github.com/Nutlope/gloss/stargazers"><img src="https://img.shields.io/github/stars/Nutlope/gloss?style=flat-square&labelColor=343b41" alt="Stars: 340"></a>
-<a href="https://github.com/Nutlope/gloss/network/members"><img src="https://img.shields.io/github/forks/Nutlope/gloss?style=flat-square&labelColor=343b41" alt="Forks: 70"></a>
+<a href="https://github.com/Nutlope/gloss/network/members"><img src="https://img.shields.io/github/forks/Nutlope/gloss?style=flat-square&labelColor=343b41" alt="Forks: 69"></a>
 </span>
 </div><br/>
 
