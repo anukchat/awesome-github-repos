@@ -9,7 +9,7 @@
 | Repository | Stars | Language | Updated | Description |
 | :--- | ---: | :--- | :--- | :--- |
 | [**searxng/searxng**](https://github.com/searxng/searxng) | ⭐ 40k | Python | 2026-12-06 | SearXNG is a free internet metasearch engine which aggregates results from various se... |
-| [**RSSNext/Folo**](https://github.com/RSSNext/Folo) | ⭐ 39k | TypeScript | 2026-12-02 | 🧡 Folo is the AI RSS Reader |
+| [**RSSNext/Folo**](https://github.com/RSSNext/Folo) | ⭐ 39k | TypeScript | 2026-12-09 | 🧡 Folo is the AI RSS Reader |
 | [**tobi/qmd**](https://github.com/tobi/qmd) | ⭐ 32k | TypeScript | 2026-12-05 | mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Track... |
 | [**typesense/typesense**](https://github.com/typesense/typesense) | ⭐ 27k | C++ | 2026-11-27 | Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to Ela... |
 | [**benbusby/whoogle-search**](https://github.com/benbusby/whoogle-search) | ⭐ 12k | Python | 2026-08-14 | A self-hosted, ad-free, privacy-respecting metasearch engine |
@@ -23,17 +23,17 @@
 <img src="https://avatars.githubusercontent.com/u/80454229?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/searxng/searxng">searxng/searxng</a> 🔥🔥🔥</strong> <br/><br/>
 <em>SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ AGPL-3.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-06</small><br/><small>🏷️ <code>bing</code> <code>brave</code> <code>degoogle</code> <code>duckduckgo</code> <code>google</code> <code>metasearch</code></small><br/><br/>
 <span>
-<a href="https://github.com/searxng/searxng/stargazers"><img src="https://img.shields.io/github/stars/searxng/searxng?style=flat-square&labelColor=343b41" alt="Stars: 40263"></a>
-<a href="https://github.com/searxng/searxng/network/members"><img src="https://img.shields.io/github/forks/searxng/searxng?style=flat-square&labelColor=343b41" alt="Forks: 3675"></a>
+<a href="https://github.com/searxng/searxng/stargazers"><img src="https://img.shields.io/github/stars/searxng/searxng?style=flat-square&labelColor=343b41" alt="Stars: 40396"></a>
+<a href="https://github.com/searxng/searxng/network/members"><img src="https://img.shields.io/github/forks/searxng/searxng?style=flat-square&labelColor=343b41" alt="Forks: 3688"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/95456295?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/RSSNext/Folo">RSSNext/Folo</a> 🔥🔥🔥</strong> <br/><br/>
-<em>🧡 Folo is the AI RSS Reader</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ AGPL-3.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-02</small><br/><small>🏷️ <code>ai</code> <code>reader</code> <code>rss</code> <code>rss-reader</code> <code>rsshub</code></small><br/><br/>
+<em>🧡 Folo is the AI RSS Reader</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ AGPL-3.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-09</small><br/><small>🏷️ <code>ai</code> <code>reader</code> <code>rss</code> <code>rss-reader</code> <code>rsshub</code></small><br/><br/>
 <span>
-<a href="https://github.com/RSSNext/Folo/stargazers"><img src="https://img.shields.io/github/stars/RSSNext/Folo?style=flat-square&labelColor=343b41" alt="Stars: 39434"></a>
-<a href="https://github.com/RSSNext/Folo/network/members"><img src="https://img.shields.io/github/forks/RSSNext/Folo?style=flat-square&labelColor=343b41" alt="Forks: 2166"></a>
+<a href="https://github.com/RSSNext/Folo/stargazers"><img src="https://img.shields.io/github/stars/RSSNext/Folo?style=flat-square&labelColor=343b41" alt="Stars: 39478"></a>
+<a href="https://github.com/RSSNext/Folo/network/members"><img src="https://img.shields.io/github/forks/RSSNext/Folo?style=flat-square&labelColor=343b41" alt="Forks: 2173"></a>
 </span>
 </div><br/>
 
@@ -41,8 +41,8 @@
 <img src="https://avatars.githubusercontent.com/u/347?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/tobi/qmd">tobi/qmd</a> 🔥🔥🔥</strong> <br/><br/>
 <em>mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-05</small><br/><br/>
 <span>
-<a href="https://github.com/tobi/qmd/stargazers"><img src="https://img.shields.io/github/stars/tobi/qmd?style=flat-square&labelColor=343b41" alt="Stars: 31901"></a>
-<a href="https://github.com/tobi/qmd/network/members"><img src="https://img.shields.io/github/forks/tobi/qmd?style=flat-square&labelColor=343b41" alt="Forks: 2013"></a>
+<a href="https://github.com/tobi/qmd/stargazers"><img src="https://img.shields.io/github/stars/tobi/qmd?style=flat-square&labelColor=343b41" alt="Stars: 31973"></a>
+<a href="https://github.com/tobi/qmd/network/members"><img src="https://img.shields.io/github/forks/tobi/qmd?style=flat-square&labelColor=343b41" alt="Forks: 2023"></a>
 </span>
 </div><br/>
 
@@ -50,8 +50,8 @@
 <img src="https://avatars.githubusercontent.com/u/19822348?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/typesense/typesense">typesense/typesense</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences</em><br/><small><code>C++</code> &nbsp;•&nbsp; ⚖️ GPL-3.0 &nbsp;•&nbsp; 🕒 Updated 2026-11-27</small><br/><small>🏷️ <code>algolia</code> <code>datastore</code> <code>elasticsearch</code> <code>enterprise-search</code> <code>faceting</code> <code>full-text-search</code></small><br/><br/>
 <span>
-<a href="https://github.com/typesense/typesense/stargazers"><img src="https://img.shields.io/github/stars/typesense/typesense?style=flat-square&labelColor=343b41" alt="Stars: 27207"></a>
-<a href="https://github.com/typesense/typesense/network/members"><img src="https://img.shields.io/github/forks/typesense/typesense?style=flat-square&labelColor=343b41" alt="Forks: 1043"></a>
+<a href="https://github.com/typesense/typesense/stargazers"><img src="https://img.shields.io/github/stars/typesense/typesense?style=flat-square&labelColor=343b41" alt="Stars: 27215"></a>
+<a href="https://github.com/typesense/typesense/network/members"><img src="https://img.shields.io/github/forks/typesense/typesense?style=flat-square&labelColor=343b41" alt="Forks: 1045"></a>
 </span>
 </div><br/>
 
@@ -68,7 +68,7 @@
 <img src="https://avatars.githubusercontent.com/u/43451761?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/ericciarla/trendFinder">ericciarla/trendFinder</a> 🔥</strong> <br/><br/>
 <em>Stay on top of trending topics on social media and the web with AI</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2025-02-17</small><br/><br/>
 <span>
-<a href="https://github.com/ericciarla/trendFinder/stargazers"><img src="https://img.shields.io/github/stars/ericciarla/trendFinder?style=flat-square&labelColor=343b41" alt="Stars: 4133"></a>
+<a href="https://github.com/ericciarla/trendFinder/stargazers"><img src="https://img.shields.io/github/stars/ericciarla/trendFinder?style=flat-square&labelColor=343b41" alt="Stars: 4136"></a>
 <a href="https://github.com/ericciarla/trendFinder/network/members"><img src="https://img.shields.io/github/forks/ericciarla/trendFinder?style=flat-square&labelColor=343b41" alt="Forks: 448"></a>
 </span>
 </div><br/>
