@@ -1,15 +1,16 @@
 <p align="center"><img src="../assets/awesome-logo.png" width="100" alt="Awesome Repos"/></p>
 <h1 align="center">📦 Others</h1>
 <p align="center"><i>General open-source platforms and miscellaneous projects.</i></p>
-<p align="center"><strong>3 Curated Repositories</strong> &nbsp;•&nbsp; <a href="../README.md">← Back to Main Page</a> &nbsp;•&nbsp; <a href="https://anukchat.github.io/awesome-github-repos/?category=Others">🌐 View in Web Explorer</a></p>
+<p align="center"><strong>4 Curated Repositories</strong> &nbsp;•&nbsp; <a href="../README.md">← Back to Main Page</a> &nbsp;•&nbsp; <a href="https://anukchat.github.io/awesome-github-repos/?category=Others">🌐 View in Web Explorer</a></p>
 
 <details>
-<summary><strong>📋 Quick Index (3 repositories, sorted by stars)</strong></summary>
+<summary><strong>📋 Quick Index (4 repositories, sorted by stars)</strong></summary>
 
 | Repository | Stars | Language | Updated | Description |
 | :--- | ---: | :--- | :--- | :--- |
-| [**odoo/odoo**](https://github.com/odoo/odoo) | ⭐ 56k | Python | 2026-12-10 | Odoo. Open Source Apps To Grow Your Business. |
-| [**antiwork/gumroad**](https://github.com/antiwork/gumroad) | ⭐ 10k | Ruby | 2026-12-10 | See what sticks |
+| [**LadybirdBrowser/ladybird**](https://github.com/LadybirdBrowser/ladybird) | ⭐ 72k | Rust | 2026-12-13 | Truly independent web browser |
+| [**odoo/odoo**](https://github.com/odoo/odoo) | ⭐ 56k | Python | 2026-12-13 | Odoo. Open Source Apps To Grow Your Business. |
+| [**antiwork/gumroad**](https://github.com/antiwork/gumroad) | ⭐ 10k | Ruby | 2026-12-13 | See what sticks |
 | [**Darwin-Agent/HarnessX**](https://github.com/Darwin-Agent/HarnessX) | ⭐ 520 | Python | 2026-11-03 | HarnessX is a harness foundry: forge any number of agent harnesses from reusable proc... |
 
 </details>
@@ -17,20 +18,29 @@
 ---
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
-<img src="https://avatars.githubusercontent.com/u/6368483?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/odoo/odoo">odoo/odoo</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Odoo. Open Source Apps To Grow Your Business.</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-10</small><br/><small>🏷️ <code>apps</code> <code>business</code> <code>erp</code> <code>management</code> <code>odoo</code> <code>odoo-apps</code></small><br/><br/>
+<img src="https://avatars.githubusercontent.com/u/134672918?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/LadybirdBrowser/ladybird">LadybirdBrowser/ladybird</a> 🔥🔥🔥</strong> <br/><br/>
+<em>Truly independent web browser</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ BSD-2-Clause &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>browser</code> <code>browser-engine</code></small><br/><br/>
 <span>
-<a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=flat-square&labelColor=343b41" alt="Stars: 56419"></a>
-<a href="https://github.com/odoo/odoo/network/members"><img src="https://img.shields.io/github/forks/odoo/odoo?style=flat-square&labelColor=343b41" alt="Forks: 34542"></a>
+<a href="https://github.com/LadybirdBrowser/ladybird/stargazers"><img src="https://img.shields.io/github/stars/LadybirdBrowser/ladybird?style=flat-square&labelColor=343b41" alt="Stars: 71547"></a>
+<a href="https://github.com/LadybirdBrowser/ladybird/network/members"><img src="https://img.shields.io/github/forks/LadybirdBrowser/ladybird?style=flat-square&labelColor=343b41" alt="Forks: 3466"></a>
+</span>
+</div><br/>
+
+<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
+<img src="https://avatars.githubusercontent.com/u/6368483?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/odoo/odoo">odoo/odoo</a> 🔥🔥🔥</strong> <br/><br/>
+<em>Odoo. Open Source Apps To Grow Your Business.</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>apps</code> <code>business</code> <code>erp</code> <code>management</code> <code>odoo</code> <code>odoo-apps</code></small><br/><br/>
+<span>
+<a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=flat-square&labelColor=343b41" alt="Stars: 56471"></a>
+<a href="https://github.com/odoo/odoo/network/members"><img src="https://img.shields.io/github/forks/odoo/odoo?style=flat-square&labelColor=343b41" alt="Forks: 34560"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/1178890?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/antiwork/gumroad">antiwork/gumroad</a> 🔥🔥</strong> <br/><br/>
-<em>See what sticks</em><br/><small><code>Ruby</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-10</small><br/><br/>
+<em>See what sticks</em><br/><small><code>Ruby</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><br/>
 <span>
-<a href="https://github.com/antiwork/gumroad/stargazers"><img src="https://img.shields.io/github/stars/antiwork/gumroad?style=flat-square&labelColor=343b41" alt="Stars: 10284"></a>
-<a href="https://github.com/antiwork/gumroad/network/members"><img src="https://img.shields.io/github/forks/antiwork/gumroad?style=flat-square&labelColor=343b41" alt="Forks: 2141"></a>
+<a href="https://github.com/antiwork/gumroad/stargazers"><img src="https://img.shields.io/github/stars/antiwork/gumroad?style=flat-square&labelColor=343b41" alt="Stars: 10295"></a>
+<a href="https://github.com/antiwork/gumroad/network/members"><img src="https://img.shields.io/github/forks/antiwork/gumroad?style=flat-square&labelColor=343b41" alt="Forks: 2147"></a>
 </span>
 </div><br/>
 
