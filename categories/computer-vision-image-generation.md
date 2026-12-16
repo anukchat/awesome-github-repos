@@ -1,36 +1,37 @@
 <p align="center"><img src="../assets/awesome-logo.png" width="100" alt="Awesome Repos"/></p>
 <h1 align="center">👁️ Computer Vision & Image Generation</h1>
 <p align="center"><i>Vision models, image editing, Stable Diffusion tools, multimodal setups.</i></p>
-<p align="center"><strong>25 Curated Repositories</strong> &nbsp;•&nbsp; <a href="../README.md">← Back to Main Page</a> &nbsp;•&nbsp; <a href="https://anukchat.github.io/awesome-github-repos/?category=Computer%20Vision%20%26%20Image%20Generation">🌐 View in Web Explorer</a></p>
+<p align="center"><strong>26 Curated Repositories</strong> &nbsp;•&nbsp; <a href="../README.md">← Back to Main Page</a> &nbsp;•&nbsp; <a href="https://anukchat.github.io/awesome-github-repos/?category=Computer%20Vision%20%26%20Image%20Generation">🌐 View in Web Explorer</a></p>
 
 <details>
-<summary><strong>📋 Quick Index (25 repositories, sorted by stars)</strong></summary>
+<summary><strong>📋 Quick Index (26 repositories, sorted by stars)</strong></summary>
 
 | Repository | Stars | Language | Updated | Description |
 | :--- | ---: | :--- | :--- | :--- |
-| [**Stirling-Tools/Stirling-PDF**](https://github.com/Stirling-Tools/Stirling-PDF) | ⭐ 99k | TypeScript | 2026-12-13 | #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere |
-| [**PaddlePaddle/PaddleOCR**](https://github.com/PaddlePaddle/PaddleOCR) | ⭐ 94k | Python | 2026-12-03 | Turn any PDF or image document into structured data for your AI. A powerful, lightwei... |
+| [**Stirling-Tools/Stirling-PDF**](https://github.com/Stirling-Tools/Stirling-PDF) | ⭐ 99k | TypeScript | 2026-12-16 | #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere |
+| [**PaddlePaddle/PaddleOCR**](https://github.com/PaddlePaddle/PaddleOCR) | ⭐ 95k | Python | 2026-12-03 | Turn any PDF or image document into structured data for your AI. A powerful, lightwei... |
 | [**chenfei-wu/TaskMatrix**](https://github.com/chenfei-wu/TaskMatrix) | ⭐ 34k | Python | 2024-01-06 | Visual ChatGPT connecting conversational LLMs with visual foundation models. |
-| [**baidu/Unlimited-OCR**](https://github.com/baidu/Unlimited-OCR) | ⭐ 34k | Python | 2026-12-02 | Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing. |
+| [**baidu/Unlimited-OCR**](https://github.com/baidu/Unlimited-OCR) | ⭐ 34k | Python | 2026-12-16 | Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing. |
 | [**hpcaitech/Open-Sora**](https://github.com/hpcaitech/Open-Sora) | ⭐ 30k | Python | 2026-04-09 | Open-Sora: Democratizing Efficient Video Production for All |
-| [**lucidrains/vit-pytorch**](https://github.com/lucidrains/vit-pytorch) | ⭐ 26k | Python | 2026-12-11 | Implementation of Vision Transformer, a simple way to achieve SOTA in vision classifi... |
+| [**lucidrains/vit-pytorch**](https://github.com/lucidrains/vit-pytorch) | ⭐ 26k | Python | 2026-12-15 | Implementation of Vision Transformer, a simple way to achieve SOTA in vision classifi... |
 | [**firecrawl/pdf-inspector**](https://github.com/firecrawl/pdf-inspector) | ⭐ 20k | Rust | 2026-12-10 | Fast Rust library for PDF inspection, classification, and text extraction. Intelligen... |
-| [**krillinai/OpenCreator**](https://github.com/krillinai/OpenCreator) | ⭐ 15k | TypeScript | 2026-12-11 | Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source... |
-| [**openvinotoolkit/openvino**](https://github.com/openvinotoolkit/openvino) | ⭐ 14k | C++ | 2026-12-12 | OpenVINO™ is an open source toolkit for optimizing and deploying AI inference |
-| [**datalab-to/chandra**](https://github.com/datalab-to/chandra) | ⭐ 13k | Python | 2026-12-11 | OCR model that handles complex tables, forms, handwriting with full layout. |
-| [**facebookresearch/sam3**](https://github.com/facebookresearch/sam3) | ⭐ 13k | Python | 2026-12-11 | The repository provides code for running inference and finetuning with the Meta Segme... |
+| [**krillinai/OpenCreator**](https://github.com/krillinai/OpenCreator) | ⭐ 15k | TypeScript | 2026-12-15 | Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source... |
+| [**openvinotoolkit/openvino**](https://github.com/openvinotoolkit/openvino) | ⭐ 14k | C++ | 2026-12-16 | OpenVINO™ is an open source toolkit for optimizing and deploying AI inference |
+| [**datalab-to/chandra**](https://github.com/datalab-to/chandra) | ⭐ 13k | Python | 2026-12-15 | OCR model that handles complex tables, forms, handwriting with full layout. |
+| [**facebookresearch/sam3**](https://github.com/facebookresearch/sam3) | ⭐ 13k | Python | 2026-12-15 | The repository provides code for running inference and finetuning with the Meta Segme... |
 | [**getomni-ai/zerox**](https://github.com/getomni-ai/zerox) | ⭐ 12k | TypeScript | 2025-05-20 | OCR &amp; Document Extraction using vision models |
-| [**qubvel-org/segmentation_models.pytorch**](https://github.com/qubvel-org/segmentation_models.pytorch) | ⭐ 12k | Python | 2026-12-08 | Semantic segmentation models with 500+ pretrained convolutional and transformer-based... |
+| [**qubvel-org/segmentation_models.pytorch**](https://github.com/qubvel-org/segmentation_models.pytorch) | ⭐ 12k | Python | 2026-12-15 | Semantic segmentation models with 500+ pretrained convolutional and transformer-based... |
 | [**NVlabs/Sana**](https://github.com/NVlabs/Sana) | ⭐ 10k | Python | 2026-12-11 | SANA &amp; Sol: Efficient Generative Models and Full-Stack Training &amp; Inference Engines f... |
 | [**roboflow/notebooks**](https://github.com/roboflow/notebooks) | ⭐ 9.8k | Jupyter Notebook | 2026-09-22 | A collection of tutorials on state-of-the-art computer vision models and techniques.... |
-| [**RapidAI/RapidOCR**](https://github.com/RapidAI/RapidOCR) | ⭐ 8.8k | Python | 2026-12-13 | 📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO... |
-| [**vladmandic/sdnext**](https://github.com/vladmandic/sdnext) | ⭐ 7.4k | Python | 2026-12-13 | SD.Next: All-in-one WebUI for AI generative image and video creation, captioning and... |
-| [**TMElyralab/MuseTalk**](https://github.com/TMElyralab/MuseTalk) | ⭐ 7.2k | Python | 2026-11-30 | MuseTalk: Real-Time High Quality Lip Synchorization with Latent Space Inpainting |
+| [**RapidAI/RapidOCR**](https://github.com/RapidAI/RapidOCR) | ⭐ 8.8k | Python | 2026-12-16 | 📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO... |
+| [**vladmandic/sdnext**](https://github.com/vladmandic/sdnext) | ⭐ 7.4k | Python | 2026-12-16 | SD.Next: All-in-one WebUI for AI generative image and video creation, captioning and... |
+| [**TMElyralab/MuseTalk**](https://github.com/TMElyralab/MuseTalk) | ⭐ 7.3k | Python | 2026-12-16 | MuseTalk: Real-Time High Quality Lip Synchorization with Latent Space Inpainting |
 | [**imanoop7/Ollama-OCR**](https://github.com/imanoop7/Ollama-OCR) | ⭐ 2.8k | Jupyter Notebook | 2025-03-17 | Optical Character Recognition (OCR) pipeline powered by local vision models via Ollam... |
 | [**landing-ai/ade-cli**](https://github.com/landing-ai/ade-cli) | ⭐ 2.4k | Python | 2026-10-30 | The official CLI for Agentic Document Extraction (ADE) by LandingAI — parse documents... |
-| [**datalab-to/lift**](https://github.com/datalab-to/lift) | ⭐ 1.3k | Python | 2026-12-11 | Extract structured data from documents quickly and accurately. |
+| [**datalab-to/lift**](https://github.com/datalab-to/lift) | ⭐ 1.3k | Python | 2026-12-15 | Extract structured data from documents quickly and accurately. |
 | [**SkalskiP/vlms-zero-to-hero**](https://github.com/SkalskiP/vlms-zero-to-hero) | ⭐ 1.2k | Jupyter Notebook | 2025-01-23 | This series will take you on a journey from the fundamentals of NLP and Computer Visi... |
 | [**vlm-run/vlmrun-hub**](https://github.com/vlm-run/vlmrun-hub) | ⭐ 555 | Python | 2025-12-15 | A hub for various industry-specific schemas to be used with VLMs. |
+| [**afizs/docnano**](https://github.com/afizs/docnano) | ⭐ 25 | TypeScript | 2026-12-13 | A fast, lightweight, and completely local document parsing application built with Lit... |
 | [**anukchat/face-watcher**](https://github.com/anukchat/face-watcher) | ⭐ 2 | HTML | 2021-11-09 | This repository contains end to end implementation of Face Recognition using FaceNet... |
 | [**anukchat/cassava_leaf_classifier**](https://github.com/anukchat/cassava_leaf_classifier) | ⭐ 1 | Python | 2021-01-04 | A baseline repo for creating end to end machine learning app, from training to API cr... |
 
@@ -40,10 +41,10 @@
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/139791695?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/Stirling-Tools/Stirling-PDF">Stirling-Tools/Stirling-PDF</a> 🔥🔥🔥</strong> <br/><br/>
-<em>#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>docker</code> <code>hacktoberfest</code> <code>java</code> <code>pdf</code> <code>pdf-converter</code> <code>pdf-editor</code></small><br/><br/>
+<em>#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>docker</code> <code>hacktoberfest</code> <code>java</code> <code>pdf</code> <code>pdf-converter</code> <code>pdf-editor</code></small><br/><br/>
 <span>
-<a href="https://github.com/Stirling-Tools/Stirling-PDF/stargazers"><img src="https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=flat-square&labelColor=343b41" alt="Stars: 98736"></a>
-<a href="https://github.com/Stirling-Tools/Stirling-PDF/network/members"><img src="https://img.shields.io/github/forks/Stirling-Tools/Stirling-PDF?style=flat-square&labelColor=343b41" alt="Forks: 9262"></a>
+<a href="https://github.com/Stirling-Tools/Stirling-PDF/stargazers"><img src="https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=flat-square&labelColor=343b41" alt="Stars: 98994"></a>
+<a href="https://github.com/Stirling-Tools/Stirling-PDF/network/members"><img src="https://img.shields.io/github/forks/Stirling-Tools/Stirling-PDF?style=flat-square&labelColor=343b41" alt="Forks: 9260"></a>
 </span>
 </div><br/>
 
@@ -51,8 +52,8 @@
 <img src="https://avatars.githubusercontent.com/u/23534030?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/PaddlePaddle/PaddleOCR">PaddlePaddle/PaddleOCR</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-03</small><br/><small>🏷️ <code>ai4science</code> <code>chineseocr</code> <code>document-parsing</code> <code>document-translation</code> <code>kie</code> <code>ocr</code></small><br/><br/>
 <span>
-<a href="https://github.com/PaddlePaddle/PaddleOCR/stargazers"><img src="https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=flat-square&labelColor=343b41" alt="Stars: 94335"></a>
-<a href="https://github.com/PaddlePaddle/PaddleOCR/network/members"><img src="https://img.shields.io/github/forks/PaddlePaddle/PaddleOCR?style=flat-square&labelColor=343b41" alt="Forks: 11812"></a>
+<a href="https://github.com/PaddlePaddle/PaddleOCR/stargazers"><img src="https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=flat-square&labelColor=343b41" alt="Stars: 94539"></a>
+<a href="https://github.com/PaddlePaddle/PaddleOCR/network/members"><img src="https://img.shields.io/github/forks/PaddlePaddle/PaddleOCR?style=flat-square&labelColor=343b41" alt="Forks: 11826"></a>
 </span>
 </div><br/>
 
@@ -60,17 +61,17 @@
 <img src="https://avatars.githubusercontent.com/u/17916698?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/chenfei-wu/TaskMatrix">chenfei-wu/TaskMatrix</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Visual ChatGPT connecting conversational LLMs with visual foundation models.</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2024-01-06</small><br/><br/>
 <span>
-<a href="https://github.com/chenfei-wu/TaskMatrix/stargazers"><img src="https://img.shields.io/github/stars/chenfei-wu/TaskMatrix?style=flat-square&labelColor=343b41" alt="Stars: 33858"></a>
-<a href="https://github.com/chenfei-wu/TaskMatrix/network/members"><img src="https://img.shields.io/github/forks/chenfei-wu/TaskMatrix?style=flat-square&labelColor=343b41" alt="Forks: 3172"></a>
+<a href="https://github.com/chenfei-wu/TaskMatrix/stargazers"><img src="https://img.shields.io/github/stars/chenfei-wu/TaskMatrix?style=flat-square&labelColor=343b41" alt="Stars: 33855"></a>
+<a href="https://github.com/chenfei-wu/TaskMatrix/network/members"><img src="https://img.shields.io/github/forks/chenfei-wu/TaskMatrix?style=flat-square&labelColor=343b41" alt="Forks: 3170"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/13245940?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/baidu/Unlimited-OCR">baidu/Unlimited-OCR</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-02</small><br/><br/>
+<em>Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><br/>
 <span>
-<a href="https://github.com/baidu/Unlimited-OCR/stargazers"><img src="https://img.shields.io/github/stars/baidu/Unlimited-OCR?style=flat-square&labelColor=343b41" alt="Stars: 33537"></a>
-<a href="https://github.com/baidu/Unlimited-OCR/network/members"><img src="https://img.shields.io/github/forks/baidu/Unlimited-OCR?style=flat-square&labelColor=343b41" alt="Forks: 3643"></a>
+<a href="https://github.com/baidu/Unlimited-OCR/stargazers"><img src="https://img.shields.io/github/stars/baidu/Unlimited-OCR?style=flat-square&labelColor=343b41" alt="Stars: 33662"></a>
+<a href="https://github.com/baidu/Unlimited-OCR/network/members"><img src="https://img.shields.io/github/forks/baidu/Unlimited-OCR?style=flat-square&labelColor=343b41" alt="Forks: 3658"></a>
 </span>
 </div><br/>
 
@@ -78,16 +79,16 @@
 <img src="https://avatars.githubusercontent.com/u/88699314?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/hpcaitech/Open-Sora">hpcaitech/Open-Sora</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Open-Sora: Democratizing Efficient Video Production for All</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-04-09</small><br/><br/>
 <span>
-<a href="https://github.com/hpcaitech/Open-Sora/stargazers"><img src="https://img.shields.io/github/stars/hpcaitech/Open-Sora?style=flat-square&labelColor=343b41" alt="Stars: 29982"></a>
+<a href="https://github.com/hpcaitech/Open-Sora/stargazers"><img src="https://img.shields.io/github/stars/hpcaitech/Open-Sora?style=flat-square&labelColor=343b41" alt="Stars: 29985"></a>
 <a href="https://github.com/hpcaitech/Open-Sora/network/members"><img src="https://img.shields.io/github/forks/hpcaitech/Open-Sora?style=flat-square&labelColor=343b41" alt="Forks: 3119"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/108653?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/lucidrains/vit-pytorch">lucidrains/vit-pytorch</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Implementation of Vision Transformer, a simple way to achieve SOTA in vision classification with only a single transformer encoder, in Pytorch</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-11</small><br/><small>🏷️ <code>artificial-intelligence</code> <code>attention-mechanism</code> <code>computer-vision</code> <code>image-classification</code> <code>transformers</code></small><br/><br/>
+<em>Implementation of Vision Transformer, a simple way to achieve SOTA in vision classification with only a single transformer encoder, in Pytorch</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>artificial-intelligence</code> <code>attention-mechanism</code> <code>computer-vision</code> <code>image-classification</code> <code>transformers</code></small><br/><br/>
 <span>
-<a href="https://github.com/lucidrains/vit-pytorch/stargazers"><img src="https://img.shields.io/github/stars/lucidrains/vit-pytorch?style=flat-square&labelColor=343b41" alt="Stars: 25599"></a>
+<a href="https://github.com/lucidrains/vit-pytorch/stargazers"><img src="https://img.shields.io/github/stars/lucidrains/vit-pytorch?style=flat-square&labelColor=343b41" alt="Stars: 25606"></a>
 <a href="https://github.com/lucidrains/vit-pytorch/network/members"><img src="https://img.shields.io/github/forks/lucidrains/vit-pytorch?style=flat-square&labelColor=343b41" alt="Forks: 3485"></a>
 </span>
 </div><br/>
@@ -96,44 +97,44 @@
 <img src="https://avatars.githubusercontent.com/u/135057108?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/firecrawl/pdf-inspector">firecrawl/pdf-inspector</a> 🔥🔥</strong> <br/><br/>
 <em>Fast Rust library for PDF inspection, classification, and text extraction. Intelligently detects scanned vs text-based PDFs to enable smart routing decisions.</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-10</small><br/><small>🏷️ <code>markdown</code> <code>nodejs</code> <code>ocr-routing</code> <code>pdf</code> <code>pdf-classification</code> <code>pdf-extraction</code></small><br/><br/>
 <span>
-<a href="https://github.com/firecrawl/pdf-inspector/stargazers"><img src="https://img.shields.io/github/stars/firecrawl/pdf-inspector?style=flat-square&labelColor=343b41" alt="Stars: 20350"></a>
-<a href="https://github.com/firecrawl/pdf-inspector/network/members"><img src="https://img.shields.io/github/forks/firecrawl/pdf-inspector?style=flat-square&labelColor=343b41" alt="Forks: 1411"></a>
+<a href="https://github.com/firecrawl/pdf-inspector/stargazers"><img src="https://img.shields.io/github/stars/firecrawl/pdf-inspector?style=flat-square&labelColor=343b41" alt="Stars: 20386"></a>
+<a href="https://github.com/firecrawl/pdf-inspector/network/members"><img src="https://img.shields.io/github/forks/firecrawl/pdf-inspector?style=flat-square&labelColor=343b41" alt="Forks: 1418"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/2386538?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/krillinai/OpenCreator">krillinai/OpenCreator</a> 🔥🔥</strong> <br/><br/>
-<em>Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-11</small><br/><small>🏷️ <code>agent-skills</code> <code>codex-cli</code> <code>deskop-app</code> <code>dubbing</code> <code>image-generation</code> <code>localization</code></small><br/><br/>
+<em>Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>agent-skills</code> <code>codex-cli</code> <code>deskop-app</code> <code>dubbing</code> <code>image-generation</code> <code>localization</code></small><br/><br/>
 <span>
-<a href="https://github.com/krillinai/OpenCreator/stargazers"><img src="https://img.shields.io/github/stars/krillinai/OpenCreator?style=flat-square&labelColor=343b41" alt="Stars: 15067"></a>
-<a href="https://github.com/krillinai/OpenCreator/network/members"><img src="https://img.shields.io/github/forks/krillinai/OpenCreator?style=flat-square&labelColor=343b41" alt="Forks: 1727"></a>
+<a href="https://github.com/krillinai/OpenCreator/stargazers"><img src="https://img.shields.io/github/stars/krillinai/OpenCreator?style=flat-square&labelColor=343b41" alt="Stars: 15101"></a>
+<a href="https://github.com/krillinai/OpenCreator/network/members"><img src="https://img.shields.io/github/forks/krillinai/OpenCreator?style=flat-square&labelColor=343b41" alt="Forks: 1730"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/55443902?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/openvinotoolkit/openvino">openvinotoolkit/openvino</a> 🔥🔥</strong> <br/><br/>
-<em>OpenVINO™ is an open source toolkit for optimizing and deploying AI inference</em><br/><small><code>C++</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-12</small><br/><small>🏷️ <code>ai</code> <code>computer-vision</code> <code>deep-learning</code> <code>deploy-ai</code> <code>diffusion-models</code> <code>generative-ai</code></small><br/><br/>
+<em>OpenVINO™ is an open source toolkit for optimizing and deploying AI inference</em><br/><small><code>C++</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>ai</code> <code>computer-vision</code> <code>deep-learning</code> <code>deploy-ai</code> <code>diffusion-models</code> <code>generative-ai</code></small><br/><br/>
 <span>
-<a href="https://github.com/openvinotoolkit/openvino/stargazers"><img src="https://img.shields.io/github/stars/openvinotoolkit/openvino?style=flat-square&labelColor=343b41" alt="Stars: 13853"></a>
-<a href="https://github.com/openvinotoolkit/openvino/network/members"><img src="https://img.shields.io/github/forks/openvinotoolkit/openvino?style=flat-square&labelColor=343b41" alt="Forks: 3968"></a>
+<a href="https://github.com/openvinotoolkit/openvino/stargazers"><img src="https://img.shields.io/github/stars/openvinotoolkit/openvino?style=flat-square&labelColor=343b41" alt="Stars: 13873"></a>
+<a href="https://github.com/openvinotoolkit/openvino/network/members"><img src="https://img.shields.io/github/forks/openvinotoolkit/openvino?style=flat-square&labelColor=343b41" alt="Forks: 3983"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/176631703?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/datalab-to/chandra">datalab-to/chandra</a> 🔥🔥</strong> <br/><br/>
-<em>OCR model that handles complex tables, forms, handwriting with full layout.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-11</small><br/><small>🏷️ <code>ai</code> <code>document-ai</code> <code>document-parsing</code> <code>form-extraction</code> <code>handwriting-recognition</code> <code>layout-analysis</code></small><br/><br/>
+<em>OCR model that handles complex tables, forms, handwriting with full layout.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>ai</code> <code>document-ai</code> <code>document-parsing</code> <code>form-extraction</code> <code>handwriting-recognition</code> <code>layout-analysis</code></small><br/><br/>
 <span>
-<a href="https://github.com/datalab-to/chandra/stargazers"><img src="https://img.shields.io/github/stars/datalab-to/chandra?style=flat-square&labelColor=343b41" alt="Stars: 12842"></a>
+<a href="https://github.com/datalab-to/chandra/stargazers"><img src="https://img.shields.io/github/stars/datalab-to/chandra?style=flat-square&labelColor=343b41" alt="Stars: 12863"></a>
 <a href="https://github.com/datalab-to/chandra/network/members"><img src="https://img.shields.io/github/forks/datalab-to/chandra?style=flat-square&labelColor=343b41" alt="Forks: 1274"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/16943930?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/facebookresearch/sam3">facebookresearch/sam3</a> 🔥🔥</strong> <br/><br/>
-<em>The repository provides code for running inference and finetuning with the Meta Segment Anything Model 3 (SAM 3), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-11</small><br/><br/>
+<em>The repository provides code for running inference and finetuning with the Meta Segment Anything Model 3 (SAM 3), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><br/>
 <span>
-<a href="https://github.com/facebookresearch/sam3/stargazers"><img src="https://img.shields.io/github/stars/facebookresearch/sam3?style=flat-square&labelColor=343b41" alt="Stars: 12540"></a>
-<a href="https://github.com/facebookresearch/sam3/network/members"><img src="https://img.shields.io/github/forks/facebookresearch/sam3?style=flat-square&labelColor=343b41" alt="Forks: 1909"></a>
+<a href="https://github.com/facebookresearch/sam3/stargazers"><img src="https://img.shields.io/github/stars/facebookresearch/sam3?style=flat-square&labelColor=343b41" alt="Stars: 12564"></a>
+<a href="https://github.com/facebookresearch/sam3/network/members"><img src="https://img.shields.io/github/forks/facebookresearch/sam3?style=flat-square&labelColor=343b41" alt="Forks: 1912"></a>
 </span>
 </div><br/>
 
@@ -141,17 +142,17 @@
 <img src="https://avatars.githubusercontent.com/u/152649903?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/getomni-ai/zerox">getomni-ai/zerox</a> 🔥🔥</strong> <br/><br/>
 <em>OCR &amp; Document Extraction using vision models</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2025-05-20</small><br/><small>🏷️ <code>ocr</code> <code>pdf</code></small><br/><br/>
 <span>
-<a href="https://github.com/getomni-ai/zerox/stargazers"><img src="https://img.shields.io/github/stars/getomni-ai/zerox?style=flat-square&labelColor=343b41" alt="Stars: 12247"></a>
+<a href="https://github.com/getomni-ai/zerox/stargazers"><img src="https://img.shields.io/github/stars/getomni-ai/zerox?style=flat-square&labelColor=343b41" alt="Stars: 12245"></a>
 <a href="https://github.com/getomni-ai/zerox/network/members"><img src="https://img.shields.io/github/forks/getomni-ai/zerox?style=flat-square&labelColor=343b41" alt="Forks: 840"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/175308387?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/qubvel-org/segmentation_models.pytorch">qubvel-org/segmentation_models.pytorch</a> 🔥🔥</strong> <br/><br/>
-<em>Semantic segmentation models with 500+ pretrained convolutional and transformer-based backbones.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-08</small><br/><small>🏷️ <code>computer-vision</code> <code>deeplab-v3-plus</code> <code>deeplabv3</code> <code>dpt</code> <code>fpn</code> <code>image-processing</code></small><br/><br/>
+<em>Semantic segmentation models with 500+ pretrained convolutional and transformer-based backbones.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>computer-vision</code> <code>deeplab-v3-plus</code> <code>deeplabv3</code> <code>dpt</code> <code>fpn</code> <code>image-processing</code></small><br/><br/>
 <span>
-<a href="https://github.com/qubvel-org/segmentation_models.pytorch/stargazers"><img src="https://img.shields.io/github/stars/qubvel-org/segmentation_models.pytorch?style=flat-square&labelColor=343b41" alt="Stars: 11835"></a>
-<a href="https://github.com/qubvel-org/segmentation_models.pytorch/network/members"><img src="https://img.shields.io/github/forks/qubvel-org/segmentation_models.pytorch?style=flat-square&labelColor=343b41" alt="Forks: 1857"></a>
+<a href="https://github.com/qubvel-org/segmentation_models.pytorch/stargazers"><img src="https://img.shields.io/github/stars/qubvel-org/segmentation_models.pytorch?style=flat-square&labelColor=343b41" alt="Stars: 11841"></a>
+<a href="https://github.com/qubvel-org/segmentation_models.pytorch/network/members"><img src="https://img.shields.io/github/forks/qubvel-org/segmentation_models.pytorch?style=flat-square&labelColor=343b41" alt="Forks: 1860"></a>
 </span>
 </div><br/>
 
@@ -159,8 +160,8 @@
 <img src="https://avatars.githubusercontent.com/u/2695301?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/NVlabs/Sana">NVlabs/Sana</a> 🔥🔥</strong> <br/><br/>
 <em>SANA &amp; Sol: Efficient Generative Models and Full-Stack Training &amp; Inference Engines for Image, Video, World Modeling and Robotics</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-11</small><br/><small>🏷️ <code>diffusion</code> <code>dit</code> <code>linear-transformer</code> <code>nvfp4</code> <code>pytorch</code> <code>reinforcement-learning</code></small><br/><br/>
 <span>
-<a href="https://github.com/NVlabs/Sana/stargazers"><img src="https://img.shields.io/github/stars/NVlabs/Sana?style=flat-square&labelColor=343b41" alt="Stars: 10029"></a>
-<a href="https://github.com/NVlabs/Sana/network/members"><img src="https://img.shields.io/github/forks/NVlabs/Sana?style=flat-square&labelColor=343b41" alt="Forks: 830"></a>
+<a href="https://github.com/NVlabs/Sana/stargazers"><img src="https://img.shields.io/github/stars/NVlabs/Sana?style=flat-square&labelColor=343b41" alt="Stars: 10042"></a>
+<a href="https://github.com/NVlabs/Sana/network/members"><img src="https://img.shields.io/github/forks/NVlabs/Sana?style=flat-square&labelColor=343b41" alt="Forks: 831"></a>
 </span>
 </div><br/>
 
@@ -168,35 +169,35 @@
 <img src="https://avatars.githubusercontent.com/u/53104118?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/roboflow/notebooks">roboflow/notebooks</a> 🔥🔥</strong> <br/><br/>
 <em>A collection of tutorials on state-of-the-art computer vision models and techniques. Explore everything from foundational architectures like ResNet to cutting-edge models like RF-DETR, YOLO11, SAM 3, and Qwen3-VL.</em><br/><small><code>Jupyter Notebook</code> &nbsp;•&nbsp; 🕒 Updated 2026-09-22</small><br/><small>🏷️ <code>automatic-labeling-system</code> <code>computer-vision</code> <code>deep-learning</code> <code>deep-neural-networks</code> <code>google-colab</code> <code>image-classification</code></small><br/><br/>
 <span>
-<a href="https://github.com/roboflow/notebooks/stargazers"><img src="https://img.shields.io/github/stars/roboflow/notebooks?style=flat-square&labelColor=343b41" alt="Stars: 9776"></a>
+<a href="https://github.com/roboflow/notebooks/stargazers"><img src="https://img.shields.io/github/stars/roboflow/notebooks?style=flat-square&labelColor=343b41" alt="Stars: 9782"></a>
 <a href="https://github.com/roboflow/notebooks/network/members"><img src="https://img.shields.io/github/forks/roboflow/notebooks?style=flat-square&labelColor=343b41" alt="Forks: 1508"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/87350760?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/RapidAI/RapidOCR">RapidAI/RapidOCR</a> 🔥🔥</strong> <br/><br/>
-<em>📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>chineseocr</code> <code>crnn</code> <code>dbnet</code> <code>easyocr</code> <code>mnn</code> <code>ocr</code></small><br/><br/>
+<em>📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>chineseocr</code> <code>crnn</code> <code>dbnet</code> <code>easyocr</code> <code>mnn</code> <code>ocr</code></small><br/><br/>
 <span>
-<a href="https://github.com/RapidAI/RapidOCR/stargazers"><img src="https://img.shields.io/github/stars/RapidAI/RapidOCR?style=flat-square&labelColor=343b41" alt="Stars: 8795"></a>
-<a href="https://github.com/RapidAI/RapidOCR/network/members"><img src="https://img.shields.io/github/forks/RapidAI/RapidOCR?style=flat-square&labelColor=343b41" alt="Forks: 796"></a>
+<a href="https://github.com/RapidAI/RapidOCR/stargazers"><img src="https://img.shields.io/github/stars/RapidAI/RapidOCR?style=flat-square&labelColor=343b41" alt="Stars: 8836"></a>
+<a href="https://github.com/RapidAI/RapidOCR/network/members"><img src="https://img.shields.io/github/forks/RapidAI/RapidOCR?style=flat-square&labelColor=343b41" alt="Forks: 798"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/57876960?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/vladmandic/sdnext">vladmandic/sdnext</a> 🔥🔥</strong> <br/><br/>
-<em>SD.Next: All-in-one WebUI for AI generative image and video creation, captioning and processing</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>ai-art</code> <code>caption</code> <code>diffusers</code> <code>generative-art</code> <code>python</code> <code>pytorch</code></small><br/><br/>
+<em>SD.Next: All-in-one WebUI for AI generative image and video creation, captioning and processing</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>ai-art</code> <code>caption</code> <code>diffusers</code> <code>generative-art</code> <code>python</code> <code>pytorch</code></small><br/><br/>
 <span>
-<a href="https://github.com/vladmandic/sdnext/stargazers"><img src="https://img.shields.io/github/stars/vladmandic/sdnext?style=flat-square&labelColor=343b41" alt="Stars: 7397"></a>
-<a href="https://github.com/vladmandic/sdnext/network/members"><img src="https://img.shields.io/github/forks/vladmandic/sdnext?style=flat-square&labelColor=343b41" alt="Forks: 586"></a>
+<a href="https://github.com/vladmandic/sdnext/stargazers"><img src="https://img.shields.io/github/stars/vladmandic/sdnext?style=flat-square&labelColor=343b41" alt="Stars: 7398"></a>
+<a href="https://github.com/vladmandic/sdnext/network/members"><img src="https://img.shields.io/github/forks/vladmandic/sdnext?style=flat-square&labelColor=343b41" alt="Forks: 589"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/163981778?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/TMElyralab/MuseTalk">TMElyralab/MuseTalk</a> 🔥🔥</strong> <br/><br/>
-<em>MuseTalk: Real-Time High Quality Lip Synchorization with Latent Space Inpainting</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-11-30</small><br/><small>🏷️ <code>lip-sync</code> <code>virtualhumans</code></small><br/><br/>
+<em>MuseTalk: Real-Time High Quality Lip Synchorization with Latent Space Inpainting</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>lip-sync</code> <code>virtualhumans</code></small><br/><br/>
 <span>
-<a href="https://github.com/TMElyralab/MuseTalk/stargazers"><img src="https://img.shields.io/github/stars/TMElyralab/MuseTalk?style=flat-square&labelColor=343b41" alt="Stars: 7211"></a>
-<a href="https://github.com/TMElyralab/MuseTalk/network/members"><img src="https://img.shields.io/github/forks/TMElyralab/MuseTalk?style=flat-square&labelColor=343b41" alt="Forks: 1063"></a>
+<a href="https://github.com/TMElyralab/MuseTalk/stargazers"><img src="https://img.shields.io/github/stars/TMElyralab/MuseTalk?style=flat-square&labelColor=343b41" alt="Stars: 7250"></a>
+<a href="https://github.com/TMElyralab/MuseTalk/network/members"><img src="https://img.shields.io/github/forks/TMElyralab/MuseTalk?style=flat-square&labelColor=343b41" alt="Forks: 1067"></a>
 </span>
 </div><br/>
 
@@ -204,7 +205,7 @@
 <img src="https://avatars.githubusercontent.com/u/64773373?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/imanoop7/Ollama-OCR">imanoop7/Ollama-OCR</a> 🔥</strong> <br/><br/>
 <em>Optical Character Recognition (OCR) pipeline powered by local vision models via Ollama.</em><br/><small><code>Jupyter Notebook</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2025-03-17</small><br/><br/>
 <span>
-<a href="https://github.com/imanoop7/Ollama-OCR/stargazers"><img src="https://img.shields.io/github/stars/imanoop7/Ollama-OCR?style=flat-square&labelColor=343b41" alt="Stars: 2789"></a>
+<a href="https://github.com/imanoop7/Ollama-OCR/stargazers"><img src="https://img.shields.io/github/stars/imanoop7/Ollama-OCR?style=flat-square&labelColor=343b41" alt="Stars: 2791"></a>
 <a href="https://github.com/imanoop7/Ollama-OCR/network/members"><img src="https://img.shields.io/github/forks/imanoop7/Ollama-OCR?style=flat-square&labelColor=343b41" alt="Forks: 328"></a>
 </span>
 </div><br/>
@@ -220,9 +221,9 @@
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/176631703?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/datalab-to/lift">datalab-to/lift</a> 🔥</strong> <br/><br/>
-<em>Extract structured data from documents quickly and accurately.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-11</small><br/><small>🏷️ <code>ai</code> <code>extract</code> <code>ocr</code> <code>pdf</code> <code>python</code></small><br/><br/>
+<em>Extract structured data from documents quickly and accurately.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>ai</code> <code>extract</code> <code>ocr</code> <code>pdf</code> <code>python</code></small><br/><br/>
 <span>
-<a href="https://github.com/datalab-to/lift/stargazers"><img src="https://img.shields.io/github/stars/datalab-to/lift?style=flat-square&labelColor=343b41" alt="Stars: 1301"></a>
+<a href="https://github.com/datalab-to/lift/stargazers"><img src="https://img.shields.io/github/stars/datalab-to/lift?style=flat-square&labelColor=343b41" alt="Stars: 1303"></a>
 <a href="https://github.com/datalab-to/lift/network/members"><img src="https://img.shields.io/github/forks/datalab-to/lift?style=flat-square&labelColor=343b41" alt="Forks: 126"></a>
 </span>
 </div><br/>
@@ -242,6 +243,15 @@
 <span>
 <a href="https://github.com/vlm-run/vlmrun-hub/stargazers"><img src="https://img.shields.io/github/stars/vlm-run/vlmrun-hub?style=flat-square&labelColor=343b41" alt="Stars: 555"></a>
 <a href="https://github.com/vlm-run/vlmrun-hub/network/members"><img src="https://img.shields.io/github/forks/vlm-run/vlmrun-hub?style=flat-square&labelColor=343b41" alt="Forks: 25"></a>
+</span>
+</div><br/>
+
+<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
+<img src="https://avatars.githubusercontent.com/u/5618143?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/afizs/docnano">afizs/docnano</a> </strong> <br/><br/>
+<em>A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><br/>
+<span>
+<a href="https://github.com/afizs/docnano/stargazers"><img src="https://img.shields.io/github/stars/afizs/docnano?style=flat-square&labelColor=343b41" alt="Stars: 25"></a>
+<a href="https://github.com/afizs/docnano/network/members"><img src="https://img.shields.io/github/forks/afizs/docnano?style=flat-square&labelColor=343b41" alt="Forks: 7"></a>
 </span>
 </div><br/>
 

@@ -8,10 +8,10 @@
 
 | Repository | Stars | Language | Updated | Description |
 | :--- | ---: | :--- | :--- | :--- |
-| [**LadybirdBrowser/ladybird**](https://github.com/LadybirdBrowser/ladybird) | ⭐ 72k | Rust | 2026-12-13 | Truly independent web browser |
-| [**odoo/odoo**](https://github.com/odoo/odoo) | ⭐ 56k | Python | 2026-12-13 | Odoo. Open Source Apps To Grow Your Business. |
-| [**antiwork/gumroad**](https://github.com/antiwork/gumroad) | ⭐ 10k | Ruby | 2026-12-13 | See what sticks |
-| [**Darwin-Agent/HarnessX**](https://github.com/Darwin-Agent/HarnessX) | ⭐ 520 | Python | 2026-11-03 | HarnessX is a harness foundry: forge any number of agent harnesses from reusable proc... |
+| [**LadybirdBrowser/ladybird**](https://github.com/LadybirdBrowser/ladybird) | ⭐ 72k | Rust | 2026-12-16 | Truly independent web browser |
+| [**odoo/odoo**](https://github.com/odoo/odoo) | ⭐ 57k | Python | 2026-12-16 | Odoo. Open Source Apps To Grow Your Business. |
+| [**antiwork/gumroad**](https://github.com/antiwork/gumroad) | ⭐ 10k | Ruby | 2026-12-16 | See what sticks |
+| [**Darwin-Agent/HarnessX**](https://github.com/Darwin-Agent/HarnessX) | ⭐ 523 | Python | 2026-11-03 | HarnessX is a harness foundry: forge any number of agent harnesses from reusable proc... |
 
 </details>
 
@@ -19,28 +19,28 @@
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/134672918?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/LadybirdBrowser/ladybird">LadybirdBrowser/ladybird</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Truly independent web browser</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ BSD-2-Clause &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>browser</code> <code>browser-engine</code></small><br/><br/>
+<em>Truly independent web browser</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ BSD-2-Clause &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>browser</code> <code>browser-engine</code></small><br/><br/>
 <span>
-<a href="https://github.com/LadybirdBrowser/ladybird/stargazers"><img src="https://img.shields.io/github/stars/LadybirdBrowser/ladybird?style=flat-square&labelColor=343b41" alt="Stars: 71547"></a>
-<a href="https://github.com/LadybirdBrowser/ladybird/network/members"><img src="https://img.shields.io/github/forks/LadybirdBrowser/ladybird?style=flat-square&labelColor=343b41" alt="Forks: 3466"></a>
+<a href="https://github.com/LadybirdBrowser/ladybird/stargazers"><img src="https://img.shields.io/github/stars/LadybirdBrowser/ladybird?style=flat-square&labelColor=343b41" alt="Stars: 71938"></a>
+<a href="https://github.com/LadybirdBrowser/ladybird/network/members"><img src="https://img.shields.io/github/forks/LadybirdBrowser/ladybird?style=flat-square&labelColor=343b41" alt="Forks: 3473"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/6368483?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/odoo/odoo">odoo/odoo</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Odoo. Open Source Apps To Grow Your Business.</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>apps</code> <code>business</code> <code>erp</code> <code>management</code> <code>odoo</code> <code>odoo-apps</code></small><br/><br/>
+<em>Odoo. Open Source Apps To Grow Your Business.</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>apps</code> <code>business</code> <code>erp</code> <code>management</code> <code>odoo</code> <code>odoo-apps</code></small><br/><br/>
 <span>
-<a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=flat-square&labelColor=343b41" alt="Stars: 56471"></a>
-<a href="https://github.com/odoo/odoo/network/members"><img src="https://img.shields.io/github/forks/odoo/odoo?style=flat-square&labelColor=343b41" alt="Forks: 34560"></a>
+<a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=flat-square&labelColor=343b41" alt="Stars: 56521"></a>
+<a href="https://github.com/odoo/odoo/network/members"><img src="https://img.shields.io/github/forks/odoo/odoo?style=flat-square&labelColor=343b41" alt="Forks: 34576"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/1178890?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/antiwork/gumroad">antiwork/gumroad</a> 🔥🔥</strong> <br/><br/>
-<em>See what sticks</em><br/><small><code>Ruby</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><br/>
+<em>See what sticks</em><br/><small><code>Ruby</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><br/>
 <span>
-<a href="https://github.com/antiwork/gumroad/stargazers"><img src="https://img.shields.io/github/stars/antiwork/gumroad?style=flat-square&labelColor=343b41" alt="Stars: 10295"></a>
-<a href="https://github.com/antiwork/gumroad/network/members"><img src="https://img.shields.io/github/forks/antiwork/gumroad?style=flat-square&labelColor=343b41" alt="Forks: 2147"></a>
+<a href="https://github.com/antiwork/gumroad/stargazers"><img src="https://img.shields.io/github/stars/antiwork/gumroad?style=flat-square&labelColor=343b41" alt="Stars: 10309"></a>
+<a href="https://github.com/antiwork/gumroad/network/members"><img src="https://img.shields.io/github/forks/antiwork/gumroad?style=flat-square&labelColor=343b41" alt="Forks: 2149"></a>
 </span>
 </div><br/>
 
@@ -48,8 +48,8 @@
 <img src="https://avatars.githubusercontent.com/u/273302328?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/Darwin-Agent/HarnessX">Darwin-Agent/HarnessX</a> </strong> <br/><br/>
 <em>HarnessX is a harness foundry: forge any number of agent harnesses from reusable processors and bundles, pair each with any model, and evolve them through training.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-11-03</small><br/><br/>
 <span>
-<a href="https://github.com/Darwin-Agent/HarnessX/stargazers"><img src="https://img.shields.io/github/stars/Darwin-Agent/HarnessX?style=flat-square&labelColor=343b41" alt="Stars: 520"></a>
-<a href="https://github.com/Darwin-Agent/HarnessX/network/members"><img src="https://img.shields.io/github/forks/Darwin-Agent/HarnessX?style=flat-square&labelColor=343b41" alt="Forks: 62"></a>
+<a href="https://github.com/Darwin-Agent/HarnessX/stargazers"><img src="https://img.shields.io/github/stars/Darwin-Agent/HarnessX?style=flat-square&labelColor=343b41" alt="Stars: 523"></a>
+<a href="https://github.com/Darwin-Agent/HarnessX/network/members"><img src="https://img.shields.io/github/forks/Darwin-Agent/HarnessX?style=flat-square&labelColor=343b41" alt="Forks: 63"></a>
 </span>
 </div><br/>
 

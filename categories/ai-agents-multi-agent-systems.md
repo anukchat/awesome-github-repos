@@ -1,129 +1,130 @@
 <p align="center"><img src="../assets/awesome-logo.png" width="100" alt="Awesome Repos"/></p>
 <h1 align="center">🤖 AI Agents & Multi-Agent Systems</h1>
 <p align="center"><i>Autonomous agents, agent orchestration, frameworks, agent education.</i></p>
-<p align="center"><strong>180 Curated Repositories</strong> &nbsp;•&nbsp; <a href="../README.md">← Back to Main Page</a> &nbsp;•&nbsp; <a href="https://anukchat.github.io/awesome-github-repos/?category=AI%20Agents%20%26%20Multi-Agent%20Systems">🌐 View in Web Explorer</a></p>
+<p align="center"><strong>181 Curated Repositories</strong> &nbsp;•&nbsp; <a href="../README.md">← Back to Main Page</a> &nbsp;•&nbsp; <a href="https://anukchat.github.io/awesome-github-repos/?category=AI%20Agents%20%26%20Multi-Agent%20Systems">🌐 View in Web Explorer</a></p>
 
 <details>
-<summary><strong>📋 Quick Index (180 repositories, sorted by stars)</strong></summary>
+<summary><strong>📋 Quick Index (181 repositories, sorted by stars)</strong></summary>
 
 | Repository | Stars | Language | Updated | Description |
 | :--- | ---: | :--- | :--- | :--- |
-| [**morluto/rea**](https://github.com/morluto/rea) | ⭐ 498k | TypeScript | 2026-12-13 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down t... |
-| [**openclaw/openclaw**](https://github.com/openclaw/openclaw) | ⭐ 396k | TypeScript | 2026-12-13 | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 |
-| [**mattpocock/skills**](https://github.com/mattpocock/skills) | ⭐ 346k | Shell | 2026-12-13 | Skills for Real Engineers. Straight from my .agents directory. |
-| [**obra/superpowers**](https://github.com/obra/superpowers) | ⭐ 337k | Shell | 2026-12-12 | An agentic skills framework &amp; software development methodology that works. |
-| [**deepseek-ai/deepseek-harness**](https://github.com/deepseek-ai/deepseek-harness) | ⭐ 294k | TypeScript | 2026-12-12 | DeepSeek Harness: Everything is a Plugin. |
-| [**NousResearch/hermes-agent**](https://github.com/NousResearch/hermes-agent) | ⭐ 271k | Python | 2026-12-13 | The agent that grows with you |
-| [**anomalyco/opencode**](https://github.com/anomalyco/opencode) | ⭐ 233k | Rust | 2026-12-13 | The open source coding agent. |
-| [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) | ⭐ 211k | JavaScript | 2026-12-13 | Makes your AI agent think like the laziest senior dev in the room. The best code is t... |
-| [**anthropics/skills**](https://github.com/anthropics/skills) | ⭐ 208k | Python | 2026-12-04 | Public repository for Agent Skills |
-| [**Significant-Gravitas/AutoGPT**](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 188k | Python | 2026-12-13 | AutoGPT gives you a team of AI experts for research, content, sales, and operations.... |
-| [**stablyai/orca**](https://github.com/stablyai/orca) | ⭐ 179k | TypeScript | 2026-12-13 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok,... |
-| [**msitarzewski/agency-agents**](https://github.com/msitarzewski/agency-agents) | ⭐ 175k | Shell | 2026-12-03 | A complete AI agency at your fingertips - From frontend wizards to Reddit community n... |
-| [**anthropics/claude-code**](https://github.com/anthropics/claude-code) | ⭐ 159k | TypeScript | 2026-12-13 | Claude Code is an agentic coding tool that lives in your terminal, understands your c... |
-| [**github/spec-kit**](https://github.com/github/spec-kit) | ⭐ 155k | Python | 2026-12-11 | 💫 Toolkit to help you get started with SDD or any other process! |
-| [**earendil-works/pi**](https://github.com/earendil-works/pi) | ⭐ 127k | TypeScript | 2026-12-13 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
-| [**pbakaus/impeccable**](https://github.com/pbakaus/impeccable) | ⭐ 126k | Rust | 2026-12-13 | The design vocabulary for your coding agent. Steer with polish and bolder, review wit... |
-| [**addyosmani/agent-skills**](https://github.com/addyosmani/agent-skills) | ⭐ 124k | JavaScript | 2026-12-03 | Production-grade engineering skills for AI coding agents. |
-| [**browser-use/browser-use**](https://github.com/browser-use/browser-use) | ⭐ 123k | Python | 2026-12-12 | Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Benc... |
-| [**paperclipai/paperclip**](https://github.com/paperclipai/paperclip) | ⭐ 121k | TypeScript | 2026-12-13 | The open-source app everyone uses to manage agents at work |
-| [**OpenHands/OpenHands**](https://github.com/OpenHands/OpenHands) | ⭐ 95k | TypeScript | 2026-12-13 | 🙌 OpenHands: AI-Driven Development |
-| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86k | Python | 2026-12-13 | An open-source long-horizon SuperAgent harness that researches, codes, and creates. W... |
-| [**ruvnet/ruflo**](https://github.com/ruvnet/ruflo) | ⭐ 84k | TypeScript | 2026-12-13 | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate aut... |
-| [**mvanhorn/last30days-skill**](https://github.com/mvanhorn/last30days-skill) | ⭐ 84k | Python | 2026-12-13 | The #1 agentic social search engine. AI agent skill that researches any topic across... |
-| [**blader/humanizer**](https://github.com/blader/humanizer) | ⭐ 80k | Python | 2026-12-13 | Agent skill that removes signs of AI-generated writing from text |
-| [**mem0ai/mem0**](https://github.com/mem0ai/mem0) | ⭐ 70k | Python | 2026-12-11 | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps... |
-| [**Nutlope/hallmark**](https://github.com/Nutlope/hallmark) | ⭐ 70k | CSS | 2026-11-11 | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
-| [**shanraisshan/claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | ⭐ 70k | HTML | 2026-12-13 | from vibe coding to agentic engineering - practice makes claude perfect |
-| [**openinterpreter/openinterpreter**](https://github.com/openinterpreter/openinterpreter) | ⭐ 69k | Rust | 2026-12-13 | A coding agent for open models like Kimi K3.1 and GLM 5.3 |
-| [**coreyhaines31/marketingskills**](https://github.com/coreyhaines31/marketingskills) | ⭐ 66k | JavaScript | 2026-12-11 | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and... |
+| [**morluto/rea**](https://github.com/morluto/rea) | ⭐ 501k | TypeScript | 2026-12-16 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down t... |
+| [**openclaw/openclaw**](https://github.com/openclaw/openclaw) | ⭐ 396k | TypeScript | 2026-12-16 | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 |
+| [**mattpocock/skills**](https://github.com/mattpocock/skills) | ⭐ 349k | Shell | 2026-12-16 | Skills for Real Engineers. Straight from my .agents directory. |
+| [**obra/superpowers**](https://github.com/obra/superpowers) | ⭐ 339k | Shell | 2026-12-15 | An agentic skills framework &amp; software development methodology that works. |
+| [**deepseek-ai/deepseek-harness**](https://github.com/deepseek-ai/deepseek-harness) | ⭐ 296k | TypeScript | 2026-12-16 | DeepSeek Harness: Everything is a Plugin. |
+| [**NousResearch/hermes-agent**](https://github.com/NousResearch/hermes-agent) | ⭐ 273k | Python | 2026-12-16 | The agent that grows with you |
+| [**anomalyco/opencode**](https://github.com/anomalyco/opencode) | ⭐ 233k | Rust | 2026-12-16 | The open source coding agent. |
+| [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) | ⭐ 214k | JavaScript | 2026-12-14 | Makes your AI agent think like the laziest senior dev in the room. The best code is t... |
+| [**anthropics/skills**](https://github.com/anthropics/skills) | ⭐ 209k | Python | 2026-12-04 | Public repository for Agent Skills |
+| [**Significant-Gravitas/AutoGPT**](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 189k | Python | 2026-12-16 | AutoGPT gives you a team of AI experts for research, content, sales, and operations.... |
+| [**stablyai/orca**](https://github.com/stablyai/orca) | ⭐ 188k | TypeScript | 2026-12-16 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok,... |
+| [**msitarzewski/agency-agents**](https://github.com/msitarzewski/agency-agents) | ⭐ 176k | Shell | 2026-12-03 | A complete AI agency at your fingertips - From frontend wizards to Reddit community n... |
+| [**anthropics/claude-code**](https://github.com/anthropics/claude-code) | ⭐ 159k | TypeScript | 2026-12-15 | Claude Code is an agentic coding tool that lives in your terminal, understands your c... |
+| [**github/spec-kit**](https://github.com/github/spec-kit) | ⭐ 156k | Python | 2026-12-15 | 💫 Toolkit to help you get started with SDD or any other process! |
+| [**earendil-works/pi**](https://github.com/earendil-works/pi) | ⭐ 127k | TypeScript | 2026-12-16 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| [**pbakaus/impeccable**](https://github.com/pbakaus/impeccable) | ⭐ 127k | Rust | 2026-12-16 | The design vocabulary for your coding agent. Steer with polish and bolder, review wit... |
+| [**addyosmani/agent-skills**](https://github.com/addyosmani/agent-skills) | ⭐ 125k | JavaScript | 2026-12-03 | Production-grade engineering skills for AI coding agents. |
+| [**browser-use/browser-use**](https://github.com/browser-use/browser-use) | ⭐ 124k | Python | 2026-12-16 | Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Benc... |
+| [**paperclipai/paperclip**](https://github.com/paperclipai/paperclip) | ⭐ 122k | TypeScript | 2026-12-16 | The open-source app everyone uses to manage agents at work |
+| [**pingdotgg/t3code**](https://github.com/pingdotgg/t3code) | ⭐ 102k | TypeScript | 2026-12-16 | The best way to control Claude Code, Codex and more from any computer or phone |
+| [**OpenHands/OpenHands**](https://github.com/OpenHands/OpenHands) | ⭐ 96k | TypeScript | 2026-12-16 | 🙌 OpenHands: AI-Driven Development |
+| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 87k | Python | 2026-12-16 | An open-source long-horizon SuperAgent harness that researches, codes, and creates. W... |
+| [**mvanhorn/last30days-skill**](https://github.com/mvanhorn/last30days-skill) | ⭐ 85k | Python | 2026-12-16 | The #1 agentic social search engine. AI agent skill that researches any topic across... |
+| [**ruvnet/ruflo**](https://github.com/ruvnet/ruflo) | ⭐ 84k | TypeScript | 2026-12-16 | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate aut... |
+| [**blader/humanizer**](https://github.com/blader/humanizer) | ⭐ 81k | Python | 2026-12-13 | Agent skill that removes signs of AI-generated writing from text |
+| [**Nutlope/hallmark**](https://github.com/Nutlope/hallmark) | ⭐ 71k | CSS | 2026-11-11 | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
+| [**shanraisshan/claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | ⭐ 71k | HTML | 2026-12-16 | from vibe coding to agentic engineering - practice makes claude perfect |
+| [**mem0ai/mem0**](https://github.com/mem0ai/mem0) | ⭐ 71k | Python | 2026-12-16 | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps... |
+| [**openinterpreter/openinterpreter**](https://github.com/openinterpreter/openinterpreter) | ⭐ 69k | Rust | 2026-12-14 | A coding agent for open models like Kimi K3.1 and GLM 5.3 |
+| [**coreyhaines31/marketingskills**](https://github.com/coreyhaines31/marketingskills) | ⭐ 67k | JavaScript | 2026-12-16 | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and... |
 | [**microsoft/autogen**](https://github.com/microsoft/autogen) | ⭐ 62k | Python | 2026-11-12 | A programming framework for agentic AI |
-| [**crewAIInc/crewAI**](https://github.com/crewAIInc/crewAI) | ⭐ 62k | Python | 2026-12-12 | Framework for orchestrating role-playing, autonomous AI agents. By fostering collabor... |
-| [**anthropics/claude-plugins-official**](https://github.com/anthropics/claude-plugins-official) | ⭐ 50k | Python | 2026-12-13 | Official, Anthropic-managed directory of high quality Claude Code Plugins. |
-| [**langchain-ai/langgraph**](https://github.com/langchain-ai/langgraph) | ⭐ 46k | Python | 2026-12-13 | Build resilient agents. |
-| [**danielmiessler/Fabric**](https://github.com/danielmiessler/Fabric) | ⭐ 45k | Go | 2026-12-13 | Fabric is an open-source framework for augmenting humans using AI. It provides a modu... |
-| [**agno-agi/agno**](https://github.com/agno-agi/agno) | ⭐ 43k | Python | 2026-12-12 | The self-managing agent platform |
-| [**tinyhumansai/openhuman**](https://github.com/tinyhumansai/openhuman) | ⭐ 43k | Rust | 2026-12-12 | The fastest, cheapest, most efficient open-source agent harness. Run more than 500 ag... |
+| [**crewAIInc/crewAI**](https://github.com/crewAIInc/crewAI) | ⭐ 62k | Python | 2026-12-16 | Framework for orchestrating role-playing, autonomous AI agents. By fostering collabor... |
+| [**anthropics/claude-plugins-official**](https://github.com/anthropics/claude-plugins-official) | ⭐ 50k | Python | 2026-12-16 | Official, Anthropic-managed directory of high quality Claude Code Plugins. |
+| [**langchain-ai/langgraph**](https://github.com/langchain-ai/langgraph) | ⭐ 46k | Python | 2026-12-15 | Build resilient agents. |
+| [**danielmiessler/Fabric**](https://github.com/danielmiessler/Fabric) | ⭐ 45k | Go | 2026-12-16 | Fabric is an open-source framework for augmenting humans using AI. It provides a modu... |
+| [**agno-agi/agno**](https://github.com/agno-agi/agno) | ⭐ 44k | Python | 2026-12-16 | The self-managing agent platform |
+| [**tinyhumansai/openhuman**](https://github.com/tinyhumansai/openhuman) | ⭐ 43k | Rust | 2026-12-15 | The fastest, cheapest, most efficient open-source agent harness. Run more than 500 ag... |
+| [**mksglu/context-mode**](https://github.com/mksglu/context-mode) | ⭐ 42k | JavaScript | 2026-12-16 | Free, local plugin that keeps tool output out of your coding agent's context window.... |
 | [**ashishpatel26/500-AI-Agents-Projects**](https://github.com/ashishpatel26/500-AI-Agents-Projects) | ⭐ 41k | Python | 2026-11-24 | The 500 AI Agents Projects is a curated collection of AI agent use cases across vario... |
-| [**can1357/oh-my-pi**](https://github.com/can1357/oh-my-pi) | ⭐ 41k | TypeScript | 2026-12-13 | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
+| [**can1357/oh-my-pi**](https://github.com/can1357/oh-my-pi) | ⭐ 41k | TypeScript | 2026-12-16 | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
 | [**mindsdb/mindshub**](https://github.com/mindsdb/mindshub) | ⭐ 40k | Makefile | 2026-11-25 | The unified workspace where open-source models get things done for you. |
-| [**CopilotKit/CopilotKit**](https://github.com/CopilotKit/CopilotKit) | ⭐ 39k | TypeScript | 2026-12-13 | The Frontend Stack for Agents &amp; Generative UI. React, Angular, Mobile, Slack, and mor... |
+| [**CopilotKit/CopilotKit**](https://github.com/CopilotKit/CopilotKit) | ⭐ 39k | TypeScript | 2026-12-16 | The Frontend Stack for Agents &amp; Generative UI. React, Angular, Mobile, Slack, and mor... |
 | [**musistudio/claude-code-router**](https://github.com/musistudio/claude-code-router) | ⭐ 39k | TypeScript | 2026-11-21 | One local control plane for every AI agent: route across models, fuse new capabilitie... |
-| [**mksglu/context-mode**](https://github.com/mksglu/context-mode) | ⭐ 38k | JavaScript | 2026-12-13 | Free, local plugin that keeps tool output out of your coding agent's context window.... |
-| [**AgriciDaniel/claude-seo**](https://github.com/AgriciDaniel/claude-seo) | ⭐ 36k | Python | 2026-12-13 | Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical... |
+| [**AgriciDaniel/claude-seo**](https://github.com/AgriciDaniel/claude-seo) | ⭐ 36k | Python | 2026-12-16 | Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical... |
 | [**OpenBMB/ChatDev**](https://github.com/OpenBMB/ChatDev) | ⭐ 35k | Python | 2026-11-06 | ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration |
-| [**langchain-ai/deepagents**](https://github.com/langchain-ai/deepagents) | ⭐ 32k | Python | 2026-12-13 | The batteries-included agent harness. |
-| [**QwenLM/qwen-code**](https://github.com/QwenLM/qwen-code) | ⭐ 31k | TypeScript | 2026-12-13 | An open-source AI coding agent that lives in your terminal. |
-| [**nanocoai/nanoclaw**](https://github.com/nanocoai/nanoclaw) | ⭐ 31k | TypeScript | 2026-12-11 | Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent ru... |
-| [**assafelovic/gpt-researcher**](https://github.com/assafelovic/gpt-researcher) | ⭐ 31k | Python | 2026-11-28 | An autonomous agent that conducts deep research on any data using any LLM providers |
-| [**simstudioai/sim**](https://github.com/simstudioai/sim) | ⭐ 30k | TypeScript | 2026-12-13 | Sim translates company workflows into background agents. It automates the business pr... |
-| [**google-research/harness2**](https://github.com/google-research/harness2) | ⭐ 28k | Python | 2026-11-02 | Recursive Agent Harnessing for an Open World — research and tooling for agent harness... |
+| [**langchain-ai/deepagents**](https://github.com/langchain-ai/deepagents) | ⭐ 32k | Python | 2026-12-16 | The batteries-included agent harness. |
+| [**QwenLM/qwen-code**](https://github.com/QwenLM/qwen-code) | ⭐ 31k | TypeScript | 2026-12-16 | An open-source AI coding agent that lives in your terminal. |
+| [**nanocoai/nanoclaw**](https://github.com/nanocoai/nanoclaw) | ⭐ 31k | TypeScript | 2026-12-15 | Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent ru... |
+| [**assafelovic/gpt-researcher**](https://github.com/assafelovic/gpt-researcher) | ⭐ 31k | Python | 2026-12-16 | An autonomous agent that conducts deep research on any data using any LLM providers |
+| [**simstudioai/sim**](https://github.com/simstudioai/sim) | ⭐ 30k | TypeScript | 2026-12-16 | Translate company workflows into background agents. 280+ integrations, durable execut... |
+| [**google-research/harness2**](https://github.com/google-research/harness2) | ⭐ 29k | Python | 2026-11-02 | Recursive Agent Harnessing for an Open World — research and tooling for agent harness... |
 | [**Fosowl/agenticSeek**](https://github.com/Fosowl/agenticSeek) | ⭐ 28k | Python | 2026-12-09 | Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that... |
 | [**humanlayer/12-factor-agents**](https://github.com/humanlayer/12-factor-agents) | ⭐ 28k | TypeScript | 2025-09-21 | What are the principles we can use to build LLM-powered software that is actually goo... |
+| [**google/elephant-goldfish-model**](https://github.com/google/elephant-goldfish-model) | ⭐ 27k | Python | 2026-12-16 | Open-source plugin for designing and reviewing software with agents |
 | [**walkinglabs/learn-harness-engineering**](https://github.com/walkinglabs/learn-harness-engineering) | ⭐ 27k | TypeScript | 2026-11-24 | Harness engineering beginner tutorial, from 0 to 1 |
-| [**google/elephant-goldfish-model**](https://github.com/google/elephant-goldfish-model) | ⭐ 27k | Python | 2026-12-13 | Open-source plugin for designing and reviewing software with agents |
-| [**browserbase/stagehand**](https://github.com/browserbase/stagehand) | ⭐ 26k | TypeScript | 2026-12-12 | The SDK to extract data and interact with any site on the web. Get started with Claud... |
-| [**google/skills**](https://github.com/google/skills) | ⭐ 26k | Python | 2026-12-13 | Agent Skills for Google products and technologies |
+| [**browserbase/stagehand**](https://github.com/browserbase/stagehand) | ⭐ 26k | TypeScript | 2026-12-16 | The SDK to extract data and interact with any site on the web. Get started with Claud... |
+| [**google/skills**](https://github.com/google/skills) | ⭐ 26k | Python | 2026-12-16 | Agent Skills for Google products and technologies |
 | [**microsoft/JARVIS**](https://github.com/microsoft/JARVIS) | ⭐ 26k | Python | 2025-07-29 | JARVIS, a system to connect LLMs with ML community. Paper: https://arxiv.org/pdf/2303... |
 | [**microsoft/OmniParser**](https://github.com/microsoft/OmniParser) | ⭐ 26k | Jupyter Notebook | 2026-11-25 | A simple screen parsing tool towards pure vision based GUI agent |
-| [**deepseek-ai/dsh-superagent-prototype**](https://github.com/deepseek-ai/dsh-superagent-prototype) | ⭐ 25k | TypeScript | 2026-11-03 | Towards a More Autonomous Agent System |
+| [**deepseek-ai/dsh-superagent-prototype**](https://github.com/deepseek-ai/dsh-superagent-prototype) | ⭐ 26k | TypeScript | 2026-11-03 | Towards a More Autonomous Agent System |
 | [**NirDiamant/GenAI_Agents**](https://github.com/NirDiamant/GenAI_Agents) | ⭐ 25k | Jupyter Notebook | 2026-11-24 | 50+ tutorials and implementations for Generative AI Agent techniques, from basic conv... |
 | [**browser-use/jev-ultrafast**](https://github.com/browser-use/jev-ultrafast) | ⭐ 25k | Python | 2026-11-30 | Fastest and cheapest web agent |
-| [**different-ai/openwork**](https://github.com/different-ai/openwork) | ⭐ 25k | TypeScript | 2026-12-13 | The open-source alternative to Claude Cowork (powered by opencode) |
-| [**andrewyng/openworker**](https://github.com/andrewyng/openworker) | ⭐ 23k | Python | 2026-12-13 | Open-source autonomous digital worker and agent execution environment. |
-| [**google/adk-python**](https://github.com/google/adk-python) | ⭐ 23k | Python | 2026-12-13 | An open-source, code-first Python toolkit for building, evaluating, and deploying sop... |
+| [**different-ai/openwork**](https://github.com/different-ai/openwork) | ⭐ 25k | TypeScript | 2026-12-16 | The open-source alternative to Claude Cowork (powered by opencode) |
+| [**andrewyng/openworker**](https://github.com/andrewyng/openworker) | ⭐ 24k | Rust | 2026-12-16 | Open-source autonomous digital worker and agent execution environment. |
+| [**google/adk-python**](https://github.com/google/adk-python) | ⭐ 23k | Python | 2026-12-16 | An open-source, code-first Python toolkit for building, evaluating, and deploying sop... |
 | [**snarktank/ralph**](https://github.com/snarktank/ralph) | ⭐ 22k | TypeScript | 2026-02-02 | Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are com... |
 | [**openai/swarm**](https://github.com/openai/swarm) | ⭐ 22k | Python | 2026-04-15 | Educational framework exploring ergonomic, lightweight multi-agent orchestration. Man... |
 | [**NirDiamant/agents-towards-production**](https://github.com/NirDiamant/agents-towards-production) | ⭐ 22k | Jupyter Notebook | 2026-11-15 | End-to-end, code-first tutorials for building production-grade GenAI agents. From pro... |
-| [**agent0ai/agent-zero**](https://github.com/agent0ai/agent-zero) | ⭐ 20k | Python | 2026-12-13 | Agent Zero AI framework |
-| [**nesquena/hermes-webui**](https://github.com/nesquena/hermes-webui) | ⭐ 20k | Python | 2026-12-13 | Hermes WebUI: The best way to use Hermes Agent from the web or from your phone! |
-| [**iii-hq/iii**](https://github.com/iii-hq/iii) | ⭐ 19k | Rust | 2026-12-13 | Effortlessly compose, extend, observe, discover, and react to every service in real-t... |
+| [**agent0ai/agent-zero**](https://github.com/agent0ai/agent-zero) | ⭐ 20k | Python | 2026-12-16 | Agent Zero AI framework |
+| [**nesquena/hermes-webui**](https://github.com/nesquena/hermes-webui) | ⭐ 20k | Python | 2026-12-16 | Hermes WebUI: The best way to use Hermes Agent from the web or from your phone! |
 | [**janestreet/agent_skills**](https://github.com/janestreet/agent_skills) | ⭐ 19k | — | 2026-11-30 | Agent skills |
+| [**iii-hq/iii**](https://github.com/iii-hq/iii) | ⭐ 19k | Rust | 2026-12-15 | Effortlessly compose, extend, observe, discover, and react to every service in real-t... |
 | [**emcie-co/parlant**](https://github.com/emcie-co/parlant) | ⭐ 18k | Python | 2026-11-24 | Parlant lets you build and operate reliable CX and support agents from your own AI co... |
-| [**rowboatlabs/rowboat**](https://github.com/rowboatlabs/rowboat) | ⭐ 18k | TypeScript | 2026-12-12 | Your agent team, in one group chat. |
-| [**coder/coder**](https://github.com/coder/coder) | ⭐ 18k | Go | 2026-12-13 | Secure environments for developers and their agents |
-| [**HKUDS/DeepCode**](https://github.com/HKUDS/DeepCode) | ⭐ 17k | Python | 2026-12-10 | &quot;DeepCode: Open Agentic Coding (Agent Harness &amp; Loop Engineering &amp; Multi-Agent Orches... |
-| [**yc-software/qm**](https://github.com/yc-software/qm) | ⭐ 17k | TypeScript | 2026-12-13 | Multiplayer agent harness for teams |
+| [**rowboatlabs/rowboat**](https://github.com/rowboatlabs/rowboat) | ⭐ 18k | TypeScript | 2026-12-16 | Your agent team, in one group chat. |
+| [**coder/coder**](https://github.com/coder/coder) | ⭐ 18k | Go | 2026-12-16 | Secure environments for developers and their agents |
+| [**HKUDS/DeepCode**](https://github.com/HKUDS/DeepCode) | ⭐ 17k | Python | 2026-12-15 | &quot;DeepCode: Open Agentic Coding (Agent Harness &amp; Loop Engineering &amp; Multi-Agent Orches... |
+| [**yc-software/qm**](https://github.com/yc-software/qm) | ⭐ 17k | TypeScript | 2026-12-16 | Multiplayer agent harness for teams |
 | [**microsoft/RD-Agent**](https://github.com/microsoft/RD-Agent) | ⭐ 16k | Python | 2026-12-10 | Research and development (R&amp;D) is crucial for the enhancement of industrial productiv... |
-| [**livekit/agents**](https://github.com/livekit/agents) | ⭐ 16k | Python | 2026-12-12 | A framework for building realtime voice AI agents 🤖🎙️📹 |
-| [**google/ax**](https://github.com/google/ax) | ⭐ 15k | Go | 2026-12-13 | Agent Executor (AX) is Google's open agentic orchestration runtime |
-| [**e2b-dev/E2B**](https://github.com/e2b-dev/E2B) | ⭐ 15k | Python | 2026-12-09 | Open-source, secure environment with real-world tools for enterprise-grade agents. |
-| [**BasedHardware/omi**](https://github.com/BasedHardware/omi) | ⭐ 14k | Python | 2026-12-13 | AI that sees your screen, listens to your conversations and tells you what to do |
-| [**anomalyco/opentui**](https://github.com/anomalyco/opentui) | ⭐ 14k | TypeScript | 2026-12-08 | OpenTUI is a library to build terminal user interfaces (TUI) |
+| [**livekit/agents**](https://github.com/livekit/agents) | ⭐ 16k | Python | 2026-12-16 | A framework for building realtime voice AI agents 🤖🎙️📹 |
+| [**google/ax**](https://github.com/google/ax) | ⭐ 15k | Go | 2026-12-15 | Agent Executor (AX) is Google's open agentic orchestration runtime |
+| [**e2b-dev/E2B**](https://github.com/e2b-dev/E2B) | ⭐ 15k | Python | 2026-12-15 | Open-source, secure environment with real-world tools for enterprise-grade agents. |
+| [**BasedHardware/omi**](https://github.com/BasedHardware/omi) | ⭐ 14k | Python | 2026-12-16 | AI that sees your screen, listens to your conversations and tells you what to do |
+| [**anomalyco/opentui**](https://github.com/anomalyco/opentui) | ⭐ 14k | TypeScript | 2026-12-16 | OpenTUI is a library to build terminal user interfaces (TUI) |
 | [**andrewyng/context-hub**](https://github.com/andrewyng/context-hub) | ⭐ 14k | JavaScript | 2026-05-31 | Curated, versioned documentation and context hub to prevent coding agents from halluc... |
 | [**Jakeschincariol/instagram-agent-skill**](https://github.com/Jakeschincariol/instagram-agent-skill) | ⭐ 13k | Python | 2026-09-13 | Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formul... |
-| [**GoogleChrome/modern-web-guidance-src**](https://github.com/GoogleChrome/modern-web-guidance-src) | ⭐ 13k | TypeScript | 2026-12-12 | Keep your coding agent up to date with the latest web best practices |
+| [**GoogleChrome/modern-web-guidance-src**](https://github.com/GoogleChrome/modern-web-guidance-src) | ⭐ 13k | TypeScript | 2026-12-16 | Keep your coding agent up to date with the latest web best practices |
 | [**langchain-ai/open_deep_research**](https://github.com/langchain-ai/open_deep_research) | ⭐ 13k | Python | 2026-08-10 | Open-source autonomous deep research agent built with LangGraph. |
+| [**microsoft/FreeHand**](https://github.com/microsoft/FreeHand) | ⭐ 12k | Python | 2026-12-16 | The bitter lesson, applied to agent harnesses: preset workflows help weaker models bu... |
 | [**contains-studio/agents**](https://github.com/contains-studio/agents) | ⭐ 12k | — | 2025-07-28 | sharing current agents in use |
-| [**omnigent-ai/omnigent**](https://github.com/omnigent-ai/omnigent) | ⭐ 12k | Python | 2026-12-13 | Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Co... |
+| [**omnigent-ai/omnigent**](https://github.com/omnigent-ai/omnigent) | ⭐ 12k | Python | 2026-12-16 | Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Co... |
 | [**huggingface/skills**](https://github.com/huggingface/skills) | ⭐ 12k | Python | 2026-12-11 | Give your agents the power of the Hugging Face ecosystem |
 | [**slavingia/skills**](https://github.com/slavingia/skills) | ⭐ 11k | — | 2026-04-14 | Based on The Minimalist Entrepreneur by Sahil Lavingia |
 | [**Doriandarko/claude-engineer**](https://github.com/Doriandarko/claude-engineer) | ⭐ 11k | Python | 2024-12-12 | Claude Engineer is an interactive command-line interface (CLI) that leverages the pow... |
-| [**microsoft/FreeHand**](https://github.com/microsoft/FreeHand) | ⭐ 11k | Python | 2026-12-13 | The bitter lesson, applied to agent harnesses: preset workflows help weaker models bu... |
-| [**Tencent/BrowserSkill**](https://github.com/Tencent/BrowserSkill) | ⭐ 11k | TypeScript | 2026-12-13 | Let AI agents use your real, logged-in browser without interrupting your work. CLI +... |
-| [**OpenPipe/ART**](https://github.com/OpenPipe/ART) | ⭐ 11k | Python | 2026-12-13 | Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO.... |
-| [**superdesigndev/treg**](https://github.com/superdesigndev/treg) | ⭐ 11k | Python | 2026-12-13 | OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn |
+| [**Tencent/BrowserSkill**](https://github.com/Tencent/BrowserSkill) | ⭐ 11k | TypeScript | 2026-12-16 | Let AI agents use your real, logged-in browser without interrupting your work. CLI +... |
+| [**superdesigndev/treg**](https://github.com/superdesigndev/treg) | ⭐ 11k | Python | 2026-12-16 | OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn |
+| [**OpenPipe/ART**](https://github.com/OpenPipe/ART) | ⭐ 11k | Python | 2026-12-16 | Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO.... |
 | [**google/adk-recipes**](https://github.com/google/adk-recipes) | ⭐ 11k | Python | 2026-12-11 | A collection of agent recipes, reference patterns, and vertical plugins built with Ag... |
 | [**accomplish-ai/coworker**](https://github.com/accomplish-ai/coworker) | ⭐ 11k | — | 2026-08-13 | Open-source autonomous coworker agent project. |
-| [**SWE-agent/mini-swe-agent**](https://github.com/SWE-agent/mini-swe-agent) | ⭐ 11k | Python | 2026-12-08 | The 100 line AI agent that solves GitHub issues or helps you in your command line. Ra... |
+| [**SWE-agent/mini-swe-agent**](https://github.com/SWE-agent/mini-swe-agent) | ⭐ 11k | Python | 2026-12-16 | The 100 line AI agent that solves GitHub issues or helps you in your command line. Ra... |
 | [**microsoft/UFO**](https://github.com/microsoft/UFO) | ⭐ 10k | Python | 2026-10-30 | UFO³: Weaving the Digital Agent Galaxy |
 | [**cloudflare/moltworker**](https://github.com/cloudflare/moltworker) | ⭐ 9.9k | TypeScript | 2026-05-09 | Run OpenClaw, (formerly Moltbot, formerly Clawdbot) on Cloudflare Workers |
-| [**HKUDS/AutoAgent**](https://github.com/HKUDS/AutoAgent) | ⭐ 9.8k | Python | 2025-10-16 | &quot;AutoAgent: Fully-Automated and Zero-Code LLM Agent Framework&quot; |
-| [**openclaw/clawhub**](https://github.com/openclaw/clawhub) | ⭐ 9.6k | TypeScript | 2026-12-13 | Skill + Plugin Registry for OpenClaw |
-| [**mvschwarz/openrig**](https://github.com/mvschwarz/openrig) | ⭐ 9.1k | TypeScript | 2026-12-13 | Build your own network of agents from Claude Code, Codex and Pi: persistent teams wit... |
-| [**agent-substrate/substrate**](https://github.com/agent-substrate/substrate) | ⭐ 9k | Go | 2026-12-13 | Agent Substrate: the core system |
-| [**vercel-labs/ui**](https://github.com/vercel-labs/ui) | ⭐ 9k | TypeScript | 2026-12-12 | A library of behaviors for agents to build and drive the next generation of user inte... |
-| [**anthropics/claude-agent-sdk-python**](https://github.com/anthropics/claude-agent-sdk-python) | ⭐ 8.8k | Python | 2026-12-13 | Official Python SDK for building and orchestrating agents with Claude. |
+| [**HKUDS/AutoAgent**](https://github.com/HKUDS/AutoAgent) | ⭐ 9.9k | Python | 2025-10-16 | &quot;AutoAgent: Fully-Automated and Zero-Code LLM Agent Framework&quot; |
+| [**openclaw/clawhub**](https://github.com/openclaw/clawhub) | ⭐ 9.6k | TypeScript | 2026-12-16 | Skill + Plugin Registry for OpenClaw |
+| [**mvschwarz/openrig**](https://github.com/mvschwarz/openrig) | ⭐ 9.1k | TypeScript | 2026-12-16 | Build your own network of agents from Claude Code, Codex and Pi: persistent teams wit... |
+| [**agent-substrate/substrate**](https://github.com/agent-substrate/substrate) | ⭐ 9.1k | Go | 2026-12-16 | Agent Substrate: the core system |
+| [**vercel-labs/ui**](https://github.com/vercel-labs/ui) | ⭐ 9.1k | TypeScript | 2026-12-14 | A library of behaviors for agents to build and drive the next generation of user inte... |
+| [**anthropics/claude-agent-sdk-python**](https://github.com/anthropics/claude-agent-sdk-python) | ⭐ 8.8k | Python | 2026-12-16 | Official Python SDK for building and orchestrating agents with Claude. |
 | [**withastro/flue**](https://github.com/withastro/flue) | ⭐ 8.7k | TypeScript | 2026-12-11 | The sandbox agent framework. |
-| [**JetBrains/thinkrail**](https://github.com/JetBrains/thinkrail) | ⭐ 8.6k | TypeScript | 2026-12-13 | ThinkRail is the agentic IDE that gets better every time you use it |
-| [**steel-dev/steel-browser**](https://github.com/steel-dev/steel-browser) | ⭐ 8.1k | TypeScript | 2026-12-12 | 🔥 Open Source Browser API for AI Agents &amp; Apps. Steel Browser is a batteries-include... |
-| [**algorithmicsuperintelligence/openevolve**](https://github.com/algorithmicsuperintelligence/openevolve) | ⭐ 8k | Python | 2026-12-11 | Open-source implementation of AlphaEvolve |
+| [**JetBrains/thinkrail**](https://github.com/JetBrains/thinkrail) | ⭐ 8.6k | TypeScript | 2026-12-16 | ThinkRail is the agentic IDE that gets better every time you use it |
+| [**steel-dev/steel-browser**](https://github.com/steel-dev/steel-browser) | ⭐ 8.1k | TypeScript | 2026-12-15 | 🔥 Open Source Browser API for AI Agents &amp; Apps. Steel Browser is a batteries-include... |
+| [**algorithmicsuperintelligence/openevolve**](https://github.com/algorithmicsuperintelligence/openevolve) | ⭐ 8k | Python | 2026-12-16 | Open-source implementation of AlphaEvolve |
 | [**microsoft/TinyTroupe**](https://github.com/microsoft/TinyTroupe) | ⭐ 7.8k | Jupyter Notebook | 2026-12-12 | LLM-powered multiagent persona simulation for imagination enhancement and business in... |
 | [**refly-ai/refly**](https://github.com/refly-ai/refly) | ⭐ 7.6k | TypeScript | 2026-11-02 | The first open-source agent skills builder. Define skills by vibe workflow, run on Cl... |
-| [**kyegomez/swarms**](https://github.com/kyegomez/swarms) | ⭐ 7.4k | Python | 2026-12-13 | The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai |
-| [**danyuchn/asd-ste100-skill**](https://github.com/danyuchn/asd-ste100-skill) | ⭐ 7.4k | Python | 2026-12-04 | ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for... |
-| [**macro-inc/macro**](https://github.com/macro-inc/macro) | ⭐ 7k | Rust | 2026-12-13 | Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and... |
-| [**loopx-project/loopx**](https://github.com/loopx-project/loopx) | ⭐ 6.9k | Python | 2026-12-13 | The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable... |
+| [**danyuchn/asd-ste100-skill**](https://github.com/danyuchn/asd-ste100-skill) | ⭐ 7.5k | Python | 2026-12-04 | ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for... |
+| [**kyegomez/swarms**](https://github.com/kyegomez/swarms) | ⭐ 7.5k | Python | 2026-12-16 | The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai |
+| [**macro-inc/macro**](https://github.com/macro-inc/macro) | ⭐ 7k | Rust | 2026-12-14 | Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and... |
+| [**loopx-project/loopx**](https://github.com/loopx-project/loopx) | ⭐ 6.9k | Python | 2026-12-16 | The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable... |
 | [**langchain-ai/opengpts**](https://github.com/langchain-ai/opengpts) | ⭐ 6.7k | Rich Text Format | 2025-06-26 | Open-source platform creating a customizable experience similar to OpenAI GPTs and As... |
 | [**lavague-ai/LaVague**](https://github.com/lavague-ai/LaVague) | ⭐ 6.4k | Python | 2025-01-21 | Large Action Model framework to develop AI Web Agents |
 | [**nirholas/fresh-start**](https://github.com/nirholas/fresh-start) | ⭐ 6.2k | — | 2026-12-10 | Record of the former nirholas/claude-code mirror: the DMCA, the leak timeline and the... |
@@ -131,25 +132,25 @@
 | [**microsoft/skill-recorder**](https://github.com/microsoft/skill-recorder) | ⭐ 6k | TypeScript | 2026-11-25 | Desktop app that records your on-screen work session and uses the GitHub Copilot SDK... |
 | [**aiwaves-cn/agents**](https://github.com/aiwaves-cn/agents) | ⭐ 6k | Python | 2024-09-26 | An Open-source Framework for Data-centric, Self-evolving Autonomous Language Agents |
 | [**andrewyng/translation-agent**](https://github.com/andrewyng/translation-agent) | ⭐ 5.8k | Python | 2024-08-04 | Agentic machine translation using a multi-step reflection workflow. |
-| [**HarnessRouter/harnessrouter**](https://github.com/HarnessRouter/harnessrouter) | ⭐ 4.7k | Python | 2026-12-13 | HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified i... |
+| [**HarnessRouter/harnessrouter**](https://github.com/HarnessRouter/harnessrouter) | ⭐ 4.7k | Python | 2026-12-16 | HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified i... |
 | [**JoshuaC215/agent-service-toolkit**](https://github.com/JoshuaC215/agent-service-toolkit) | ⭐ 4.6k | Python | 2026-12-13 | Full toolkit for running an AI agent service built with LangGraph, FastAPI and Stream... |
 | [**composio-community/open-claude-cowork**](https://github.com/composio-community/open-claude-cowork) | ⭐ 4.3k | JavaScript | 2026-05-23 | Open Source version of Claude Cowork with 500+ SaaS app integrations |
-| [**cosmicstack-labs/mercury-agent**](https://github.com/cosmicstack-labs/mercury-agent) | ⭐ 4.1k | TypeScript | 2026-12-13 | Soul-driven AI agent with permission-hardened tools, token budgets, and multi-channel... |
+| [**cosmicstack-labs/mercury-agent**](https://github.com/cosmicstack-labs/mercury-agent) | ⭐ 4.2k | TypeScript | 2026-12-16 | Soul-driven AI agent with permission-hardened tools, token budgets, and multi-channel... |
 | [**Paper2Poster/Paper2Poster**](https://github.com/Paper2Poster/Paper2Poster) | ⭐ 4.1k | Python | 2026-12-07 | [NeurIPS 2025] Open-source Multi-agent Poster Generation from Papers |
 | [**yuruotong1/autoMate**](https://github.com/yuruotong1/autoMate) | ⭐ 4k | Python | 2026-12-07 | Like Manus, Computer Use Agent(CUA) and Omniparser, we are computer-using agents.AI-d... |
 | [**TinyAGI/tinyagi**](https://github.com/TinyAGI/tinyagi) | ⭐ 3.6k | TypeScript | 2026-03-30 | TinyAGI is the agent teams orchestrator for One Person Company. (fka TinyClaw) |
 | [**superagent-ai/grok-cli**](https://github.com/superagent-ai/grok-cli) | ⭐ 3.5k | TypeScript | 2026-07-06 | An open-source coding agent for the Grok API |
 | [**Intelligent-Internet/ii-agent**](https://github.com/Intelligent-Internet/ii-agent) | ⭐ 3.4k | Python | 2026-08-16 | II-Agent: a new open-source framework to build and deploy intelligent agents |
-| [**metorial/metorial**](https://github.com/metorial/metorial) | ⭐ 3.4k | TypeScript | 2026-12-12 | Connect any AI model to 1200+ integrations (MCP, CLI, API) |
-| [**langchain-ai/social-media-agent**](https://github.com/langchain-ai/social-media-agent) | ⭐ 3.1k | TypeScript | 2026-12-09 | 📲 An agent for sourcing, curating, and scheduling social media posts with human-in-t... |
-| [**AgriciDaniel/claude-blog**](https://github.com/AgriciDaniel/claude-blog) | ⭐ 3.1k | Python | 2026-12-13 | Free, open source blog writer for Claude Code. Researches current sources, writes ans... |
+| [**metorial/metorial**](https://github.com/metorial/metorial) | ⭐ 3.4k | TypeScript | 2026-12-16 | Connect any AI model to 1200+ integrations (MCP, CLI, API) |
+| [**AgriciDaniel/claude-blog**](https://github.com/AgriciDaniel/claude-blog) | ⭐ 3.1k | Python | 2026-12-15 | Free, open source blog writer for Claude Code. Researches current sources, writes ans... |
+| [**langchain-ai/social-media-agent**](https://github.com/langchain-ai/social-media-agent) | ⭐ 3.1k | TypeScript | 2026-12-15 | 📲 An agent for sourcing, curating, and scheduling social media posts with human-in-t... |
 | [**chauncygu/collection-claude-code-source-code**](https://github.com/chauncygu/collection-claude-code-source-code) | ⭐ 2.9k | TypeScript | 2026-04-11 | 🔥 A collection of the Claude Code open source |
 | [**1rgs/nanocode**](https://github.com/1rgs/nanocode) | ⭐ 2.9k | Python | 2026-01-14 | Minimal Claude Code alternative. Single Python file, zero dependencies, ~250 lines. |
 | [**achimala/dream-loop**](https://github.com/achimala/dream-loop) | ⭐ 2.8k | JavaScript | 2026-12-02 | Agent skill for impressive 3D visuals using Blender + image gen + subagent critic |
 | [**QoderAI/better-harness**](https://github.com/QoderAI/better-harness) | ⭐ 2.5k | JavaScript | 2026-11-11 | An open-source Harness Engineering platform for coding agents—define harnesses as cod... |
-| [**OpenAdaptAI/OpenAdapt**](https://github.com/OpenAdaptAI/OpenAdapt) | ⭐ 1.9k | Python | 2026-12-13 | Compile, verify, and self-heal any GUI workflow or AI agent. 0% silent errors, Ed2551... |
+| [**OpenAdaptAI/OpenAdapt**](https://github.com/OpenAdaptAI/OpenAdapt) | ⭐ 1.9k | Python | 2026-12-15 | Compile, verify, and self-heal any GUI workflow or AI agent. 0% silent errors, Ed2551... |
 | [**microsoft/Mage**](https://github.com/microsoft/Mage) | ⭐ 1.8k | Python | 2026-11-02 | No description provided. |
-| [**Twigpine/zero**](https://github.com/Twigpine/zero) | ⭐ 1.8k | Go | 2026-12-12 | The coding agent that answers to you, your model, your machine, your rules. |
+| [**Twigpine/zero**](https://github.com/Twigpine/zero) | ⭐ 1.8k | Go | 2026-12-16 | The coding agent that answers to you, your model, your machine, your rules. |
 | [**NirDiamant/Controllable-RAG-Agent**](https://github.com/NirDiamant/Controllable-RAG-Agent) | ⭐ 1.6k | Jupyter Notebook | 2026-12-01 | This repository provides an advanced Retrieval-Augmented Generation (RAG) solution fo... |
 | [**nvk/llm-wiki**](https://github.com/nvk/llm-wiki) | ⭐ 1.6k | Python | 2026-10-25 | LLM-compiled knowledge bases for any AI agent. Parallel multi-agent research, thesis-... |
 | [**langchain-ai/langgraph-swarm-py**](https://github.com/langchain-ai/langgraph-swarm-py) | ⭐ 1.6k | Python | 2026-12-03 | For your multi-agent needs |
@@ -158,15 +159,15 @@
 | [**soongenwong/claudecode**](https://github.com/soongenwong/claudecode) | ⭐ 1.2k | Rust | 2026-06-21 | Open Source ClaudeCode Leaked. Same functionalities as Claude Code by Anthropic. Writ... |
 | [**SalesforceAIResearch/enterprise-deep-research**](https://github.com/SalesforceAIResearch/enterprise-deep-research) | ⭐ 1.2k | Python | 2026-10-26 | Salesforce Enterprise Deep Research |
 | [**browserable/browserable**](https://github.com/browserable/browserable) | ⭐ 1.2k | JavaScript | 2025-08-27 | Open source and self-hostable browser automation library for AI agents |
-| [**AgentWorkforce/relay**](https://github.com/AgentWorkforce/relay) | ⭐ 1.2k | Rust | 2026-12-13 | Infrastructure for coding agents |
+| [**AgentWorkforce/relay**](https://github.com/AgentWorkforce/relay) | ⭐ 1.2k | Rust | 2026-12-16 | Infrastructure for coding agents |
 | [**landing-ai/ade-python**](https://github.com/landing-ai/ade-python) | ⭐ 1k | Python | 2026-11-18 | Python library for Agentic Document Extraction (ADE). |
+| [**microsoft/Agensh**](https://github.com/microsoft/Agensh) | ⭐ 1k | Python | 2026-12-15 | Multiagent Intelligence at Scale |
 | [**hrithikkoduri/WebRover**](https://github.com/hrithikkoduri/WebRover) | ⭐ 1k | Python | 2026-10-19 | WebRover is an autonomous AI agent designed to interpret user input and execute actio... |
-| [**microsoft/Agensh**](https://github.com/microsoft/Agensh) | ⭐ 1k | Python | 2026-12-07 | Multiagent Intelligence at Scale |
 | [**simonw/claude-skills**](https://github.com/simonw/claude-skills) | ⭐ 930 | — | 2025-12-12 | The contents of /mnt/skills in Claude's code interpreter environment |
-| [**MicrosoftDocs/Agent-Skills**](https://github.com/MicrosoftDocs/Agent-Skills) | ⭐ 840 | — | 2026-11-09 | Curated Agent Skills for Microsoft &amp; Azure – giving AI coding assistants structured,... |
-| [**temporal-community/temporal-ai-agent**](https://github.com/temporal-community/temporal-ai-agent) | ⭐ 802 | Python | 2026-03-27 | This demo shows a multi-turn conversation with an AI agent running inside a Temporal... |
-| [**langchain-ai/agentevals**](https://github.com/langchain-ai/agentevals) | ⭐ 767 | Python | 2026-07-14 | Readymade evaluators for agent trajectories |
-| [**runesleo/quietharness**](https://github.com/runesleo/quietharness) | ⭐ 716 | Python | 2026-12-04 | QuietHarness — AI 一人公司操作系统（AI One-Person Company OS）：机会研究、产品研发、内容生产、Agent 协作的开源工具与工作流... |
+| [**MicrosoftDocs/Agent-Skills**](https://github.com/MicrosoftDocs/Agent-Skills) | ⭐ 840 | — | 2026-12-15 | Curated Agent Skills for Microsoft &amp; Azure – giving AI coding assistants structured,... |
+| [**temporal-community/temporal-ai-agent**](https://github.com/temporal-community/temporal-ai-agent) | ⭐ 803 | Python | 2026-03-27 | This demo shows a multi-turn conversation with an AI agent running inside a Temporal... |
+| [**langchain-ai/agentevals**](https://github.com/langchain-ai/agentevals) | ⭐ 771 | Python | 2026-12-14 | Readymade evaluators for agent trajectories |
+| [**runesleo/quietharness**](https://github.com/runesleo/quietharness) | ⭐ 716 | Python | 2026-12-15 | QuietHarness — AI 一人公司操作系统（AI One-Person Company OS）：机会研究、产品研发、内容生产、Agent 协作的开源工具与工作流... |
 | [**langchain-ai/agent-protocol**](https://github.com/langchain-ai/agent-protocol) | ⭐ 707 | Python | 2026-12-11 | Framework-agnostic API specification for serving LLM agents in production. |
 | [**s-smits/agentic-cursorrules**](https://github.com/s-smits/agentic-cursorrules) | ⭐ 645 | Python | 2025-11-19 | A practical approach to managing multiple AI agents in Cursor through strict file-tre... |
 | [**CopilotKit/open-multi-agent-canvas**](https://github.com/CopilotKit/open-multi-agent-canvas) | ⭐ 566 | TypeScript | 2026-12-09 | The open-source multi-agent chat interface that lets you manage multiple agents in on... |
@@ -174,7 +175,7 @@
 | [**SqueezeAILab/TinyAgent**](https://github.com/SqueezeAILab/TinyAgent) | ⭐ 506 | Python | 2024-09-04 | [EMNLP 2024 Demo] TinyAgent: Function Calling at the Edge! |
 | [**Zoeyyao27/CoT-Igniting-Agent**](https://github.com/Zoeyyao27/CoT-Igniting-Agent) | ⭐ 363 | — | 2023-11-25 | This repository contains the paper list for the paper: Igniting Language Intelligence... |
 | [**composio-temp/grok-cli**](https://github.com/composio-temp/grok-cli) | ⭐ 334 | Python | 2025-08-13 | Command-line interface and agentic toolset powered by Grok models. |
-| [**Oqura-ai/deepdoc**](https://github.com/Oqura-ai/deepdoc) | ⭐ 322 | Python | 2026-09-26 | Deep research tool for local knowledge base. |
+| [**Oqura-ai/deepdoc**](https://github.com/Oqura-ai/deepdoc) | ⭐ 323 | Python | 2026-09-26 | Deep research tool for local knowledge base. |
 | [**Clevrr-AI/Clevrr-Computer**](https://github.com/Clevrr-AI/Clevrr-Computer) | ⭐ 318 | Python | 2024-10-30 | An open-source implementation of Anthropic's Computer Use to perform basic tasks usin... |
 | [**langchain-ai/llmanager**](https://github.com/langchain-ai/llmanager) | ⭐ 209 | TypeScript | 2025-04-16 | 🧍‍♂️LLM as a manager for approval processes. |
 | [**aws-samples/langgraph-agents-with-amazon-bedrock**](https://github.com/aws-samples/langgraph-agents-with-amazon-bedrock) | ⭐ 198 | Jupyter Notebook | 2026-07-22 | Workshop and reference patterns for building LangGraph AI agents on Amazon Bedrock. |
@@ -183,7 +184,7 @@
 | [**raphaelmansuy/adk_training**](https://github.com/raphaelmansuy/adk_training) | ⭐ 109 | Python | 2026-03-01 | Google ADK Training Hub: Build Production-Ready Google AI Agents in Days, Not Months... |
 | [**benjichat/langgraph-home-assistant**](https://github.com/benjichat/langgraph-home-assistant) | ⭐ 105 | Python | 2025-08-14 | Multi-agent smart home assistant built with LangGraph for household automation. |
 | [**gotohuman/gotohuman-langgraph-lead-example**](https://github.com/gotohuman/gotohuman-langgraph-lead-example) | ⭐ 100 | TypeScript | 2025-02-04 | Human-in-the-loop AI lead qualification agent built with LangGraph and gotoHuman. |
-| [**ahwurm/localharness**](https://github.com/ahwurm/localharness) | ⭐ 87 | Python | 2026-12-13 | An open-source, coding agent harness designed specifically for local LLMs. Designed a... |
+| [**ahwurm/localharness**](https://github.com/ahwurm/localharness) | ⭐ 87 | Python | 2026-12-15 | An open-source, coding agent harness designed specifically for local LLMs. Designed a... |
 | [**MagnIeeT/leadGenerationAgentADK**](https://github.com/MagnIeeT/leadGenerationAgentADK) | ⭐ 57 | Python | 2025-07-23 | Interactive multi-step lead generation system built on an agentic development kit. |
 | [**LMSystems-ai/Github-Agent**](https://github.com/LMSystems-ai/Github-Agent) | ⭐ 49 | Python | 2025-02-02 | Autonomous GitHub agent that clones, modifies, and pushes repository changes with hum... |
 | [**rscheiwe/open-skills**](https://github.com/rscheiwe/open-skills) | ⭐ 34 | Python | 2025-10-19 | Open Skills is a modular, Anthropic-style skills framework that lets agents dynamical... |
@@ -195,73 +196,73 @@
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/76467478?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/morluto/rea">morluto/rea</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent-skills</code> <code>ai</code> <code>android</code> <code>claude-code</code> <code>cli</code> <code>cpp</code></small><br/><br/>
+<em>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent-skills</code> <code>ai</code> <code>android</code> <code>claude-code</code> <code>cli</code> <code>cpp</code></small><br/><br/>
 <span>
-<a href="https://github.com/morluto/rea/stargazers"><img src="https://img.shields.io/github/stars/morluto/rea?style=flat-square&labelColor=343b41" alt="Stars: 497907"></a>
-<a href="https://github.com/morluto/rea/network/members"><img src="https://img.shields.io/github/forks/morluto/rea?style=flat-square&labelColor=343b41" alt="Forks: 119667"></a>
+<a href="https://github.com/morluto/rea/stargazers"><img src="https://img.shields.io/github/stars/morluto/rea?style=flat-square&labelColor=343b41" alt="Stars: 501175"></a>
+<a href="https://github.com/morluto/rea/network/members"><img src="https://img.shields.io/github/forks/morluto/rea?style=flat-square&labelColor=343b41" alt="Forks: 120143"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/252820863?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/openclaw/openclaw">openclaw/openclaw</a> 🔥🔥🔥</strong> <br/><br/>
-<em>The AI that really does things. Any OS. Any Platform. The lobster way. 🦞</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>ai</code> <code>assistant</code> <code>crustacean</code> <code>molty</code> <code>openclaw</code> <code>own-your-data</code></small><br/><br/>
+<em>The AI that really does things. Any OS. Any Platform. The lobster way. 🦞</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>ai</code> <code>assistant</code> <code>crustacean</code> <code>molty</code> <code>openclaw</code> <code>own-your-data</code></small><br/><br/>
 <span>
-<a href="https://github.com/openclaw/openclaw/stargazers"><img src="https://img.shields.io/github/stars/openclaw/openclaw?style=flat-square&labelColor=343b41" alt="Stars: 396094"></a>
-<a href="https://github.com/openclaw/openclaw/network/members"><img src="https://img.shields.io/github/forks/openclaw/openclaw?style=flat-square&labelColor=343b41" alt="Forks: 83236"></a>
+<a href="https://github.com/openclaw/openclaw/stargazers"><img src="https://img.shields.io/github/stars/openclaw/openclaw?style=flat-square&labelColor=343b41" alt="Stars: 396289"></a>
+<a href="https://github.com/openclaw/openclaw/network/members"><img src="https://img.shields.io/github/forks/openclaw/openclaw?style=flat-square&labelColor=343b41" alt="Forks: 83219"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/28293365?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/mattpocock/skills">mattpocock/skills</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Skills for Real Engineers. Straight from my .agents directory.</em><br/><small><code>Shell</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><br/>
+<em>Skills for Real Engineers. Straight from my .agents directory.</em><br/><small><code>Shell</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><br/>
 <span>
-<a href="https://github.com/mattpocock/skills/stargazers"><img src="https://img.shields.io/github/stars/mattpocock/skills?style=flat-square&labelColor=343b41" alt="Stars: 346010"></a>
-<a href="https://github.com/mattpocock/skills/network/members"><img src="https://img.shields.io/github/forks/mattpocock/skills?style=flat-square&labelColor=343b41" alt="Forks: 29392"></a>
+<a href="https://github.com/mattpocock/skills/stargazers"><img src="https://img.shields.io/github/stars/mattpocock/skills?style=flat-square&labelColor=343b41" alt="Stars: 348931"></a>
+<a href="https://github.com/mattpocock/skills/network/members"><img src="https://img.shields.io/github/forks/mattpocock/skills?style=flat-square&labelColor=343b41" alt="Forks: 29639"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/45416?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/obra/superpowers">obra/superpowers</a> 🔥🔥🔥</strong> <br/><br/>
-<em>An agentic skills framework &amp; software development methodology that works.</em><br/><small><code>Shell</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-12</small><br/><small>🏷️ <code>ai</code> <code>brainstorming</code> <code>coding</code> <code>obra</code> <code>sdlc</code> <code>skills</code></small><br/><br/>
+<em>An agentic skills framework &amp; software development methodology that works.</em><br/><small><code>Shell</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>ai</code> <code>brainstorming</code> <code>coding</code> <code>obra</code> <code>sdlc</code> <code>skills</code></small><br/><br/>
 <span>
-<a href="https://github.com/obra/superpowers/stargazers"><img src="https://img.shields.io/github/stars/obra/superpowers?style=flat-square&labelColor=343b41" alt="Stars: 337059"></a>
-<a href="https://github.com/obra/superpowers/network/members"><img src="https://img.shields.io/github/forks/obra/superpowers?style=flat-square&labelColor=343b41" alt="Forks: 30091"></a>
+<a href="https://github.com/obra/superpowers/stargazers"><img src="https://img.shields.io/github/stars/obra/superpowers?style=flat-square&labelColor=343b41" alt="Stars: 338908"></a>
+<a href="https://github.com/obra/superpowers/network/members"><img src="https://img.shields.io/github/forks/obra/superpowers?style=flat-square&labelColor=343b41" alt="Forks: 30236"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/148330874?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/deepseek-ai/deepseek-harness">deepseek-ai/deepseek-harness</a> 🔥🔥🔥</strong> <br/><br/>
-<em>DeepSeek Harness: Everything is a Plugin.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-12</small><br/><small>🏷️ <code>ai-agents</code> <code>cordis</code> <code>dsh</code> <code>dsh-plugin</code></small><br/><br/>
+<em>DeepSeek Harness: Everything is a Plugin.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>ai-agents</code> <code>cordis</code> <code>dsh</code> <code>dsh-plugin</code></small><br/><br/>
 <span>
-<a href="https://github.com/deepseek-ai/deepseek-harness/stargazers"><img src="https://img.shields.io/github/stars/deepseek-ai/deepseek-harness?style=flat-square&labelColor=343b41" alt="Stars: 294274"></a>
-<a href="https://github.com/deepseek-ai/deepseek-harness/network/members"><img src="https://img.shields.io/github/forks/deepseek-ai/deepseek-harness?style=flat-square&labelColor=343b41" alt="Forks: 37002"></a>
+<a href="https://github.com/deepseek-ai/deepseek-harness/stargazers"><img src="https://img.shields.io/github/stars/deepseek-ai/deepseek-harness?style=flat-square&labelColor=343b41" alt="Stars: 295853"></a>
+<a href="https://github.com/deepseek-ai/deepseek-harness/network/members"><img src="https://img.shields.io/github/forks/deepseek-ai/deepseek-harness?style=flat-square&labelColor=343b41" alt="Forks: 37237"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/134168893?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a> 🔥🔥🔥</strong> <br/><br/>
-<em>The agent that grows with you</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>ai</code> <code>ai-agent</code> <code>ai-agents</code> <code>anthropic</code> <code>chatgpt</code> <code>claude</code></small><br/><br/>
+<em>The agent that grows with you</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>ai</code> <code>ai-agent</code> <code>ai-agents</code> <code>anthropic</code> <code>chatgpt</code> <code>claude</code></small><br/><br/>
 <span>
-<a href="https://github.com/NousResearch/hermes-agent/stargazers"><img src="https://img.shields.io/github/stars/NousResearch/hermes-agent?style=flat-square&labelColor=343b41" alt="Stars: 271365"></a>
-<a href="https://github.com/NousResearch/hermes-agent/network/members"><img src="https://img.shields.io/github/forks/NousResearch/hermes-agent?style=flat-square&labelColor=343b41" alt="Forks: 62227"></a>
+<a href="https://github.com/NousResearch/hermes-agent/stargazers"><img src="https://img.shields.io/github/stars/NousResearch/hermes-agent?style=flat-square&labelColor=343b41" alt="Stars: 273356"></a>
+<a href="https://github.com/NousResearch/hermes-agent/network/members"><img src="https://img.shields.io/github/forks/NousResearch/hermes-agent?style=flat-square&labelColor=343b41" alt="Forks: 62647"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/66570915?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/anomalyco/opencode">anomalyco/opencode</a> 🔥🔥🔥</strong> <br/><br/>
-<em>The open source coding agent.</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><br/>
+<em>The open source coding agent.</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><br/>
 <span>
-<a href="https://github.com/anomalyco/opencode/stargazers"><img src="https://img.shields.io/github/stars/anomalyco/opencode?style=flat-square&labelColor=343b41" alt="Stars: 232735"></a>
-<a href="https://github.com/anomalyco/opencode/network/members"><img src="https://img.shields.io/github/forks/anomalyco/opencode?style=flat-square&labelColor=343b41" alt="Forks: 31914"></a>
+<a href="https://github.com/anomalyco/opencode/stargazers"><img src="https://img.shields.io/github/stars/anomalyco/opencode?style=flat-square&labelColor=343b41" alt="Stars: 233461"></a>
+<a href="https://github.com/anomalyco/opencode/network/members"><img src="https://img.shields.io/github/forks/anomalyco/opencode?style=flat-square&labelColor=343b41" alt="Forks: 32057"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/137048761?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</em><br/><small><code>JavaScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent-skills</code> <code>ai-agents</code> <code>claude</code> <code>claude-code</code> <code>claude-code-plugin</code> <code>cursor-rules</code></small><br/><br/>
+<em>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</em><br/><small><code>JavaScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-14</small><br/><small>🏷️ <code>agent-skills</code> <code>ai-agents</code> <code>claude</code> <code>claude-code</code> <code>claude-code-plugin</code> <code>cursor-rules</code></small><br/><br/>
 <span>
-<a href="https://github.com/DietrichGebert/ponytail/stargazers"><img src="https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat-square&labelColor=343b41" alt="Stars: 211191"></a>
-<a href="https://github.com/DietrichGebert/ponytail/network/members"><img src="https://img.shields.io/github/forks/DietrichGebert/ponytail?style=flat-square&labelColor=343b41" alt="Forks: 12611"></a>
+<a href="https://github.com/DietrichGebert/ponytail/stargazers"><img src="https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat-square&labelColor=343b41" alt="Stars: 214320"></a>
+<a href="https://github.com/DietrichGebert/ponytail/network/members"><img src="https://img.shields.io/github/forks/DietrichGebert/ponytail?style=flat-square&labelColor=343b41" alt="Forks: 12729"></a>
 </span>
 </div><br/>
 
@@ -269,26 +270,26 @@
 <img src="https://avatars.githubusercontent.com/u/76263028?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/anthropics/skills">anthropics/skills</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Public repository for Agent Skills</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-04</small><br/><small>🏷️ <code>agent-skills</code></small><br/><br/>
 <span>
-<a href="https://github.com/anthropics/skills/stargazers"><img src="https://img.shields.io/github/stars/anthropics/skills?style=flat-square&labelColor=343b41" alt="Stars: 207598"></a>
-<a href="https://github.com/anthropics/skills/network/members"><img src="https://img.shields.io/github/forks/anthropics/skills?style=flat-square&labelColor=343b41" alt="Forks: 24316"></a>
+<a href="https://github.com/anthropics/skills/stargazers"><img src="https://img.shields.io/github/stars/anthropics/skills?style=flat-square&labelColor=343b41" alt="Stars: 208576"></a>
+<a href="https://github.com/anthropics/skills/network/members"><img src="https://img.shields.io/github/forks/anthropics/skills?style=flat-square&labelColor=343b41" alt="Forks: 24424"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/130738209?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/Significant-Gravitas/AutoGPT">Significant-Gravitas/AutoGPT</a> 🔥🔥🔥</strong> <br/><br/>
-<em>AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agentic-ai</code> <code>agentic-workflow</code> <code>agents</code> <code>ai</code> <code>ai-agent-builder</code> <code>ai-agents</code></small><br/><br/>
+<em>AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agentic-ai</code> <code>agentic-workflow</code> <code>agents</code> <code>ai</code> <code>ai-agent-builder</code> <code>ai-agents</code></small><br/><br/>
 <span>
-<a href="https://github.com/Significant-Gravitas/AutoGPT/stargazers"><img src="https://img.shields.io/github/stars/Significant-Gravitas/AutoGPT?style=flat-square&labelColor=343b41" alt="Stars: 188485"></a>
-<a href="https://github.com/Significant-Gravitas/AutoGPT/network/members"><img src="https://img.shields.io/github/forks/Significant-Gravitas/AutoGPT?style=flat-square&labelColor=343b41" alt="Forks: 45794"></a>
+<a href="https://github.com/Significant-Gravitas/AutoGPT/stargazers"><img src="https://img.shields.io/github/stars/Significant-Gravitas/AutoGPT?style=flat-square&labelColor=343b41" alt="Stars: 188535"></a>
+<a href="https://github.com/Significant-Gravitas/AutoGPT/network/members"><img src="https://img.shields.io/github/forks/Significant-Gravitas/AutoGPT?style=flat-square&labelColor=343b41" alt="Forks: 45782"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/127256420?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/stablyai/orca">stablyai/orca</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent-ide</code> <code>ai-agents</code> <code>automation</code> <code>bot</code> <code>claude-code</code> <code>codex</code></small><br/><br/>
+<em>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent-ide</code> <code>ai-agents</code> <code>automation</code> <code>bot</code> <code>claude-code</code> <code>codex</code></small><br/><br/>
 <span>
-<a href="https://github.com/stablyai/orca/stargazers"><img src="https://img.shields.io/github/stars/stablyai/orca?style=flat-square&labelColor=343b41" alt="Stars: 178703"></a>
-<a href="https://github.com/stablyai/orca/network/members"><img src="https://img.shields.io/github/forks/stablyai/orca?style=flat-square&labelColor=343b41" alt="Forks: 11532"></a>
+<a href="https://github.com/stablyai/orca/stargazers"><img src="https://img.shields.io/github/stars/stablyai/orca?style=flat-square&labelColor=343b41" alt="Stars: 187678"></a>
+<a href="https://github.com/stablyai/orca/network/members"><img src="https://img.shields.io/github/forks/stablyai/orca?style=flat-square&labelColor=343b41" alt="Forks: 12092"></a>
 </span>
 </div><br/>
 
@@ -296,44 +297,44 @@
 <img src="https://avatars.githubusercontent.com/u/1972242?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/msitarzewski/agency-agents">msitarzewski/agency-agents</a> 🔥🔥🔥</strong> <br/><br/>
 <em>A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.</em><br/><small><code>Shell</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-03</small><br/><br/>
 <span>
-<a href="https://github.com/msitarzewski/agency-agents/stargazers"><img src="https://img.shields.io/github/stars/msitarzewski/agency-agents?style=flat-square&labelColor=343b41" alt="Stars: 174667"></a>
-<a href="https://github.com/msitarzewski/agency-agents/network/members"><img src="https://img.shields.io/github/forks/msitarzewski/agency-agents?style=flat-square&labelColor=343b41" alt="Forks: 28596"></a>
+<a href="https://github.com/msitarzewski/agency-agents/stargazers"><img src="https://img.shields.io/github/stars/msitarzewski/agency-agents?style=flat-square&labelColor=343b41" alt="Stars: 176296"></a>
+<a href="https://github.com/msitarzewski/agency-agents/network/members"><img src="https://img.shields.io/github/forks/msitarzewski/agency-agents?style=flat-square&labelColor=343b41" alt="Forks: 28826"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/76263028?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/anthropics/claude-code">anthropics/claude-code</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><br/>
+<em>Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><br/>
 <span>
-<a href="https://github.com/anthropics/claude-code/stargazers"><img src="https://img.shields.io/github/stars/anthropics/claude-code?style=flat-square&labelColor=343b41" alt="Stars: 159128"></a>
-<a href="https://github.com/anthropics/claude-code/network/members"><img src="https://img.shields.io/github/forks/anthropics/claude-code?style=flat-square&labelColor=343b41" alt="Forks: 25154"></a>
+<a href="https://github.com/anthropics/claude-code/stargazers"><img src="https://img.shields.io/github/stars/anthropics/claude-code?style=flat-square&labelColor=343b41" alt="Stars: 159445"></a>
+<a href="https://github.com/anthropics/claude-code/network/members"><img src="https://img.shields.io/github/forks/anthropics/claude-code?style=flat-square&labelColor=343b41" alt="Forks: 25169"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/9919?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/github/spec-kit">github/spec-kit</a> 🔥🔥🔥</strong> <br/><br/>
-<em>💫 Toolkit to help you get started with SDD or any other process!</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-11</small><br/><small>🏷️ <code>ai</code> <code>copilot</code> <code>development</code> <code>engineering</code> <code>prd</code> <code>spec</code></small><br/><br/>
+<em>💫 Toolkit to help you get started with SDD or any other process!</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>ai</code> <code>copilot</code> <code>development</code> <code>engineering</code> <code>prd</code> <code>spec</code></small><br/><br/>
 <span>
-<a href="https://github.com/github/spec-kit/stargazers"><img src="https://img.shields.io/github/stars/github/spec-kit?style=flat-square&labelColor=343b41" alt="Stars: 155394"></a>
-<a href="https://github.com/github/spec-kit/network/members"><img src="https://img.shields.io/github/forks/github/spec-kit?style=flat-square&labelColor=343b41" alt="Forks: 13941"></a>
+<a href="https://github.com/github/spec-kit/stargazers"><img src="https://img.shields.io/github/stars/github/spec-kit?style=flat-square&labelColor=343b41" alt="Stars: 155792"></a>
+<a href="https://github.com/github/spec-kit/network/members"><img src="https://img.shields.io/github/forks/github/spec-kit?style=flat-square&labelColor=343b41" alt="Forks: 13980"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/207902832?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/earendil-works/pi">earendil-works/pi</a> 🔥🔥🔥</strong> <br/><br/>
-<em>AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><br/>
+<em>AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><br/>
 <span>
-<a href="https://github.com/earendil-works/pi/stargazers"><img src="https://img.shields.io/github/stars/earendil-works/pi?style=flat-square&labelColor=343b41" alt="Stars: 126957"></a>
-<a href="https://github.com/earendil-works/pi/network/members"><img src="https://img.shields.io/github/forks/earendil-works/pi?style=flat-square&labelColor=343b41" alt="Forks: 16461"></a>
+<a href="https://github.com/earendil-works/pi/stargazers"><img src="https://img.shields.io/github/stars/earendil-works/pi?style=flat-square&labelColor=343b41" alt="Stars: 127349"></a>
+<a href="https://github.com/earendil-works/pi/network/members"><img src="https://img.shields.io/github/forks/earendil-works/pi?style=flat-square&labelColor=343b41" alt="Forks: 16546"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/43004?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable</a> 🔥🔥🔥</strong> <br/><br/>
-<em>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent-skills</code> <code>ai</code> <code>anti-slop</code> <code>design</code> <code>slop</code></small><br/><br/>
+<em>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent-skills</code> <code>ai</code> <code>anti-slop</code> <code>design</code> <code>slop</code></small><br/><br/>
 <span>
-<a href="https://github.com/pbakaus/impeccable/stargazers"><img src="https://img.shields.io/github/stars/pbakaus/impeccable?style=flat-square&labelColor=343b41" alt="Stars: 125950"></a>
-<a href="https://github.com/pbakaus/impeccable/network/members"><img src="https://img.shields.io/github/forks/pbakaus/impeccable?style=flat-square&labelColor=343b41" alt="Forks: 7674"></a>
+<a href="https://github.com/pbakaus/impeccable/stargazers"><img src="https://img.shields.io/github/stars/pbakaus/impeccable?style=flat-square&labelColor=343b41" alt="Stars: 127120"></a>
+<a href="https://github.com/pbakaus/impeccable/network/members"><img src="https://img.shields.io/github/forks/pbakaus/impeccable?style=flat-square&labelColor=343b41" alt="Forks: 7757"></a>
 </span>
 </div><br/>
 
@@ -341,62 +342,71 @@
 <img src="https://avatars.githubusercontent.com/u/110953?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/addyosmani/agent-skills">addyosmani/agent-skills</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Production-grade engineering skills for AI coding agents.</em><br/><small><code>JavaScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-03</small><br/><small>🏷️ <code>agent-skills</code> <code>antigravity</code> <code>claude-code</code> <code>codex</code> <code>cursor</code> <code>skills</code></small><br/><br/>
 <span>
-<a href="https://github.com/addyosmani/agent-skills/stargazers"><img src="https://img.shields.io/github/stars/addyosmani/agent-skills?style=flat-square&labelColor=343b41" alt="Stars: 124459"></a>
-<a href="https://github.com/addyosmani/agent-skills/network/members"><img src="https://img.shields.io/github/forks/addyosmani/agent-skills?style=flat-square&labelColor=343b41" alt="Forks: 12967"></a>
+<a href="https://github.com/addyosmani/agent-skills/stargazers"><img src="https://img.shields.io/github/stars/addyosmani/agent-skills?style=flat-square&labelColor=343b41" alt="Stars: 125169"></a>
+<a href="https://github.com/addyosmani/agent-skills/network/members"><img src="https://img.shields.io/github/forks/addyosmani/agent-skills?style=flat-square&labelColor=343b41" alt="Forks: 13047"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/192012301?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/browser-use/browser-use">browser-use/browser-use</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-12</small><br/><small>🏷️ <code>ai-agents</code> <code>ai-tools</code> <code>browser-agent</code> <code>browser-automation</code> <code>browser-infrastructure</code> <code>browser-use</code></small><br/><br/>
+<em>Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>ai-agents</code> <code>ai-tools</code> <code>browser-agent</code> <code>browser-automation</code> <code>browser-infrastructure</code> <code>browser-use</code></small><br/><br/>
 <span>
-<a href="https://github.com/browser-use/browser-use/stargazers"><img src="https://img.shields.io/github/stars/browser-use/browser-use?style=flat-square&labelColor=343b41" alt="Stars: 123349"></a>
-<a href="https://github.com/browser-use/browser-use/network/members"><img src="https://img.shields.io/github/forks/browser-use/browser-use?style=flat-square&labelColor=343b41" alt="Forks: 13823"></a>
+<a href="https://github.com/browser-use/browser-use/stargazers"><img src="https://img.shields.io/github/stars/browser-use/browser-use?style=flat-square&labelColor=343b41" alt="Stars: 123650"></a>
+<a href="https://github.com/browser-use/browser-use/network/members"><img src="https://img.shields.io/github/forks/browser-use/browser-use?style=flat-square&labelColor=343b41" alt="Forks: 13864"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/264498616?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/paperclipai/paperclip">paperclipai/paperclip</a> 🔥🔥🔥</strong> <br/><br/>
-<em>The open-source app everyone uses to manage agents at work</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>acpx</code> <code>agent-orchestration</code> <code>agent-skills</code> <code>agentic-ai</code> <code>ai-agents</code> <code>ai-engineering</code></small><br/><br/>
+<em>The open-source app everyone uses to manage agents at work</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>acpx</code> <code>agent-orchestration</code> <code>agent-skills</code> <code>agentic-ai</code> <code>ai-agents</code> <code>ai-engineering</code></small><br/><br/>
 <span>
-<a href="https://github.com/paperclipai/paperclip/stargazers"><img src="https://img.shields.io/github/stars/paperclipai/paperclip?style=flat-square&labelColor=343b41" alt="Stars: 121425"></a>
-<a href="https://github.com/paperclipai/paperclip/network/members"><img src="https://img.shields.io/github/forks/paperclipai/paperclip?style=flat-square&labelColor=343b41" alt="Forks: 20285"></a>
+<a href="https://github.com/paperclipai/paperclip/stargazers"><img src="https://img.shields.io/github/stars/paperclipai/paperclip?style=flat-square&labelColor=343b41" alt="Stars: 122297"></a>
+<a href="https://github.com/paperclipai/paperclip/network/members"><img src="https://img.shields.io/github/forks/paperclipai/paperclip?style=flat-square&labelColor=343b41" alt="Forks: 20440"></a>
+</span>
+</div><br/>
+
+<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
+<img src="https://avatars.githubusercontent.com/u/89191727?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a> 🔥🔥🔥</strong> <br/><br/>
+<em>The best way to control Claude Code, Codex and more from any computer or phone</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent-orchestration</code> <code>agents</code> <code>ai</code> <code>chatgpt</code> <code>claude</code> <code>claude-code</code></small><br/><br/>
+<span>
+<a href="https://github.com/pingdotgg/t3code/stargazers"><img src="https://img.shields.io/github/stars/pingdotgg/t3code?style=flat-square&labelColor=343b41" alt="Stars: 102359"></a>
+<a href="https://github.com/pingdotgg/t3code/network/members"><img src="https://img.shields.io/github/forks/pingdotgg/t3code?style=flat-square&labelColor=343b41" alt="Forks: 17206"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/225919603?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/OpenHands/OpenHands">OpenHands/OpenHands</a> 🔥🔥🔥</strong> <br/><br/>
-<em>🙌 OpenHands: AI-Driven Development</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent</code> <code>artificial-intelligence</code> <code>chatgpt</code> <code>claude-ai</code> <code>cli</code> <code>developer-tools</code></small><br/><br/>
+<em>🙌 OpenHands: AI-Driven Development</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent</code> <code>artificial-intelligence</code> <code>chatgpt</code> <code>claude-ai</code> <code>cli</code> <code>developer-tools</code></small><br/><br/>
 <span>
-<a href="https://github.com/OpenHands/OpenHands/stargazers"><img src="https://img.shields.io/github/stars/OpenHands/OpenHands?style=flat-square&labelColor=343b41" alt="Stars: 95462"></a>
-<a href="https://github.com/OpenHands/OpenHands/network/members"><img src="https://img.shields.io/github/forks/OpenHands/OpenHands?style=flat-square&labelColor=343b41" alt="Forks: 12827"></a>
+<a href="https://github.com/OpenHands/OpenHands/stargazers"><img src="https://img.shields.io/github/stars/OpenHands/OpenHands?style=flat-square&labelColor=343b41" alt="Stars: 95662"></a>
+<a href="https://github.com/OpenHands/OpenHands/network/members"><img src="https://img.shields.io/github/forks/OpenHands/OpenHands?style=flat-square&labelColor=343b41" alt="Forks: 12850"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/4158466?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/bytedance/deer-flow">bytedance/deer-flow</a> 🔥🔥🔥</strong> <br/><br/>
-<em>An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent</code> <code>agentic</code> <code>agentic-framework</code> <code>agentic-workflow</code> <code>ai</code> <code>ai-agents</code></small><br/><br/>
+<em>An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent</code> <code>agentic</code> <code>agentic-framework</code> <code>agentic-workflow</code> <code>ai</code> <code>ai-agents</code></small><br/><br/>
 <span>
-<a href="https://github.com/bytedance/deer-flow/stargazers"><img src="https://img.shields.io/github/stars/bytedance/deer-flow?style=flat-square&labelColor=343b41" alt="Stars: 86407"></a>
-<a href="https://github.com/bytedance/deer-flow/network/members"><img src="https://img.shields.io/github/forks/bytedance/deer-flow?style=flat-square&labelColor=343b41" alt="Forks: 12243"></a>
-</span>
-</div><br/>
-
-<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
-<img src="https://avatars.githubusercontent.com/u/2934394?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/ruvnet/ruflo">ruvnet/ruflo</a> 🔥🔥🔥</strong> <br/><br/>
-<em>🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent-memory</code> <code>agent-orchestration</code> <code>agentic-ai</code> <code>agentic-workflow</code> <code>ai-agents</code> <code>autonomous-agents</code></small><br/><br/>
-<span>
-<a href="https://github.com/ruvnet/ruflo/stargazers"><img src="https://img.shields.io/github/stars/ruvnet/ruflo?style=flat-square&labelColor=343b41" alt="Stars: 84213"></a>
-<a href="https://github.com/ruvnet/ruflo/network/members"><img src="https://img.shields.io/github/forks/ruvnet/ruflo?style=flat-square&labelColor=343b41" alt="Forks: 9900"></a>
+<a href="https://github.com/bytedance/deer-flow/stargazers"><img src="https://img.shields.io/github/stars/bytedance/deer-flow?style=flat-square&labelColor=343b41" alt="Stars: 86522"></a>
+<a href="https://github.com/bytedance/deer-flow/network/members"><img src="https://img.shields.io/github/forks/bytedance/deer-flow?style=flat-square&labelColor=343b41" alt="Forks: 12271"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/455140?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a> 🔥🔥🔥</strong> <br/><br/>
-<em>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent-skills</code> <code>artificial-intelligence</code> <code>automation</code> <code>bot</code> <code>codex</code> <code>command-line</code></small><br/><br/>
+<em>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent-skills</code> <code>artificial-intelligence</code> <code>automation</code> <code>bot</code> <code>codex</code> <code>command-line</code></small><br/><br/>
 <span>
-<a href="https://github.com/mvanhorn/last30days-skill/stargazers"><img src="https://img.shields.io/github/stars/mvanhorn/last30days-skill?style=flat-square&labelColor=343b41" alt="Stars: 83997"></a>
-<a href="https://github.com/mvanhorn/last30days-skill/network/members"><img src="https://img.shields.io/github/forks/mvanhorn/last30days-skill?style=flat-square&labelColor=343b41" alt="Forks: 7600"></a>
+<a href="https://github.com/mvanhorn/last30days-skill/stargazers"><img src="https://img.shields.io/github/stars/mvanhorn/last30days-skill?style=flat-square&labelColor=343b41" alt="Stars: 84924"></a>
+<a href="https://github.com/mvanhorn/last30days-skill/network/members"><img src="https://img.shields.io/github/forks/mvanhorn/last30days-skill?style=flat-square&labelColor=343b41" alt="Forks: 7706"></a>
+</span>
+</div><br/>
+
+<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
+<img src="https://avatars.githubusercontent.com/u/2934394?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/ruvnet/ruflo">ruvnet/ruflo</a> 🔥🔥🔥</strong> <br/><br/>
+<em>🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent-memory</code> <code>agent-orchestration</code> <code>agentic-ai</code> <code>agentic-workflow</code> <code>ai-agents</code> <code>autonomous-agents</code></small><br/><br/>
+<span>
+<a href="https://github.com/ruvnet/ruflo/stargazers"><img src="https://img.shields.io/github/stars/ruvnet/ruflo?style=flat-square&labelColor=343b41" alt="Stars: 84448"></a>
+<a href="https://github.com/ruvnet/ruflo/network/members"><img src="https://img.shields.io/github/forks/ruvnet/ruflo?style=flat-square&labelColor=343b41" alt="Forks: 9941"></a>
 </span>
 </div><br/>
 
@@ -404,17 +414,8 @@
 <img src="https://avatars.githubusercontent.com/u/1672?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/blader/humanizer">blader/humanizer</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Agent skill that removes signs of AI-generated writing from text</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent-skills</code> <code>ai-humanizer</code> <code>ai-writing</code> <code>chatgpt</code> <code>claude</code> <code>claude-code</code></small><br/><br/>
 <span>
-<a href="https://github.com/blader/humanizer/stargazers"><img src="https://img.shields.io/github/stars/blader/humanizer?style=flat-square&labelColor=343b41" alt="Stars: 80115"></a>
-<a href="https://github.com/blader/humanizer/network/members"><img src="https://img.shields.io/github/forks/blader/humanizer?style=flat-square&labelColor=343b41" alt="Forks: 6352"></a>
-</span>
-</div><br/>
-
-<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
-<img src="https://avatars.githubusercontent.com/u/137054526?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/mem0ai/mem0">mem0ai/mem0</a> 🔥🔥🔥</strong> <br/><br/>
-<em>The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-11</small><br/><small>🏷️ <code>agentic-memory</code> <code>agentic-memory-system</code> <code>agents</code> <code>ai</code> <code>ai-agents</code> <code>chatgpt</code></small><br/><br/>
-<span>
-<a href="https://github.com/mem0ai/mem0/stargazers"><img src="https://img.shields.io/github/stars/mem0ai/mem0?style=flat-square&labelColor=343b41" alt="Stars: 70425"></a>
-<a href="https://github.com/mem0ai/mem0/network/members"><img src="https://img.shields.io/github/forks/mem0ai/mem0?style=flat-square&labelColor=343b41" alt="Forks: 8419"></a>
+<a href="https://github.com/blader/humanizer/stargazers"><img src="https://img.shields.io/github/stars/blader/humanizer?style=flat-square&labelColor=343b41" alt="Stars: 81281"></a>
+<a href="https://github.com/blader/humanizer/network/members"><img src="https://img.shields.io/github/forks/blader/humanizer?style=flat-square&labelColor=343b41" alt="Forks: 6461"></a>
 </span>
 </div><br/>
 
@@ -422,35 +423,44 @@
 <img src="https://avatars.githubusercontent.com/u/63742054?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/Nutlope/hallmark">Nutlope/hallmark</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Anti-AI-slop design skill for Claude Code, Cursor, and Codex.</em><br/><small><code>CSS</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-11-11</small><br/><br/>
 <span>
-<a href="https://github.com/Nutlope/hallmark/stargazers"><img src="https://img.shields.io/github/stars/Nutlope/hallmark?style=flat-square&labelColor=343b41" alt="Stars: 69881"></a>
-<a href="https://github.com/Nutlope/hallmark/network/members"><img src="https://img.shields.io/github/forks/Nutlope/hallmark?style=flat-square&labelColor=343b41" alt="Forks: 3968"></a>
+<a href="https://github.com/Nutlope/hallmark/stargazers"><img src="https://img.shields.io/github/stars/Nutlope/hallmark?style=flat-square&labelColor=343b41" alt="Stars: 70702"></a>
+<a href="https://github.com/Nutlope/hallmark/network/members"><img src="https://img.shields.io/github/forks/Nutlope/hallmark?style=flat-square&labelColor=343b41" alt="Forks: 4028"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/11731897?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/shanraisshan/claude-code-best-practice">shanraisshan/claude-code-best-practice</a> 🔥🔥🔥</strong> <br/><br/>
-<em>from vibe coding to agentic engineering - practice makes claude perfect</em><br/><small><code>HTML</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agentic-ai</code> <code>agentic-coding</code> <code>agentic-engineering</code> <code>agentic-workflow</code> <code>ai</code> <code>ai-agents</code></small><br/><br/>
+<em>from vibe coding to agentic engineering - practice makes claude perfect</em><br/><small><code>HTML</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agentic-ai</code> <code>agentic-coding</code> <code>agentic-engineering</code> <code>agentic-workflow</code> <code>ai</code> <code>ai-agents</code></small><br/><br/>
 <span>
-<a href="https://github.com/shanraisshan/claude-code-best-practice/stargazers"><img src="https://img.shields.io/github/stars/shanraisshan/claude-code-best-practice?style=flat-square&labelColor=343b41" alt="Stars: 69848"></a>
-<a href="https://github.com/shanraisshan/claude-code-best-practice/network/members"><img src="https://img.shields.io/github/forks/shanraisshan/claude-code-best-practice?style=flat-square&labelColor=343b41" alt="Forks: 6914"></a>
+<a href="https://github.com/shanraisshan/claude-code-best-practice/stargazers"><img src="https://img.shields.io/github/stars/shanraisshan/claude-code-best-practice?style=flat-square&labelColor=343b41" alt="Stars: 70639"></a>
+<a href="https://github.com/shanraisshan/claude-code-best-practice/network/members"><img src="https://img.shields.io/github/forks/shanraisshan/claude-code-best-practice?style=flat-square&labelColor=343b41" alt="Forks: 6986"></a>
+</span>
+</div><br/>
+
+<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
+<img src="https://avatars.githubusercontent.com/u/137054526?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/mem0ai/mem0">mem0ai/mem0</a> 🔥🔥🔥</strong> <br/><br/>
+<em>The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agentic-memory</code> <code>agentic-memory-system</code> <code>agents</code> <code>ai</code> <code>ai-agents</code> <code>chatgpt</code></small><br/><br/>
+<span>
+<a href="https://github.com/mem0ai/mem0/stargazers"><img src="https://img.shields.io/github/stars/mem0ai/mem0?style=flat-square&labelColor=343b41" alt="Stars: 70571"></a>
+<a href="https://github.com/mem0ai/mem0/network/members"><img src="https://img.shields.io/github/forks/mem0ai/mem0?style=flat-square&labelColor=343b41" alt="Forks: 8445"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/163192481?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/openinterpreter/openinterpreter">openinterpreter/openinterpreter</a> 🔥🔥🔥</strong> <br/><br/>
-<em>A coding agent for open models like Kimi K3.1 and GLM 5.3</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>acp</code> <code>coding-agent</code> <code>deepseek</code> <code>kimi</code> <code>python</code> <code>qwen</code></small><br/><br/>
+<em>A coding agent for open models like Kimi K3.1 and GLM 5.3</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-14</small><br/><small>🏷️ <code>acp</code> <code>coding-agent</code> <code>deepseek</code> <code>kimi</code> <code>python</code> <code>qwen</code></small><br/><br/>
 <span>
-<a href="https://github.com/openinterpreter/openinterpreter/stargazers"><img src="https://img.shields.io/github/stars/openinterpreter/openinterpreter?style=flat-square&labelColor=343b41" alt="Stars: 69065"></a>
-<a href="https://github.com/openinterpreter/openinterpreter/network/members"><img src="https://img.shields.io/github/forks/openinterpreter/openinterpreter?style=flat-square&labelColor=343b41" alt="Forks: 5951"></a>
+<a href="https://github.com/openinterpreter/openinterpreter/stargazers"><img src="https://img.shields.io/github/stars/openinterpreter/openinterpreter?style=flat-square&labelColor=343b41" alt="Stars: 69087"></a>
+<a href="https://github.com/openinterpreter/openinterpreter/network/members"><img src="https://img.shields.io/github/forks/openinterpreter/openinterpreter?style=flat-square&labelColor=343b41" alt="Forks: 5950"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/34802794?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/coreyhaines31/marketingskills">coreyhaines31/marketingskills</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.</em><br/><small><code>JavaScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-11</small><br/><small>🏷️ <code>agent-skills</code> <code>ai-agents</code> <code>ai-seo</code> <code>claude</code> <code>claude-code</code> <code>claude-code-plugin</code></small><br/><br/>
+<em>Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.</em><br/><small><code>JavaScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent-skills</code> <code>ai-agents</code> <code>ai-seo</code> <code>claude</code> <code>claude-code</code> <code>claude-code-plugin</code></small><br/><br/>
 <span>
-<a href="https://github.com/coreyhaines31/marketingskills/stargazers"><img src="https://img.shields.io/github/stars/coreyhaines31/marketingskills?style=flat-square&labelColor=343b41" alt="Stars: 66041"></a>
-<a href="https://github.com/coreyhaines31/marketingskills/network/members"><img src="https://img.shields.io/github/forks/coreyhaines31/marketingskills?style=flat-square&labelColor=343b41" alt="Forks: 9847"></a>
+<a href="https://github.com/coreyhaines31/marketingskills/stargazers"><img src="https://img.shields.io/github/stars/coreyhaines31/marketingskills?style=flat-square&labelColor=343b41" alt="Stars: 66642"></a>
+<a href="https://github.com/coreyhaines31/marketingskills/network/members"><img src="https://img.shields.io/github/forks/coreyhaines31/marketingskills?style=flat-square&labelColor=343b41" alt="Forks: 9956"></a>
 </span>
 </div><br/>
 
@@ -458,62 +468,71 @@
 <img src="https://avatars.githubusercontent.com/u/6154722?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/microsoft/autogen">microsoft/autogen</a> 🔥🔥🔥</strong> <code>⚠️ Archived</code><br/><br/>
 <em>A programming framework for agentic AI</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ CC-BY-4.0 &nbsp;•&nbsp; 🕒 Updated 2026-11-12</small><br/><small>🏷️ <code>agentic</code> <code>agentic-agi</code> <code>agents</code> <code>ai</code> <code>autogen</code> <code>autogen-ecosystem</code></small><br/><br/>
 <span>
-<a href="https://github.com/microsoft/autogen/stargazers"><img src="https://img.shields.io/github/stars/microsoft/autogen?style=flat-square&labelColor=343b41" alt="Stars: 61999"></a>
-<a href="https://github.com/microsoft/autogen/network/members"><img src="https://img.shields.io/github/forks/microsoft/autogen?style=flat-square&labelColor=343b41" alt="Forks: 9469"></a>
+<a href="https://github.com/microsoft/autogen/stargazers"><img src="https://img.shields.io/github/stars/microsoft/autogen?style=flat-square&labelColor=343b41" alt="Stars: 62001"></a>
+<a href="https://github.com/microsoft/autogen/network/members"><img src="https://img.shields.io/github/forks/microsoft/autogen?style=flat-square&labelColor=343b41" alt="Forks: 9472"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/170677839?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/crewAIInc/crewAI">crewAIInc/crewAI</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-12</small><br/><small>🏷️ <code>agents</code> <code>ai</code> <code>ai-agents</code> <code>aiagentframework</code> <code>llms</code></small><br/><br/>
+<em>Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agents</code> <code>ai</code> <code>ai-agents</code> <code>aiagentframework</code> <code>llms</code></small><br/><br/>
 <span>
-<a href="https://github.com/crewAIInc/crewAI/stargazers"><img src="https://img.shields.io/github/stars/crewAIInc/crewAI?style=flat-square&labelColor=343b41" alt="Stars: 61817"></a>
-<a href="https://github.com/crewAIInc/crewAI/network/members"><img src="https://img.shields.io/github/forks/crewAIInc/crewAI?style=flat-square&labelColor=343b41" alt="Forks: 9504"></a>
+<a href="https://github.com/crewAIInc/crewAI/stargazers"><img src="https://img.shields.io/github/stars/crewAIInc/crewAI?style=flat-square&labelColor=343b41" alt="Stars: 61944"></a>
+<a href="https://github.com/crewAIInc/crewAI/network/members"><img src="https://img.shields.io/github/forks/crewAIInc/crewAI?style=flat-square&labelColor=343b41" alt="Forks: 9538"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/76263028?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/anthropics/claude-plugins-official">anthropics/claude-plugins-official</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Official, Anthropic-managed directory of high quality Claude Code Plugins.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>claude-code</code> <code>mcp</code> <code>skills</code></small><br/><br/>
+<em>Official, Anthropic-managed directory of high quality Claude Code Plugins.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>claude-code</code> <code>mcp</code> <code>skills</code></small><br/><br/>
 <span>
-<a href="https://github.com/anthropics/claude-plugins-official/stargazers"><img src="https://img.shields.io/github/stars/anthropics/claude-plugins-official?style=flat-square&labelColor=343b41" alt="Stars: 49765"></a>
-<a href="https://github.com/anthropics/claude-plugins-official/network/members"><img src="https://img.shields.io/github/forks/anthropics/claude-plugins-official?style=flat-square&labelColor=343b41" alt="Forks: 5284"></a>
+<a href="https://github.com/anthropics/claude-plugins-official/stargazers"><img src="https://img.shields.io/github/stars/anthropics/claude-plugins-official?style=flat-square&labelColor=343b41" alt="Stars: 49989"></a>
+<a href="https://github.com/anthropics/claude-plugins-official/network/members"><img src="https://img.shields.io/github/forks/anthropics/claude-plugins-official?style=flat-square&labelColor=343b41" alt="Forks: 5314"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/126733545?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/langchain-ai/langgraph">langchain-ai/langgraph</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Build resilient agents.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agents</code> <code>ai</code> <code>ai-agents</code> <code>chatgpt</code> <code>deepagents</code> <code>enterprise</code></small><br/><br/>
+<em>Build resilient agents.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>agents</code> <code>ai</code> <code>ai-agents</code> <code>chatgpt</code> <code>deepagents</code> <code>enterprise</code></small><br/><br/>
 <span>
-<a href="https://github.com/langchain-ai/langgraph/stargazers"><img src="https://img.shields.io/github/stars/langchain-ai/langgraph?style=flat-square&labelColor=343b41" alt="Stars: 46262"></a>
-<a href="https://github.com/langchain-ai/langgraph/network/members"><img src="https://img.shields.io/github/forks/langchain-ai/langgraph?style=flat-square&labelColor=343b41" alt="Forks: 8038"></a>
+<a href="https://github.com/langchain-ai/langgraph/stargazers"><img src="https://img.shields.io/github/stars/langchain-ai/langgraph?style=flat-square&labelColor=343b41" alt="Stars: 46385"></a>
+<a href="https://github.com/langchain-ai/langgraph/network/members"><img src="https://img.shields.io/github/forks/langchain-ai/langgraph?style=flat-square&labelColor=343b41" alt="Forks: 8069"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/50654?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/danielmiessler/Fabric">danielmiessler/Fabric</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.</em><br/><small><code>Go</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>ai</code> <code>augmentation</code> <code>flourishing</code> <code>life</code> <code>work</code></small><br/><br/>
+<em>Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.</em><br/><small><code>Go</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>ai</code> <code>augmentation</code> <code>flourishing</code> <code>life</code> <code>work</code></small><br/><br/>
 <span>
-<a href="https://github.com/danielmiessler/Fabric/stargazers"><img src="https://img.shields.io/github/stars/danielmiessler/Fabric?style=flat-square&labelColor=343b41" alt="Stars: 44919"></a>
-<a href="https://github.com/danielmiessler/Fabric/network/members"><img src="https://img.shields.io/github/forks/danielmiessler/Fabric?style=flat-square&labelColor=343b41" alt="Forks: 4414"></a>
+<a href="https://github.com/danielmiessler/Fabric/stargazers"><img src="https://img.shields.io/github/stars/danielmiessler/Fabric?style=flat-square&labelColor=343b41" alt="Stars: 44946"></a>
+<a href="https://github.com/danielmiessler/Fabric/network/members"><img src="https://img.shields.io/github/forks/danielmiessler/Fabric?style=flat-square&labelColor=343b41" alt="Forks: 4420"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/104874993?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/agno-agi/agno">agno-agi/agno</a> 🔥🔥🔥</strong> <br/><br/>
-<em>The self-managing agent platform</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-12</small><br/><small>🏷️ <code>agents</code> <code>ai</code> <code>ai-agents</code> <code>developer-tools</code> <code>python</code></small><br/><br/>
+<em>The self-managing agent platform</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agents</code> <code>ai</code> <code>ai-agents</code> <code>developer-tools</code> <code>python</code></small><br/><br/>
 <span>
-<a href="https://github.com/agno-agi/agno/stargazers"><img src="https://img.shields.io/github/stars/agno-agi/agno?style=flat-square&labelColor=343b41" alt="Stars: 43484"></a>
-<a href="https://github.com/agno-agi/agno/network/members"><img src="https://img.shields.io/github/forks/agno-agi/agno?style=flat-square&labelColor=343b41" alt="Forks: 6446"></a>
+<a href="https://github.com/agno-agi/agno/stargazers"><img src="https://img.shields.io/github/stars/agno-agi/agno?style=flat-square&labelColor=343b41" alt="Stars: 43524"></a>
+<a href="https://github.com/agno-agi/agno/network/members"><img src="https://img.shields.io/github/forks/agno-agi/agno?style=flat-square&labelColor=343b41" alt="Forks: 6460"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/246003628?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/tinyhumansai/openhuman">tinyhumansai/openhuman</a> 🔥🔥🔥</strong> <br/><br/>
-<em>The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ GPL-3.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-12</small><br/><small>🏷️ <code>agent-orchestration</code> <code>ai-agents</code> <code>ai-assistant</code> <code>desktop</code> <code>llm</code> <code>local-first</code></small><br/><br/>
+<em>The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ GPL-3.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>agent-orchestration</code> <code>ai-agents</code> <code>ai-assistant</code> <code>desktop</code> <code>llm</code> <code>local-first</code></small><br/><br/>
 <span>
-<a href="https://github.com/tinyhumansai/openhuman/stargazers"><img src="https://img.shields.io/github/stars/tinyhumansai/openhuman?style=flat-square&labelColor=343b41" alt="Stars: 43147"></a>
-<a href="https://github.com/tinyhumansai/openhuman/network/members"><img src="https://img.shields.io/github/forks/tinyhumansai/openhuman?style=flat-square&labelColor=343b41" alt="Forks: 4250"></a>
+<a href="https://github.com/tinyhumansai/openhuman/stargazers"><img src="https://img.shields.io/github/stars/tinyhumansai/openhuman?style=flat-square&labelColor=343b41" alt="Stars: 43191"></a>
+<a href="https://github.com/tinyhumansai/openhuman/network/members"><img src="https://img.shields.io/github/forks/tinyhumansai/openhuman?style=flat-square&labelColor=343b41" alt="Forks: 4248"></a>
+</span>
+</div><br/>
+
+<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
+<img src="https://avatars.githubusercontent.com/u/6067714?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/mksglu/context-mode">mksglu/context-mode</a> 🔥🔥🔥</strong> <br/><br/>
+<em>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</em><br/><small><code>JavaScript</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>antigravity</code> <code>claude</code> <code>claude-code</code> <code>claude-code-hooks</code> <code>claude-code-plugins</code> <code>claude-code-skill</code></small><br/><br/>
+<span>
+<a href="https://github.com/mksglu/context-mode/stargazers"><img src="https://img.shields.io/github/stars/mksglu/context-mode?style=flat-square&labelColor=343b41" alt="Stars: 41547"></a>
+<a href="https://github.com/mksglu/context-mode/network/members"><img src="https://img.shields.io/github/forks/mksglu/context-mode?style=flat-square&labelColor=343b41" alt="Forks: 2762"></a>
 </span>
 </div><br/>
 
@@ -521,17 +540,17 @@
 <img src="https://avatars.githubusercontent.com/u/3095771?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/ashishpatel26/500-AI-Agents-Projects">ashishpatel26/500-AI-Agents-Projects</a> 🔥🔥🔥</strong> <br/><br/>
 <em>The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-11-24</small><br/><small>🏷️ <code>ai-agents</code> <code>genai</code></small><br/><br/>
 <span>
-<a href="https://github.com/ashishpatel26/500-AI-Agents-Projects/stargazers"><img src="https://img.shields.io/github/stars/ashishpatel26/500-AI-Agents-Projects?style=flat-square&labelColor=343b41" alt="Stars: 41307"></a>
-<a href="https://github.com/ashishpatel26/500-AI-Agents-Projects/network/members"><img src="https://img.shields.io/github/forks/ashishpatel26/500-AI-Agents-Projects?style=flat-square&labelColor=343b41" alt="Forks: 7383"></a>
+<a href="https://github.com/ashishpatel26/500-AI-Agents-Projects/stargazers"><img src="https://img.shields.io/github/stars/ashishpatel26/500-AI-Agents-Projects?style=flat-square&labelColor=343b41" alt="Stars: 41349"></a>
+<a href="https://github.com/ashishpatel26/500-AI-Agents-Projects/network/members"><img src="https://img.shields.io/github/forks/ashishpatel26/500-AI-Agents-Projects?style=flat-square&labelColor=343b41" alt="Forks: 7387"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/11807264?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/can1357/oh-my-pi">can1357/oh-my-pi</a> 🔥🔥🔥</strong> <br/><br/>
-<em>⌥ Coding agent with the IDE wired in. Built by Stencil Labs.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>ai-agent</code> <code>ai-coding-agent</code> <code>anthropic</code> <code>bun</code> <code>claude</code> <code>cli</code></small><br/><br/>
+<em>⌥ Coding agent with the IDE wired in. Built by Stencil Labs.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>ai-agent</code> <code>ai-coding-agent</code> <code>anthropic</code> <code>bun</code> <code>claude</code> <code>cli</code></small><br/><br/>
 <span>
-<a href="https://github.com/can1357/oh-my-pi/stargazers"><img src="https://img.shields.io/github/stars/can1357/oh-my-pi?style=flat-square&labelColor=343b41" alt="Stars: 41074"></a>
-<a href="https://github.com/can1357/oh-my-pi/network/members"><img src="https://img.shields.io/github/forks/can1357/oh-my-pi?style=flat-square&labelColor=343b41" alt="Forks: 4871"></a>
+<a href="https://github.com/can1357/oh-my-pi/stargazers"><img src="https://img.shields.io/github/stars/can1357/oh-my-pi?style=flat-square&labelColor=343b41" alt="Stars: 41241"></a>
+<a href="https://github.com/can1357/oh-my-pi/network/members"><img src="https://img.shields.io/github/forks/can1357/oh-my-pi?style=flat-square&labelColor=343b41" alt="Forks: 4912"></a>
 </span>
 </div><br/>
 
@@ -540,16 +559,16 @@
 <em>The unified workspace where open-source models get things done for you.</em><br/><small><code>Makefile</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-11-25</small><br/><small>🏷️ <code>agents</code> <code>ai</code> <code>anton</code> <code>artificial-inteligence</code> <code>claude</code> <code>claude-cowork</code></small><br/><br/>
 <span>
 <a href="https://github.com/mindsdb/mindshub/stargazers"><img src="https://img.shields.io/github/stars/mindsdb/mindshub?style=flat-square&labelColor=343b41" alt="Stars: 39915"></a>
-<a href="https://github.com/mindsdb/mindshub/network/members"><img src="https://img.shields.io/github/forks/mindsdb/mindshub?style=flat-square&labelColor=343b41" alt="Forks: 6228"></a>
+<a href="https://github.com/mindsdb/mindshub/network/members"><img src="https://img.shields.io/github/forks/mindsdb/mindshub?style=flat-square&labelColor=343b41" alt="Forks: 6227"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/131273140?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/CopilotKit/CopilotKit">CopilotKit/CopilotKit</a> 🔥🔥🔥</strong> <br/><br/>
-<em>The Frontend Stack for Agents &amp; Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent</code> <code>agent-native</code> <code>agentic-ai</code> <code>agents</code> <code>ai</code> <code>ai-agent</code></small><br/><br/>
+<em>The Frontend Stack for Agents &amp; Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent</code> <code>agent-native</code> <code>agentic-ai</code> <code>agents</code> <code>ai</code> <code>ai-agent</code></small><br/><br/>
 <span>
-<a href="https://github.com/CopilotKit/CopilotKit/stargazers"><img src="https://img.shields.io/github/stars/CopilotKit/CopilotKit?style=flat-square&labelColor=343b41" alt="Stars: 39261"></a>
-<a href="https://github.com/CopilotKit/CopilotKit/network/members"><img src="https://img.shields.io/github/forks/CopilotKit/CopilotKit?style=flat-square&labelColor=343b41" alt="Forks: 4901"></a>
+<a href="https://github.com/CopilotKit/CopilotKit/stargazers"><img src="https://img.shields.io/github/stars/CopilotKit/CopilotKit?style=flat-square&labelColor=343b41" alt="Stars: 39299"></a>
+<a href="https://github.com/CopilotKit/CopilotKit/network/members"><img src="https://img.shields.io/github/forks/CopilotKit/CopilotKit?style=flat-square&labelColor=343b41" alt="Forks: 4911"></a>
 </span>
 </div><br/>
 
@@ -557,26 +576,17 @@
 <img src="https://avatars.githubusercontent.com/u/21162426?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/musistudio/claude-code-router">musistudio/claude-code-router</a> 🔥🔥🔥</strong> <br/><br/>
 <em>One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay fully in control.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-11-21</small><br/><br/>
 <span>
-<a href="https://github.com/musistudio/claude-code-router/stargazers"><img src="https://img.shields.io/github/stars/musistudio/claude-code-router?style=flat-square&labelColor=343b41" alt="Stars: 38585"></a>
-<a href="https://github.com/musistudio/claude-code-router/network/members"><img src="https://img.shields.io/github/forks/musistudio/claude-code-router?style=flat-square&labelColor=343b41" alt="Forks: 3260"></a>
-</span>
-</div><br/>
-
-<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
-<img src="https://avatars.githubusercontent.com/u/6067714?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/mksglu/context-mode">mksglu/context-mode</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</em><br/><small><code>JavaScript</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>antigravity</code> <code>claude</code> <code>claude-code</code> <code>claude-code-hooks</code> <code>claude-code-plugins</code> <code>claude-code-skill</code></small><br/><br/>
-<span>
-<a href="https://github.com/mksglu/context-mode/stargazers"><img src="https://img.shields.io/github/stars/mksglu/context-mode?style=flat-square&labelColor=343b41" alt="Stars: 38396"></a>
-<a href="https://github.com/mksglu/context-mode/network/members"><img src="https://img.shields.io/github/forks/mksglu/context-mode?style=flat-square&labelColor=343b41" alt="Forks: 2748"></a>
+<a href="https://github.com/musistudio/claude-code-router/stargazers"><img src="https://img.shields.io/github/stars/musistudio/claude-code-router?style=flat-square&labelColor=343b41" alt="Stars: 38611"></a>
+<a href="https://github.com/musistudio/claude-code-router/network/members"><img src="https://img.shields.io/github/forks/musistudio/claude-code-router?style=flat-square&labelColor=343b41" alt="Forks: 3267"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/223140489?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/AgriciDaniel/claude-seo">AgriciDaniel/claude-seo</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>ai</code> <code>ai-seo</code> <code>claude-code</code> <code>claude-code-skill</code> <code>marketing-automation</code> <code>open-source</code></small><br/><br/>
+<em>Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>ai</code> <code>ai-seo</code> <code>claude-code</code> <code>claude-code-skill</code> <code>marketing-automation</code> <code>open-source</code></small><br/><br/>
 <span>
-<a href="https://github.com/AgriciDaniel/claude-seo/stargazers"><img src="https://img.shields.io/github/stars/AgriciDaniel/claude-seo?style=flat-square&labelColor=343b41" alt="Stars: 35658"></a>
-<a href="https://github.com/AgriciDaniel/claude-seo/network/members"><img src="https://img.shields.io/github/forks/AgriciDaniel/claude-seo?style=flat-square&labelColor=343b41" alt="Forks: 4584"></a>
+<a href="https://github.com/AgriciDaniel/claude-seo/stargazers"><img src="https://img.shields.io/github/stars/AgriciDaniel/claude-seo?style=flat-square&labelColor=343b41" alt="Stars: 35997"></a>
+<a href="https://github.com/AgriciDaniel/claude-seo/network/members"><img src="https://img.shields.io/github/forks/AgriciDaniel/claude-seo?style=flat-square&labelColor=343b41" alt="Forks: 4657"></a>
 </span>
 </div><br/>
 
@@ -584,53 +594,53 @@
 <img src="https://avatars.githubusercontent.com/u/89920203?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/OpenBMB/ChatDev">OpenBMB/ChatDev</a> 🔥🔥🔥</strong> <br/><br/>
 <em>ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-11-06</small><br/><br/>
 <span>
-<a href="https://github.com/OpenBMB/ChatDev/stargazers"><img src="https://img.shields.io/github/stars/OpenBMB/ChatDev?style=flat-square&labelColor=343b41" alt="Stars: 34962"></a>
-<a href="https://github.com/OpenBMB/ChatDev/network/members"><img src="https://img.shields.io/github/forks/OpenBMB/ChatDev?style=flat-square&labelColor=343b41" alt="Forks: 4369"></a>
+<a href="https://github.com/OpenBMB/ChatDev/stargazers"><img src="https://img.shields.io/github/stars/OpenBMB/ChatDev?style=flat-square&labelColor=343b41" alt="Stars: 34975"></a>
+<a href="https://github.com/OpenBMB/ChatDev/network/members"><img src="https://img.shields.io/github/forks/OpenBMB/ChatDev?style=flat-square&labelColor=343b41" alt="Forks: 4370"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/126733545?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/langchain-ai/deepagents">langchain-ai/deepagents</a> 🔥🔥🔥</strong> <br/><br/>
-<em>The batteries-included agent harness.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>ai</code> <code>deepagents</code> <code>harness</code> <code>harness-engineering</code> <code>langchain</code> <code>langgraph</code></small><br/><br/>
+<em>The batteries-included agent harness.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>ai</code> <code>deepagents</code> <code>harness</code> <code>harness-engineering</code> <code>langchain</code> <code>langgraph</code></small><br/><br/>
 <span>
-<a href="https://github.com/langchain-ai/deepagents/stargazers"><img src="https://img.shields.io/github/stars/langchain-ai/deepagents?style=flat-square&labelColor=343b41" alt="Stars: 31979"></a>
-<a href="https://github.com/langchain-ai/deepagents/network/members"><img src="https://img.shields.io/github/forks/langchain-ai/deepagents?style=flat-square&labelColor=343b41" alt="Forks: 4548"></a>
+<a href="https://github.com/langchain-ai/deepagents/stargazers"><img src="https://img.shields.io/github/stars/langchain-ai/deepagents?style=flat-square&labelColor=343b41" alt="Stars: 32036"></a>
+<a href="https://github.com/langchain-ai/deepagents/network/members"><img src="https://img.shields.io/github/forks/langchain-ai/deepagents?style=flat-square&labelColor=343b41" alt="Forks: 4556"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/141221163?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/QwenLM/qwen-code">QwenLM/qwen-code</a> 🔥🔥🔥</strong> <br/><br/>
-<em>An open-source AI coding agent that lives in your terminal.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agentic</code> <code>ai</code> <code>ai-agent</code> <code>ai-coding</code> <code>cli</code> <code>coding-agent</code></small><br/><br/>
+<em>An open-source AI coding agent that lives in your terminal.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agentic</code> <code>ai</code> <code>ai-agent</code> <code>ai-coding</code> <code>cli</code> <code>coding-agent</code></small><br/><br/>
 <span>
-<a href="https://github.com/QwenLM/qwen-code/stargazers"><img src="https://img.shields.io/github/stars/QwenLM/qwen-code?style=flat-square&labelColor=343b41" alt="Stars: 31339"></a>
-<a href="https://github.com/QwenLM/qwen-code/network/members"><img src="https://img.shields.io/github/forks/QwenLM/qwen-code?style=flat-square&labelColor=343b41" alt="Forks: 3632"></a>
+<a href="https://github.com/QwenLM/qwen-code/stargazers"><img src="https://img.shields.io/github/stars/QwenLM/qwen-code?style=flat-square&labelColor=343b41" alt="Stars: 31409"></a>
+<a href="https://github.com/QwenLM/qwen-code/network/members"><img src="https://img.shields.io/github/forks/QwenLM/qwen-code?style=flat-square&labelColor=343b41" alt="Forks: 3645"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/255066954?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/nanocoai/nanoclaw">nanocoai/nanoclaw</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-11</small><br/><small>🏷️ <code>ai-agents</code> <code>ai-assistant</code> <code>claude-code</code> <code>claude-skills</code> <code>codex</code> <code>cursor</code></small><br/><br/>
+<em>Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>ai-agents</code> <code>ai-assistant</code> <code>claude-code</code> <code>claude-skills</code> <code>codex</code> <code>cursor</code></small><br/><br/>
 <span>
-<a href="https://github.com/nanocoai/nanoclaw/stargazers"><img src="https://img.shields.io/github/stars/nanocoai/nanoclaw?style=flat-square&labelColor=343b41" alt="Stars: 31271"></a>
-<a href="https://github.com/nanocoai/nanoclaw/network/members"><img src="https://img.shields.io/github/forks/nanocoai/nanoclaw?style=flat-square&labelColor=343b41" alt="Forks: 12563"></a>
+<a href="https://github.com/nanocoai/nanoclaw/stargazers"><img src="https://img.shields.io/github/stars/nanocoai/nanoclaw?style=flat-square&labelColor=343b41" alt="Stars: 31301"></a>
+<a href="https://github.com/nanocoai/nanoclaw/network/members"><img src="https://img.shields.io/github/forks/nanocoai/nanoclaw?style=flat-square&labelColor=343b41" alt="Forks: 12555"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/13554167?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/assafelovic/gpt-researcher">assafelovic/gpt-researcher</a> 🔥🔥🔥</strong> <br/><br/>
-<em>An autonomous agent that conducts deep research on any data using any LLM providers</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-11-28</small><br/><small>🏷️ <code>agent</code> <code>ai</code> <code>automation</code> <code>deepresearch</code> <code>llms</code> <code>mcp</code></small><br/><br/>
+<em>An autonomous agent that conducts deep research on any data using any LLM providers</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent</code> <code>ai</code> <code>automation</code> <code>deepresearch</code> <code>llms</code> <code>mcp</code></small><br/><br/>
 <span>
-<a href="https://github.com/assafelovic/gpt-researcher/stargazers"><img src="https://img.shields.io/github/stars/assafelovic/gpt-researcher?style=flat-square&labelColor=343b41" alt="Stars: 31164"></a>
-<a href="https://github.com/assafelovic/gpt-researcher/network/members"><img src="https://img.shields.io/github/forks/assafelovic/gpt-researcher?style=flat-square&labelColor=343b41" alt="Forks: 4325"></a>
+<a href="https://github.com/assafelovic/gpt-researcher/stargazers"><img src="https://img.shields.io/github/stars/assafelovic/gpt-researcher?style=flat-square&labelColor=343b41" alt="Stars: 31198"></a>
+<a href="https://github.com/assafelovic/gpt-researcher/network/members"><img src="https://img.shields.io/github/forks/assafelovic/gpt-researcher?style=flat-square&labelColor=343b41" alt="Forks: 4329"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/199344406?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/simstudioai/sim">simstudioai/sim</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Sim translates company workflows into background agents. It automates the business processes best suited for AI agents.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent-workflow</code> <code>agentic-workflow</code> <code>agents</code> <code>ai</code> <code>aiagents</code> <code>anthropic</code></small><br/><br/>
+<em>Translate company workflows into background agents. 280+ integrations, durable execution, and observability.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent-workflow</code> <code>agentic-workflow</code> <code>agents</code> <code>ai</code> <code>aiagents</code> <code>anthropic</code></small><br/><br/>
 <span>
-<a href="https://github.com/simstudioai/sim/stargazers"><img src="https://img.shields.io/github/stars/simstudioai/sim?style=flat-square&labelColor=343b41" alt="Stars: 30313"></a>
-<a href="https://github.com/simstudioai/sim/network/members"><img src="https://img.shields.io/github/forks/simstudioai/sim?style=flat-square&labelColor=343b41" alt="Forks: 3958"></a>
+<a href="https://github.com/simstudioai/sim/stargazers"><img src="https://img.shields.io/github/stars/simstudioai/sim?style=flat-square&labelColor=343b41" alt="Stars: 30320"></a>
+<a href="https://github.com/simstudioai/sim/network/members"><img src="https://img.shields.io/github/forks/simstudioai/sim?style=flat-square&labelColor=343b41" alt="Forks: 3960"></a>
 </span>
 </div><br/>
 
@@ -638,8 +648,8 @@
 <img src="https://avatars.githubusercontent.com/u/43830688?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/google-research/harness2">google-research/harness2</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Recursive Agent Harnessing for an Open World — research and tooling for agent harnesses.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-11-02</small><br/><br/>
 <span>
-<a href="https://github.com/google-research/harness2/stargazers"><img src="https://img.shields.io/github/stars/google-research/harness2?style=flat-square&labelColor=343b41" alt="Stars: 28395"></a>
-<a href="https://github.com/google-research/harness2/network/members"><img src="https://img.shields.io/github/forks/google-research/harness2?style=flat-square&labelColor=343b41" alt="Forks: 2825"></a>
+<a href="https://github.com/google-research/harness2/stargazers"><img src="https://img.shields.io/github/stars/google-research/harness2?style=flat-square&labelColor=343b41" alt="Stars: 29074"></a>
+<a href="https://github.com/google-research/harness2/network/members"><img src="https://img.shields.io/github/forks/google-research/harness2?style=flat-square&labelColor=343b41" alt="Forks: 2919"></a>
 </span>
 </div><br/>
 
@@ -647,8 +657,8 @@
 <img src="https://avatars.githubusercontent.com/u/49105846?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/Fosowl/agenticSeek">Fosowl/agenticSeek</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ GPL-3.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-09</small><br/><small>🏷️ <code>agentic-ai</code> <code>agents</code> <code>ai</code> <code>autonomous-agents</code> <code>deepseek-r1</code> <code>llm</code></small><br/><br/>
 <span>
-<a href="https://github.com/Fosowl/agenticSeek/stargazers"><img src="https://img.shields.io/github/stars/Fosowl/agenticSeek?style=flat-square&labelColor=343b41" alt="Stars: 27744"></a>
-<a href="https://github.com/Fosowl/agenticSeek/network/members"><img src="https://img.shields.io/github/forks/Fosowl/agenticSeek?style=flat-square&labelColor=343b41" alt="Forks: 3127"></a>
+<a href="https://github.com/Fosowl/agenticSeek/stargazers"><img src="https://img.shields.io/github/stars/Fosowl/agenticSeek?style=flat-square&labelColor=343b41" alt="Stars: 27753"></a>
+<a href="https://github.com/Fosowl/agenticSeek/network/members"><img src="https://img.shields.io/github/forks/Fosowl/agenticSeek?style=flat-square&labelColor=343b41" alt="Forks: 3132"></a>
 </span>
 </div><br/>
 
@@ -656,8 +666,17 @@
 <img src="https://avatars.githubusercontent.com/u/177409041?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/humanlayer/12-factor-agents">humanlayer/12-factor-agents</a> 🔥🔥🔥</strong> <br/><br/>
 <em>What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; 🕒 Updated 2025-09-21</small><br/><small>🏷️ <code>12-factor</code> <code>12-factor-agents</code> <code>agents</code> <code>ai</code> <code>context-window</code> <code>framework</code></small><br/><br/>
 <span>
-<a href="https://github.com/humanlayer/12-factor-agents/stargazers"><img src="https://img.shields.io/github/stars/humanlayer/12-factor-agents?style=flat-square&labelColor=343b41" alt="Stars: 27686"></a>
-<a href="https://github.com/humanlayer/12-factor-agents/network/members"><img src="https://img.shields.io/github/forks/humanlayer/12-factor-agents?style=flat-square&labelColor=343b41" alt="Forks: 2088"></a>
+<a href="https://github.com/humanlayer/12-factor-agents/stargazers"><img src="https://img.shields.io/github/stars/humanlayer/12-factor-agents?style=flat-square&labelColor=343b41" alt="Stars: 27722"></a>
+<a href="https://github.com/humanlayer/12-factor-agents/network/members"><img src="https://img.shields.io/github/forks/humanlayer/12-factor-agents?style=flat-square&labelColor=343b41" alt="Forks: 2089"></a>
+</span>
+</div><br/>
+
+<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
+<img src="https://avatars.githubusercontent.com/u/1342004?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/google/elephant-goldfish-model">google/elephant-goldfish-model</a> 🔥🔥🔥</strong> <br/><br/>
+<em>Open-source plugin for designing and reviewing software with agents</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent-skills</code> <code>ai-agents</code> <code>antigravity</code> <code>claude-code</code> <code>claude-code-plugin</code> <code>claude-skills</code></small><br/><br/>
+<span>
+<a href="https://github.com/google/elephant-goldfish-model/stargazers"><img src="https://img.shields.io/github/stars/google/elephant-goldfish-model?style=flat-square&labelColor=343b41" alt="Stars: 27342"></a>
+<a href="https://github.com/google/elephant-goldfish-model/network/members"><img src="https://img.shields.io/github/forks/google/elephant-goldfish-model?style=flat-square&labelColor=343b41" alt="Forks: 2044"></a>
 </span>
 </div><br/>
 
@@ -665,35 +684,26 @@
 <img src="https://avatars.githubusercontent.com/u/271878417?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/walkinglabs/learn-harness-engineering">walkinglabs/learn-harness-engineering</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Harness engineering beginner tutorial, from 0 to 1</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-11-24</small><br/><small>🏷️ <code>agent</code> <code>agentic</code> <code>agentic-ai</code> <code>ai</code> <code>ai-agent</code> <code>ai-agents</code></small><br/><br/>
 <span>
-<a href="https://github.com/walkinglabs/learn-harness-engineering/stargazers"><img src="https://img.shields.io/github/stars/walkinglabs/learn-harness-engineering?style=flat-square&labelColor=343b41" alt="Stars: 27150"></a>
-<a href="https://github.com/walkinglabs/learn-harness-engineering/network/members"><img src="https://img.shields.io/github/forks/walkinglabs/learn-harness-engineering?style=flat-square&labelColor=343b41" alt="Forks: 3142"></a>
-</span>
-</div><br/>
-
-<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
-<img src="https://avatars.githubusercontent.com/u/1342004?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/google/elephant-goldfish-model">google/elephant-goldfish-model</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Open-source plugin for designing and reviewing software with agents</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent-skills</code> <code>ai-agents</code> <code>antigravity</code> <code>claude-code</code> <code>claude-code-plugin</code> <code>claude-skills</code></small><br/><br/>
-<span>
-<a href="https://github.com/google/elephant-goldfish-model/stargazers"><img src="https://img.shields.io/github/stars/google/elephant-goldfish-model?style=flat-square&labelColor=343b41" alt="Stars: 26991"></a>
-<a href="https://github.com/google/elephant-goldfish-model/network/members"><img src="https://img.shields.io/github/forks/google/elephant-goldfish-model?style=flat-square&labelColor=343b41" alt="Forks: 2013"></a>
+<a href="https://github.com/walkinglabs/learn-harness-engineering/stargazers"><img src="https://img.shields.io/github/stars/walkinglabs/learn-harness-engineering?style=flat-square&labelColor=343b41" alt="Stars: 27227"></a>
+<a href="https://github.com/walkinglabs/learn-harness-engineering/network/members"><img src="https://img.shields.io/github/forks/walkinglabs/learn-harness-engineering?style=flat-square&labelColor=343b41" alt="Forks: 3145"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/158221360?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/browserbase/stagehand">browserbase/stagehand</a> 🔥🔥🔥</strong> <br/><br/>
-<em>The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-12</small><br/><small>🏷️ <code>agents</code> <code>ai</code> <code>ai-agents</code> <code>browser-agent</code> <code>browser-automation</code> <code>cdp</code></small><br/><br/>
+<em>The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agents</code> <code>ai</code> <code>ai-agents</code> <code>browser-agent</code> <code>browser-automation</code> <code>cdp</code></small><br/><br/>
 <span>
-<a href="https://github.com/browserbase/stagehand/stargazers"><img src="https://img.shields.io/github/stars/browserbase/stagehand?style=flat-square&labelColor=343b41" alt="Stars: 26308"></a>
-<a href="https://github.com/browserbase/stagehand/network/members"><img src="https://img.shields.io/github/forks/browserbase/stagehand?style=flat-square&labelColor=343b41" alt="Forks: 1869"></a>
+<a href="https://github.com/browserbase/stagehand/stargazers"><img src="https://img.shields.io/github/stars/browserbase/stagehand?style=flat-square&labelColor=343b41" alt="Stars: 26344"></a>
+<a href="https://github.com/browserbase/stagehand/network/members"><img src="https://img.shields.io/github/forks/browserbase/stagehand?style=flat-square&labelColor=343b41" alt="Forks: 1876"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/1342004?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/google/skills">google/skills</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Agent Skills for Google products and technologies</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>google</code> <code>googlecloud</code> <code>skills</code></small><br/><br/>
+<em>Agent Skills for Google products and technologies</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>google</code> <code>googlecloud</code> <code>skills</code></small><br/><br/>
 <span>
-<a href="https://github.com/google/skills/stargazers"><img src="https://img.shields.io/github/stars/google/skills?style=flat-square&labelColor=343b41" alt="Stars: 26028"></a>
-<a href="https://github.com/google/skills/network/members"><img src="https://img.shields.io/github/forks/google/skills?style=flat-square&labelColor=343b41" alt="Forks: 2151"></a>
+<a href="https://github.com/google/skills/stargazers"><img src="https://img.shields.io/github/stars/google/skills?style=flat-square&labelColor=343b41" alt="Stars: 26161"></a>
+<a href="https://github.com/google/skills/network/members"><img src="https://img.shields.io/github/forks/google/skills?style=flat-square&labelColor=343b41" alt="Forks: 2163"></a>
 </span>
 </div><br/>
 
@@ -701,8 +711,8 @@
 <img src="https://avatars.githubusercontent.com/u/6154722?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/microsoft/JARVIS">microsoft/JARVIS</a> 🔥🔥🔥</strong> <br/><br/>
 <em>JARVIS, a system to connect LLMs with ML community. Paper: https://arxiv.org/pdf/2303.17580.pdf</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2025-07-29</small><br/><small>🏷️ <code>deep-learning</code> <code>platform</code> <code>pytorch</code></small><br/><br/>
 <span>
-<a href="https://github.com/microsoft/JARVIS/stargazers"><img src="https://img.shields.io/github/stars/microsoft/JARVIS?style=flat-square&labelColor=343b41" alt="Stars: 25903"></a>
-<a href="https://github.com/microsoft/JARVIS/network/members"><img src="https://img.shields.io/github/forks/microsoft/JARVIS?style=flat-square&labelColor=343b41" alt="Forks: 2332"></a>
+<a href="https://github.com/microsoft/JARVIS/stargazers"><img src="https://img.shields.io/github/stars/microsoft/JARVIS?style=flat-square&labelColor=343b41" alt="Stars: 25922"></a>
+<a href="https://github.com/microsoft/JARVIS/network/members"><img src="https://img.shields.io/github/forks/microsoft/JARVIS?style=flat-square&labelColor=343b41" alt="Forks: 2337"></a>
 </span>
 </div><br/>
 
@@ -710,8 +720,8 @@
 <img src="https://avatars.githubusercontent.com/u/6154722?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/microsoft/OmniParser">microsoft/OmniParser</a> 🔥🔥🔥</strong> <br/><br/>
 <em>A simple screen parsing tool towards pure vision based GUI agent</em><br/><small><code>Jupyter Notebook</code> &nbsp;•&nbsp; ⚖️ CC-BY-4.0 &nbsp;•&nbsp; 🕒 Updated 2026-11-25</small><br/><br/>
 <span>
-<a href="https://github.com/microsoft/OmniParser/stargazers"><img src="https://img.shields.io/github/stars/microsoft/OmniParser?style=flat-square&labelColor=343b41" alt="Stars: 25681"></a>
-<a href="https://github.com/microsoft/OmniParser/network/members"><img src="https://img.shields.io/github/forks/microsoft/OmniParser?style=flat-square&labelColor=343b41" alt="Forks: 2241"></a>
+<a href="https://github.com/microsoft/OmniParser/stargazers"><img src="https://img.shields.io/github/stars/microsoft/OmniParser?style=flat-square&labelColor=343b41" alt="Stars: 25684"></a>
+<a href="https://github.com/microsoft/OmniParser/network/members"><img src="https://img.shields.io/github/forks/microsoft/OmniParser?style=flat-square&labelColor=343b41" alt="Forks: 2244"></a>
 </span>
 </div><br/>
 
@@ -719,8 +729,8 @@
 <img src="https://avatars.githubusercontent.com/u/148330874?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/deepseek-ai/dsh-superagent-prototype">deepseek-ai/dsh-superagent-prototype</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Towards a More Autonomous Agent System</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-11-03</small><br/><br/>
 <span>
-<a href="https://github.com/deepseek-ai/dsh-superagent-prototype/stargazers"><img src="https://img.shields.io/github/stars/deepseek-ai/dsh-superagent-prototype?style=flat-square&labelColor=343b41" alt="Stars: 25454"></a>
-<a href="https://github.com/deepseek-ai/dsh-superagent-prototype/network/members"><img src="https://img.shields.io/github/forks/deepseek-ai/dsh-superagent-prototype?style=flat-square&labelColor=343b41" alt="Forks: 3234"></a>
+<a href="https://github.com/deepseek-ai/dsh-superagent-prototype/stargazers"><img src="https://img.shields.io/github/stars/deepseek-ai/dsh-superagent-prototype?style=flat-square&labelColor=343b41" alt="Stars: 25553"></a>
+<a href="https://github.com/deepseek-ai/dsh-superagent-prototype/network/members"><img src="https://img.shields.io/github/forks/deepseek-ai/dsh-superagent-prototype?style=flat-square&labelColor=343b41" alt="Forks: 3252"></a>
 </span>
 </div><br/>
 
@@ -728,8 +738,8 @@
 <img src="https://avatars.githubusercontent.com/u/28316913?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/NirDiamant/GenAI_Agents">NirDiamant/GenAI_Agents</a> 🔥🔥🔥</strong> <br/><br/>
 <em>50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.</em><br/><small><code>Jupyter Notebook</code> &nbsp;•&nbsp; 🕒 Updated 2026-11-24</small><br/><small>🏷️ <code>agentic-ai</code> <code>agents</code> <code>ai</code> <code>ai-agents</code> <code>autonomous-agents</code> <code>genai</code></small><br/><br/>
 <span>
-<a href="https://github.com/NirDiamant/GenAI_Agents/stargazers"><img src="https://img.shields.io/github/stars/NirDiamant/GenAI_Agents?style=flat-square&labelColor=343b41" alt="Stars: 25263"></a>
-<a href="https://github.com/NirDiamant/GenAI_Agents/network/members"><img src="https://img.shields.io/github/forks/NirDiamant/GenAI_Agents?style=flat-square&labelColor=343b41" alt="Forks: 4229"></a>
+<a href="https://github.com/NirDiamant/GenAI_Agents/stargazers"><img src="https://img.shields.io/github/stars/NirDiamant/GenAI_Agents?style=flat-square&labelColor=343b41" alt="Stars: 25277"></a>
+<a href="https://github.com/NirDiamant/GenAI_Agents/network/members"><img src="https://img.shields.io/github/forks/NirDiamant/GenAI_Agents?style=flat-square&labelColor=343b41" alt="Forks: 4230"></a>
 </span>
 </div><br/>
 
@@ -737,35 +747,35 @@
 <img src="https://avatars.githubusercontent.com/u/192012301?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/browser-use/jev-ultrafast">browser-use/jev-ultrafast</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Fastest and cheapest web agent</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-11-30</small><br/><br/>
 <span>
-<a href="https://github.com/browser-use/jev-ultrafast/stargazers"><img src="https://img.shields.io/github/stars/browser-use/jev-ultrafast?style=flat-square&labelColor=343b41" alt="Stars: 25039"></a>
-<a href="https://github.com/browser-use/jev-ultrafast/network/members"><img src="https://img.shields.io/github/forks/browser-use/jev-ultrafast?style=flat-square&labelColor=343b41" alt="Forks: 1916"></a>
+<a href="https://github.com/browser-use/jev-ultrafast/stargazers"><img src="https://img.shields.io/github/stars/browser-use/jev-ultrafast?style=flat-square&labelColor=343b41" alt="Stars: 25074"></a>
+<a href="https://github.com/browser-use/jev-ultrafast/network/members"><img src="https://img.shields.io/github/forks/browser-use/jev-ultrafast?style=flat-square&labelColor=343b41" alt="Forks: 1922"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/118544361?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/different-ai/openwork">different-ai/openwork</a> 🔥🔥</strong> <br/><br/>
-<em>The open-source alternative to Claude Cowork (powered by opencode)</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>ai-agent</code> <code>ai-agents</code> <code>claude-cowork</code> <code>claude-cowork-alternative</code> <code>claude-desktop</code> <code>desktop-app</code></small><br/><br/>
+<em>The open-source alternative to Claude Cowork (powered by opencode)</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>ai-agent</code> <code>ai-agents</code> <code>claude-cowork</code> <code>claude-cowork-alternative</code> <code>claude-desktop</code> <code>desktop-app</code></small><br/><br/>
 <span>
-<a href="https://github.com/different-ai/openwork/stargazers"><img src="https://img.shields.io/github/stars/different-ai/openwork?style=flat-square&labelColor=343b41" alt="Stars: 24760"></a>
-<a href="https://github.com/different-ai/openwork/network/members"><img src="https://img.shields.io/github/forks/different-ai/openwork?style=flat-square&labelColor=343b41" alt="Forks: 2535"></a>
+<a href="https://github.com/different-ai/openwork/stargazers"><img src="https://img.shields.io/github/stars/different-ai/openwork?style=flat-square&labelColor=343b41" alt="Stars: 24794"></a>
+<a href="https://github.com/different-ai/openwork/network/members"><img src="https://img.shields.io/github/forks/different-ai/openwork?style=flat-square&labelColor=343b41" alt="Forks: 2540"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/3710007?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/andrewyng/openworker">andrewyng/openworker</a> 🔥🔥</strong> <br/><br/>
-<em>Open-source autonomous digital worker and agent execution environment.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><br/>
+<em>Open-source autonomous digital worker and agent execution environment.</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><br/>
 <span>
-<a href="https://github.com/andrewyng/openworker/stargazers"><img src="https://img.shields.io/github/stars/andrewyng/openworker?style=flat-square&labelColor=343b41" alt="Stars: 23402"></a>
-<a href="https://github.com/andrewyng/openworker/network/members"><img src="https://img.shields.io/github/forks/andrewyng/openworker?style=flat-square&labelColor=343b41" alt="Forks: 3386"></a>
+<a href="https://github.com/andrewyng/openworker/stargazers"><img src="https://img.shields.io/github/stars/andrewyng/openworker?style=flat-square&labelColor=343b41" alt="Stars: 23666"></a>
+<a href="https://github.com/andrewyng/openworker/network/members"><img src="https://img.shields.io/github/forks/andrewyng/openworker?style=flat-square&labelColor=343b41" alt="Forks: 3396"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/1342004?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/google/adk-python">google/adk-python</a> 🔥🔥</strong> <br/><br/>
-<em>An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent</code> <code>agentic</code> <code>agentic-ai</code> <code>agents</code> <code>agents-sdk</code> <code>ai</code></small><br/><br/>
+<em>An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent</code> <code>agentic</code> <code>agentic-ai</code> <code>agents</code> <code>agents-sdk</code> <code>ai</code></small><br/><br/>
 <span>
-<a href="https://github.com/google/adk-python/stargazers"><img src="https://img.shields.io/github/stars/google/adk-python?style=flat-square&labelColor=343b41" alt="Stars: 22642"></a>
-<a href="https://github.com/google/adk-python/network/members"><img src="https://img.shields.io/github/forks/google/adk-python?style=flat-square&labelColor=343b41" alt="Forks: 4561"></a>
+<a href="https://github.com/google/adk-python/stargazers"><img src="https://img.shields.io/github/stars/google/adk-python?style=flat-square&labelColor=343b41" alt="Stars: 22683"></a>
+<a href="https://github.com/google/adk-python/network/members"><img src="https://img.shields.io/github/forks/google/adk-python?style=flat-square&labelColor=343b41" alt="Forks: 4572"></a>
 </span>
 </div><br/>
 
@@ -773,7 +783,7 @@
 <img src="https://avatars.githubusercontent.com/u/152063952?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/snarktank/ralph">snarktank/ralph</a> 🔥🔥</strong> <br/><br/>
 <em>Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-02-02</small><br/><br/>
 <span>
-<a href="https://github.com/snarktank/ralph/stargazers"><img src="https://img.shields.io/github/stars/snarktank/ralph?style=flat-square&labelColor=343b41" alt="Stars: 22467"></a>
+<a href="https://github.com/snarktank/ralph/stargazers"><img src="https://img.shields.io/github/stars/snarktank/ralph?style=flat-square&labelColor=343b41" alt="Stars: 22480"></a>
 <a href="https://github.com/snarktank/ralph/network/members"><img src="https://img.shields.io/github/forks/snarktank/ralph?style=flat-square&labelColor=343b41" alt="Forks: 2124"></a>
 </span>
 </div><br/>
@@ -782,8 +792,8 @@
 <img src="https://avatars.githubusercontent.com/u/14957082?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/openai/swarm">openai/swarm</a> 🔥🔥</strong> <br/><br/>
 <em>Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-04-15</small><br/><br/>
 <span>
-<a href="https://github.com/openai/swarm/stargazers"><img src="https://img.shields.io/github/stars/openai/swarm?style=flat-square&labelColor=343b41" alt="Stars: 22297"></a>
-<a href="https://github.com/openai/swarm/network/members"><img src="https://img.shields.io/github/forks/openai/swarm?style=flat-square&labelColor=343b41" alt="Forks: 2370"></a>
+<a href="https://github.com/openai/swarm/stargazers"><img src="https://img.shields.io/github/stars/openai/swarm?style=flat-square&labelColor=343b41" alt="Stars: 22322"></a>
+<a href="https://github.com/openai/swarm/network/members"><img src="https://img.shields.io/github/forks/openai/swarm?style=flat-square&labelColor=343b41" alt="Forks: 2373"></a>
 </span>
 </div><br/>
 
@@ -791,35 +801,26 @@
 <img src="https://avatars.githubusercontent.com/u/28316913?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/NirDiamant/agents-towards-production">NirDiamant/agents-towards-production</a> 🔥🔥</strong> <br/><br/>
 <em>End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment.</em><br/><small><code>Jupyter Notebook</code> &nbsp;•&nbsp; 🕒 Updated 2026-11-15</small><br/><small>🏷️ <code>agent</code> <code>agent-framework</code> <code>agentic-ai</code> <code>agents</code> <code>ai-agents</code> <code>deployment</code></small><br/><br/>
 <span>
-<a href="https://github.com/NirDiamant/agents-towards-production/stargazers"><img src="https://img.shields.io/github/stars/NirDiamant/agents-towards-production?style=flat-square&labelColor=343b41" alt="Stars: 22070"></a>
+<a href="https://github.com/NirDiamant/agents-towards-production/stargazers"><img src="https://img.shields.io/github/stars/NirDiamant/agents-towards-production?style=flat-square&labelColor=343b41" alt="Stars: 22081"></a>
 <a href="https://github.com/NirDiamant/agents-towards-production/network/members"><img src="https://img.shields.io/github/forks/NirDiamant/agents-towards-production?style=flat-square&labelColor=343b41" alt="Forks: 2915"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/216033749?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/agent0ai/agent-zero">agent0ai/agent-zero</a> 🔥🔥</strong> <br/><br/>
-<em>Agent Zero AI framework</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent</code> <code>ai</code> <code>assistant</code> <code>autonomous</code> <code>linux</code> <code>zero</code></small><br/><br/>
+<em>Agent Zero AI framework</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent</code> <code>ai</code> <code>assistant</code> <code>autonomous</code> <code>linux</code> <code>zero</code></small><br/><br/>
 <span>
-<a href="https://github.com/agent0ai/agent-zero/stargazers"><img src="https://img.shields.io/github/stars/agent0ai/agent-zero?style=flat-square&labelColor=343b41" alt="Stars: 20113"></a>
-<a href="https://github.com/agent0ai/agent-zero/network/members"><img src="https://img.shields.io/github/forks/agent0ai/agent-zero?style=flat-square&labelColor=343b41" alt="Forks: 3914"></a>
+<a href="https://github.com/agent0ai/agent-zero/stargazers"><img src="https://img.shields.io/github/stars/agent0ai/agent-zero?style=flat-square&labelColor=343b41" alt="Stars: 20149"></a>
+<a href="https://github.com/agent0ai/agent-zero/network/members"><img src="https://img.shields.io/github/forks/agent0ai/agent-zero?style=flat-square&labelColor=343b41" alt="Forks: 3930"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/6511?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/nesquena/hermes-webui">nesquena/hermes-webui</a> 🔥🔥</strong> <br/><br/>
-<em>Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent</code> <code>ai-agents</code> <code>hermes</code> <code>hermes-agent</code> <code>nous-research</code></small><br/><br/>
+<em>Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent</code> <code>ai-agents</code> <code>hermes</code> <code>hermes-agent</code> <code>nous-research</code></small><br/><br/>
 <span>
-<a href="https://github.com/nesquena/hermes-webui/stargazers"><img src="https://img.shields.io/github/stars/nesquena/hermes-webui?style=flat-square&labelColor=343b41" alt="Stars: 19823"></a>
-<a href="https://github.com/nesquena/hermes-webui/network/members"><img src="https://img.shields.io/github/forks/nesquena/hermes-webui?style=flat-square&labelColor=343b41" alt="Forks: 2899"></a>
-</span>
-</div><br/>
-
-<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
-<img src="https://avatars.githubusercontent.com/u/258310054?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/iii-hq/iii">iii-hq/iii</a> 🔥🔥</strong> <br/><br/>
-<em>Effortlessly compose, extend, observe, discover, and react to every service in real-time for the first time ever.</em><br/><small><code>Rust</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agents</code> <code>ai</code> <code>api</code> <code>backend</code> <code>developer-tools</code> <code>engine</code></small><br/><br/>
-<span>
-<a href="https://github.com/iii-hq/iii/stargazers"><img src="https://img.shields.io/github/stars/iii-hq/iii?style=flat-square&labelColor=343b41" alt="Stars: 18997"></a>
-<a href="https://github.com/iii-hq/iii/network/members"><img src="https://img.shields.io/github/forks/iii-hq/iii?style=flat-square&labelColor=343b41" alt="Forks: 1278"></a>
+<a href="https://github.com/nesquena/hermes-webui/stargazers"><img src="https://img.shields.io/github/stars/nesquena/hermes-webui?style=flat-square&labelColor=343b41" alt="Stars: 19857"></a>
+<a href="https://github.com/nesquena/hermes-webui/network/members"><img src="https://img.shields.io/github/forks/nesquena/hermes-webui?style=flat-square&labelColor=343b41" alt="Forks: 2902"></a>
 </span>
 </div><br/>
 
@@ -827,8 +828,17 @@
 <img src="https://avatars.githubusercontent.com/u/3384712?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/janestreet/agent_skills">janestreet/agent_skills</a> 🔥🔥</strong> <br/><br/>
 <em>Agent skills</em><br/><small>⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-11-30</small><br/><br/>
 <span>
-<a href="https://github.com/janestreet/agent_skills/stargazers"><img src="https://img.shields.io/github/stars/janestreet/agent_skills?style=flat-square&labelColor=343b41" alt="Stars: 18557"></a>
-<a href="https://github.com/janestreet/agent_skills/network/members"><img src="https://img.shields.io/github/forks/janestreet/agent_skills?style=flat-square&labelColor=343b41" alt="Forks: 1256"></a>
+<a href="https://github.com/janestreet/agent_skills/stargazers"><img src="https://img.shields.io/github/stars/janestreet/agent_skills?style=flat-square&labelColor=343b41" alt="Stars: 19245"></a>
+<a href="https://github.com/janestreet/agent_skills/network/members"><img src="https://img.shields.io/github/forks/janestreet/agent_skills?style=flat-square&labelColor=343b41" alt="Forks: 1303"></a>
+</span>
+</div><br/>
+
+<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
+<img src="https://avatars.githubusercontent.com/u/258310054?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/iii-hq/iii">iii-hq/iii</a> 🔥🔥</strong> <br/><br/>
+<em>Effortlessly compose, extend, observe, discover, and react to every service in real-time for the first time ever.</em><br/><small><code>Rust</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>agents</code> <code>ai</code> <code>api</code> <code>backend</code> <code>developer-tools</code> <code>engine</code></small><br/><br/>
+<span>
+<a href="https://github.com/iii-hq/iii/stargazers"><img src="https://img.shields.io/github/stars/iii-hq/iii?style=flat-square&labelColor=343b41" alt="Stars: 19007"></a>
+<a href="https://github.com/iii-hq/iii/network/members"><img src="https://img.shields.io/github/forks/iii-hq/iii?style=flat-square&labelColor=343b41" alt="Forks: 1278"></a>
 </span>
 </div><br/>
 
@@ -836,44 +846,44 @@
 <img src="https://avatars.githubusercontent.com/u/160175171?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/emcie-co/parlant">emcie-co/parlant</a> 🔥🔥</strong> <br/><br/>
 <em>Parlant lets you build and operate reliable CX and support agents from your own AI coding agents.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-11-24</small><br/><small>🏷️ <code>ai-agent</code> <code>customer-experience</code> <code>customer-service</code> <code>customer-success</code> <code>lead-generation</code> <code>llm</code></small><br/><br/>
 <span>
-<a href="https://github.com/emcie-co/parlant/stargazers"><img src="https://img.shields.io/github/stars/emcie-co/parlant?style=flat-square&labelColor=343b41" alt="Stars: 18415"></a>
-<a href="https://github.com/emcie-co/parlant/network/members"><img src="https://img.shields.io/github/forks/emcie-co/parlant?style=flat-square&labelColor=343b41" alt="Forks: 1564"></a>
+<a href="https://github.com/emcie-co/parlant/stargazers"><img src="https://img.shields.io/github/stars/emcie-co/parlant?style=flat-square&labelColor=343b41" alt="Stars: 18420"></a>
+<a href="https://github.com/emcie-co/parlant/network/members"><img src="https://img.shields.io/github/forks/emcie-co/parlant?style=flat-square&labelColor=343b41" alt="Forks: 1566"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/172591271?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/rowboatlabs/rowboat">rowboatlabs/rowboat</a> 🔥🔥</strong> <br/><br/>
-<em>Your agent team, in one group chat.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-12</small><br/><small>🏷️ <code>agents</code> <code>agents-sdk</code> <code>ai</code> <code>ai-agents</code> <code>ai-agents-automation</code> <code>chatgpt</code></small><br/><br/>
+<em>Your agent team, in one group chat.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agents</code> <code>agents-sdk</code> <code>ai</code> <code>ai-agents</code> <code>ai-agents-automation</code> <code>chatgpt</code></small><br/><br/>
 <span>
-<a href="https://github.com/rowboatlabs/rowboat/stargazers"><img src="https://img.shields.io/github/stars/rowboatlabs/rowboat?style=flat-square&labelColor=343b41" alt="Stars: 18370"></a>
-<a href="https://github.com/rowboatlabs/rowboat/network/members"><img src="https://img.shields.io/github/forks/rowboatlabs/rowboat?style=flat-square&labelColor=343b41" alt="Forks: 1848"></a>
+<a href="https://github.com/rowboatlabs/rowboat/stargazers"><img src="https://img.shields.io/github/stars/rowboatlabs/rowboat?style=flat-square&labelColor=343b41" alt="Stars: 18382"></a>
+<a href="https://github.com/rowboatlabs/rowboat/network/members"><img src="https://img.shields.io/github/forks/rowboatlabs/rowboat?style=flat-square&labelColor=343b41" alt="Forks: 1850"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/95932066?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/coder/coder">coder/coder</a> 🔥🔥</strong> <br/><br/>
-<em>Secure environments for developers and their agents</em><br/><small><code>Go</code> &nbsp;•&nbsp; ⚖️ AGPL-3.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agents</code> <code>dev-tools</code> <code>development-environment</code> <code>go</code> <code>golang</code> <code>ide</code></small><br/><br/>
+<em>Secure environments for developers and their agents</em><br/><small><code>Go</code> &nbsp;•&nbsp; ⚖️ AGPL-3.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agents</code> <code>dev-tools</code> <code>development-environment</code> <code>go</code> <code>golang</code> <code>ide</code></small><br/><br/>
 <span>
-<a href="https://github.com/coder/coder/stargazers"><img src="https://img.shields.io/github/stars/coder/coder?style=flat-square&labelColor=343b41" alt="Stars: 17637"></a>
-<a href="https://github.com/coder/coder/network/members"><img src="https://img.shields.io/github/forks/coder/coder?style=flat-square&labelColor=343b41" alt="Forks: 1722"></a>
+<a href="https://github.com/coder/coder/stargazers"><img src="https://img.shields.io/github/stars/coder/coder?style=flat-square&labelColor=343b41" alt="Stars: 17663"></a>
+<a href="https://github.com/coder/coder/network/members"><img src="https://img.shields.io/github/forks/coder/coder?style=flat-square&labelColor=343b41" alt="Forks: 1724"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/118165258?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/HKUDS/DeepCode">HKUDS/DeepCode</a> 🔥🔥</strong> <br/><br/>
-<em>&quot;DeepCode: Open Agentic Coding (Agent Harness &amp; Loop Engineering &amp; Multi-Agent Orchestration)&quot;</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-10</small><br/><small>🏷️ <code>agentic-coding</code> <code>harness-engineering</code> <code>llm-agent</code></small><br/><br/>
+<em>&quot;DeepCode: Open Agentic Coding (Agent Harness &amp; Loop Engineering &amp; Multi-Agent Orchestration)&quot;</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>agentic-coding</code> <code>harness-engineering</code> <code>llm-agent</code></small><br/><br/>
 <span>
-<a href="https://github.com/HKUDS/DeepCode/stargazers"><img src="https://img.shields.io/github/stars/HKUDS/DeepCode?style=flat-square&labelColor=343b41" alt="Stars: 16924"></a>
-<a href="https://github.com/HKUDS/DeepCode/network/members"><img src="https://img.shields.io/github/forks/HKUDS/DeepCode?style=flat-square&labelColor=343b41" alt="Forks: 2208"></a>
+<a href="https://github.com/HKUDS/DeepCode/stargazers"><img src="https://img.shields.io/github/stars/HKUDS/DeepCode?style=flat-square&labelColor=343b41" alt="Stars: 16929"></a>
+<a href="https://github.com/HKUDS/DeepCode/network/members"><img src="https://img.shields.io/github/forks/HKUDS/DeepCode?style=flat-square&labelColor=343b41" alt="Forks: 2211"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/153323858?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/yc-software/qm">yc-software/qm</a> 🔥🔥</strong> <br/><br/>
-<em>Multiplayer agent harness for teams</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>ai</code> <code>assistant</code> <code>harness</code> <code>qm</code></small><br/><br/>
+<em>Multiplayer agent harness for teams</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>ai</code> <code>assistant</code> <code>harness</code> <code>qm</code></small><br/><br/>
 <span>
-<a href="https://github.com/yc-software/qm/stargazers"><img src="https://img.shields.io/github/stars/yc-software/qm?style=flat-square&labelColor=343b41" alt="Stars: 16611"></a>
-<a href="https://github.com/yc-software/qm/network/members"><img src="https://img.shields.io/github/forks/yc-software/qm?style=flat-square&labelColor=343b41" alt="Forks: 2058"></a>
+<a href="https://github.com/yc-software/qm/stargazers"><img src="https://img.shields.io/github/stars/yc-software/qm?style=flat-square&labelColor=343b41" alt="Stars: 16646"></a>
+<a href="https://github.com/yc-software/qm/network/members"><img src="https://img.shields.io/github/forks/yc-software/qm?style=flat-square&labelColor=343b41" alt="Forks: 2063"></a>
 </span>
 </div><br/>
 
@@ -881,52 +891,52 @@
 <img src="https://avatars.githubusercontent.com/u/6154722?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/microsoft/RD-Agent">microsoft/RD-Agent</a> 🔥🔥</strong> <br/><br/>
 <em>Research and development (R&amp;D) is crucial for the enhancement of industrial productivity, especially in the AI era, where the core aspects of R&amp;D are mainly focused on data and models. We are committed to automating these high-value generic R&amp;D processes through R&amp;D-Agent, which lets AI drive data-driven AI. 🔗https://aka.ms/RD-Agent-Tech-Report</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-10</small><br/><small>🏷️ <code>agent</code> <code>ai</code> <code>automation</code> <code>data-mining</code> <code>data-science</code> <code>development</code></small><br/><br/>
 <span>
-<a href="https://github.com/microsoft/RD-Agent/stargazers"><img src="https://img.shields.io/github/stars/microsoft/RD-Agent?style=flat-square&labelColor=343b41" alt="Stars: 15724"></a>
-<a href="https://github.com/microsoft/RD-Agent/network/members"><img src="https://img.shields.io/github/forks/microsoft/RD-Agent?style=flat-square&labelColor=343b41" alt="Forks: 2118"></a>
+<a href="https://github.com/microsoft/RD-Agent/stargazers"><img src="https://img.shields.io/github/stars/microsoft/RD-Agent?style=flat-square&labelColor=343b41" alt="Stars: 15772"></a>
+<a href="https://github.com/microsoft/RD-Agent/network/members"><img src="https://img.shields.io/github/forks/microsoft/RD-Agent?style=flat-square&labelColor=343b41" alt="Forks: 2128"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/69438833?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/livekit/agents">livekit/agents</a> 🔥🔥</strong> <br/><br/>
-<em>A framework for building realtime voice AI agents 🤖🎙️📹</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-12</small><br/><small>🏷️ <code>agents</code> <code>ai</code> <code>openai</code> <code>real-time</code> <code>video</code> <code>voice</code></small><br/><br/>
+<em>A framework for building realtime voice AI agents 🤖🎙️📹</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agents</code> <code>ai</code> <code>openai</code> <code>real-time</code> <code>video</code> <code>voice</code></small><br/><br/>
 <span>
-<a href="https://github.com/livekit/agents/stargazers"><img src="https://img.shields.io/github/stars/livekit/agents?style=flat-square&labelColor=343b41" alt="Stars: 15582"></a>
-<a href="https://github.com/livekit/agents/network/members"><img src="https://img.shields.io/github/forks/livekit/agents?style=flat-square&labelColor=343b41" alt="Forks: 4296"></a>
+<a href="https://github.com/livekit/agents/stargazers"><img src="https://img.shields.io/github/stars/livekit/agents?style=flat-square&labelColor=343b41" alt="Stars: 15606"></a>
+<a href="https://github.com/livekit/agents/network/members"><img src="https://img.shields.io/github/forks/livekit/agents?style=flat-square&labelColor=343b41" alt="Forks: 4311"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/1342004?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/google/ax">google/ax</a> 🔥🔥</strong> <br/><br/>
-<em>Agent Executor (AX) is Google's open agentic orchestration runtime</em><br/><small><code>Go</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><br/>
+<em>Agent Executor (AX) is Google's open agentic orchestration runtime</em><br/><small><code>Go</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><br/>
 <span>
-<a href="https://github.com/google/ax/stargazers"><img src="https://img.shields.io/github/stars/google/ax?style=flat-square&labelColor=343b41" alt="Stars: 15262"></a>
-<a href="https://github.com/google/ax/network/members"><img src="https://img.shields.io/github/forks/google/ax?style=flat-square&labelColor=343b41" alt="Forks: 854"></a>
+<a href="https://github.com/google/ax/stargazers"><img src="https://img.shields.io/github/stars/google/ax?style=flat-square&labelColor=343b41" alt="Stars: 15351"></a>
+<a href="https://github.com/google/ax/network/members"><img src="https://img.shields.io/github/forks/google/ax?style=flat-square&labelColor=343b41" alt="Forks: 865"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/129434473?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/e2b-dev/E2B">e2b-dev/E2B</a> 🔥🔥</strong> <br/><br/>
-<em>Open-source, secure environment with real-world tools for enterprise-grade agents.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-09</small><br/><small>🏷️ <code>agent</code> <code>ai</code> <code>ai-agent</code> <code>ai-agents</code> <code>code-interpreter</code> <code>copilot</code></small><br/><br/>
+<em>Open-source, secure environment with real-world tools for enterprise-grade agents.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>agent</code> <code>ai</code> <code>ai-agent</code> <code>ai-agents</code> <code>code-interpreter</code> <code>copilot</code></small><br/><br/>
 <span>
-<a href="https://github.com/e2b-dev/E2B/stargazers"><img src="https://img.shields.io/github/stars/e2b-dev/E2B?style=flat-square&labelColor=343b41" alt="Stars: 15221"></a>
-<a href="https://github.com/e2b-dev/E2B/network/members"><img src="https://img.shields.io/github/forks/e2b-dev/E2B?style=flat-square&labelColor=343b41" alt="Forks: 1208"></a>
+<a href="https://github.com/e2b-dev/E2B/stargazers"><img src="https://img.shields.io/github/stars/e2b-dev/E2B?style=flat-square&labelColor=343b41" alt="Stars: 15268"></a>
+<a href="https://github.com/e2b-dev/E2B/network/members"><img src="https://img.shields.io/github/forks/e2b-dev/E2B?style=flat-square&labelColor=343b41" alt="Forks: 1219"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/162546372?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/BasedHardware/omi">BasedHardware/omi</a> 🔥🔥</strong> <br/><br/>
-<em>AI that sees your screen, listens to your conversations and tells you what to do</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>ai</code> <code>app</code> <code>bci</code> <code>c</code> <code>flutter</code> <code>friend</code></small><br/><br/>
+<em>AI that sees your screen, listens to your conversations and tells you what to do</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>ai</code> <code>app</code> <code>bci</code> <code>c</code> <code>flutter</code> <code>friend</code></small><br/><br/>
 <span>
-<a href="https://github.com/BasedHardware/omi/stargazers"><img src="https://img.shields.io/github/stars/BasedHardware/omi?style=flat-square&labelColor=343b41" alt="Stars: 14170"></a>
-<a href="https://github.com/BasedHardware/omi/network/members"><img src="https://img.shields.io/github/forks/BasedHardware/omi?style=flat-square&labelColor=343b41" alt="Forks: 2736"></a>
+<a href="https://github.com/BasedHardware/omi/stargazers"><img src="https://img.shields.io/github/stars/BasedHardware/omi?style=flat-square&labelColor=343b41" alt="Stars: 14188"></a>
+<a href="https://github.com/BasedHardware/omi/network/members"><img src="https://img.shields.io/github/forks/BasedHardware/omi?style=flat-square&labelColor=343b41" alt="Forks: 2746"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/66570915?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/anomalyco/opentui">anomalyco/opentui</a> 🔥🔥</strong> <br/><br/>
-<em>OpenTUI is a library to build terminal user interfaces (TUI)</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-08</small><br/><small>🏷️ <code>library</code> <code>open-source</code> <code>opencode</code> <code>opentui</code> <code>terminal</code> <code>terminal-ui</code></small><br/><br/>
+<em>OpenTUI is a library to build terminal user interfaces (TUI)</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>library</code> <code>open-source</code> <code>opencode</code> <code>opentui</code> <code>terminal</code> <code>terminal-ui</code></small><br/><br/>
 <span>
-<a href="https://github.com/anomalyco/opentui/stargazers"><img src="https://img.shields.io/github/stars/anomalyco/opentui?style=flat-square&labelColor=343b41" alt="Stars: 14085"></a>
+<a href="https://github.com/anomalyco/opentui/stargazers"><img src="https://img.shields.io/github/stars/anomalyco/opentui?style=flat-square&labelColor=343b41" alt="Stars: 14118"></a>
 <a href="https://github.com/anomalyco/opentui/network/members"><img src="https://img.shields.io/github/forks/anomalyco/opentui?style=flat-square&labelColor=343b41" alt="Forks: 849"></a>
 </span>
 </div><br/>
@@ -935,8 +945,8 @@
 <img src="https://avatars.githubusercontent.com/u/3710007?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/andrewyng/context-hub">andrewyng/context-hub</a> 🔥🔥</strong> <br/><br/>
 <em>Curated, versioned documentation and context hub to prevent coding agents from hallucinating APIs.</em><br/><small><code>JavaScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-05-31</small><br/><br/>
 <span>
-<a href="https://github.com/andrewyng/context-hub/stargazers"><img src="https://img.shields.io/github/stars/andrewyng/context-hub?style=flat-square&labelColor=343b41" alt="Stars: 14009"></a>
-<a href="https://github.com/andrewyng/context-hub/network/members"><img src="https://img.shields.io/github/forks/andrewyng/context-hub?style=flat-square&labelColor=343b41" alt="Forks: 1197"></a>
+<a href="https://github.com/andrewyng/context-hub/stargazers"><img src="https://img.shields.io/github/stars/andrewyng/context-hub?style=flat-square&labelColor=343b41" alt="Stars: 14010"></a>
+<a href="https://github.com/andrewyng/context-hub/network/members"><img src="https://img.shields.io/github/forks/andrewyng/context-hub?style=flat-square&labelColor=343b41" alt="Forks: 1199"></a>
 </span>
 </div><br/>
 
@@ -944,17 +954,17 @@
 <img src="https://avatars.githubusercontent.com/u/196724947?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/Jakeschincariol/instagram-agent-skill">Jakeschincariol/instagram-agent-skill</a> 🔥🔥</strong> <br/><br/>
 <em>Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-09-13</small><br/><br/>
 <span>
-<a href="https://github.com/Jakeschincariol/instagram-agent-skill/stargazers"><img src="https://img.shields.io/github/stars/Jakeschincariol/instagram-agent-skill?style=flat-square&labelColor=343b41" alt="Stars: 13145"></a>
-<a href="https://github.com/Jakeschincariol/instagram-agent-skill/network/members"><img src="https://img.shields.io/github/forks/Jakeschincariol/instagram-agent-skill?style=flat-square&labelColor=343b41" alt="Forks: 2054"></a>
+<a href="https://github.com/Jakeschincariol/instagram-agent-skill/stargazers"><img src="https://img.shields.io/github/stars/Jakeschincariol/instagram-agent-skill?style=flat-square&labelColor=343b41" alt="Stars: 13473"></a>
+<a href="https://github.com/Jakeschincariol/instagram-agent-skill/network/members"><img src="https://img.shields.io/github/forks/Jakeschincariol/instagram-agent-skill?style=flat-square&labelColor=343b41" alt="Forks: 2134"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/1778935?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/GoogleChrome/modern-web-guidance-src">GoogleChrome/modern-web-guidance-src</a> 🔥🔥</strong> <br/><br/>
-<em>Keep your coding agent up to date with the latest web best practices</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-12</small><br/><br/>
+<em>Keep your coding agent up to date with the latest web best practices</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><br/>
 <span>
-<a href="https://github.com/GoogleChrome/modern-web-guidance-src/stargazers"><img src="https://img.shields.io/github/stars/GoogleChrome/modern-web-guidance-src?style=flat-square&labelColor=343b41" alt="Stars: 12902"></a>
-<a href="https://github.com/GoogleChrome/modern-web-guidance-src/network/members"><img src="https://img.shields.io/github/forks/GoogleChrome/modern-web-guidance-src?style=flat-square&labelColor=343b41" alt="Forks: 773"></a>
+<a href="https://github.com/GoogleChrome/modern-web-guidance-src/stargazers"><img src="https://img.shields.io/github/stars/GoogleChrome/modern-web-guidance-src?style=flat-square&labelColor=343b41" alt="Stars: 12977"></a>
+<a href="https://github.com/GoogleChrome/modern-web-guidance-src/network/members"><img src="https://img.shields.io/github/forks/GoogleChrome/modern-web-guidance-src?style=flat-square&labelColor=343b41" alt="Forks: 777"></a>
 </span>
 </div><br/>
 
@@ -962,8 +972,17 @@
 <img src="https://avatars.githubusercontent.com/u/126733545?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/langchain-ai/open_deep_research">langchain-ai/open_deep_research</a> 🔥🔥</strong> <code>⚠️ Archived</code><br/><br/>
 <em>Open-source autonomous deep research agent built with LangGraph.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-08-10</small><br/><br/>
 <span>
-<a href="https://github.com/langchain-ai/open_deep_research/stargazers"><img src="https://img.shields.io/github/stars/langchain-ai/open_deep_research?style=flat-square&labelColor=343b41" alt="Stars: 12673"></a>
-<a href="https://github.com/langchain-ai/open_deep_research/network/members"><img src="https://img.shields.io/github/forks/langchain-ai/open_deep_research?style=flat-square&labelColor=343b41" alt="Forks: 1880"></a>
+<a href="https://github.com/langchain-ai/open_deep_research/stargazers"><img src="https://img.shields.io/github/stars/langchain-ai/open_deep_research?style=flat-square&labelColor=343b41" alt="Stars: 12671"></a>
+<a href="https://github.com/langchain-ai/open_deep_research/network/members"><img src="https://img.shields.io/github/forks/langchain-ai/open_deep_research?style=flat-square&labelColor=343b41" alt="Forks: 1883"></a>
+</span>
+</div><br/>
+
+<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
+<img src="https://avatars.githubusercontent.com/u/6154722?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/microsoft/FreeHand">microsoft/FreeHand</a> 🔥🔥</strong> <br/><br/>
+<em>The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent-harness</code> <code>agentopt</code> <code>ai-agents</code> <code>cli</code> <code>coding-agent</code> <code>llm-agents</code></small><br/><br/>
+<span>
+<a href="https://github.com/microsoft/FreeHand/stargazers"><img src="https://img.shields.io/github/stars/microsoft/FreeHand?style=flat-square&labelColor=343b41" alt="Stars: 12444"></a>
+<a href="https://github.com/microsoft/FreeHand/network/members"><img src="https://img.shields.io/github/forks/microsoft/FreeHand?style=flat-square&labelColor=343b41" alt="Forks: 1010"></a>
 </span>
 </div><br/>
 
@@ -972,16 +991,16 @@
 <em>sharing current agents in use</em><br/><small>🕒 Updated 2025-07-28</small><br/><br/>
 <span>
 <a href="https://github.com/contains-studio/agents/stargazers"><img src="https://img.shields.io/github/stars/contains-studio/agents?style=flat-square&labelColor=343b41" alt="Stars: 12429"></a>
-<a href="https://github.com/contains-studio/agents/network/members"><img src="https://img.shields.io/github/forks/contains-studio/agents?style=flat-square&labelColor=343b41" alt="Forks: 2474"></a>
+<a href="https://github.com/contains-studio/agents/network/members"><img src="https://img.shields.io/github/forks/contains-studio/agents?style=flat-square&labelColor=343b41" alt="Forks: 2471"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/292215228?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/omnigent-ai/omnigent">omnigent-ai/omnigent</a> 🔥🔥</strong> <br/><br/>
-<em>Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent-framework</code> <code>agent-governance</code> <code>agent-orchestration</code> <code>agents</code> <code>ai</code> <code>ai-agent</code></small><br/><br/>
+<em>Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent-framework</code> <code>agent-governance</code> <code>agent-orchestration</code> <code>agents</code> <code>ai</code> <code>ai-agent</code></small><br/><br/>
 <span>
-<a href="https://github.com/omnigent-ai/omnigent/stargazers"><img src="https://img.shields.io/github/stars/omnigent-ai/omnigent?style=flat-square&labelColor=343b41" alt="Stars: 11774"></a>
-<a href="https://github.com/omnigent-ai/omnigent/network/members"><img src="https://img.shields.io/github/forks/omnigent-ai/omnigent?style=flat-square&labelColor=343b41" alt="Forks: 2008"></a>
+<a href="https://github.com/omnigent-ai/omnigent/stargazers"><img src="https://img.shields.io/github/stars/omnigent-ai/omnigent?style=flat-square&labelColor=343b41" alt="Stars: 11817"></a>
+<a href="https://github.com/omnigent-ai/omnigent/network/members"><img src="https://img.shields.io/github/forks/omnigent-ai/omnigent?style=flat-square&labelColor=343b41" alt="Forks: 2016"></a>
 </span>
 </div><br/>
 
@@ -989,8 +1008,8 @@
 <img src="https://avatars.githubusercontent.com/u/25720743?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/huggingface/skills">huggingface/skills</a> 🔥🔥</strong> <br/><br/>
 <em>Give your agents the power of the Hugging Face ecosystem</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-11</small><br/><br/>
 <span>
-<a href="https://github.com/huggingface/skills/stargazers"><img src="https://img.shields.io/github/stars/huggingface/skills?style=flat-square&labelColor=343b41" alt="Stars: 11501"></a>
-<a href="https://github.com/huggingface/skills/network/members"><img src="https://img.shields.io/github/forks/huggingface/skills?style=flat-square&labelColor=343b41" alt="Forks: 831"></a>
+<a href="https://github.com/huggingface/skills/stargazers"><img src="https://img.shields.io/github/stars/huggingface/skills?style=flat-square&labelColor=343b41" alt="Stars: 11512"></a>
+<a href="https://github.com/huggingface/skills/network/members"><img src="https://img.shields.io/github/forks/huggingface/skills?style=flat-square&labelColor=343b41" alt="Forks: 832"></a>
 </span>
 </div><br/>
 
@@ -998,8 +1017,8 @@
 <img src="https://avatars.githubusercontent.com/u/74396?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/slavingia/skills">slavingia/skills</a> 🔥🔥</strong> <br/><br/>
 <em>Based on The Minimalist Entrepreneur by Sahil Lavingia</em><br/><small>🕒 Updated 2026-04-14</small><br/><br/>
 <span>
-<a href="https://github.com/slavingia/skills/stargazers"><img src="https://img.shields.io/github/stars/slavingia/skills?style=flat-square&labelColor=343b41" alt="Stars: 11340"></a>
-<a href="https://github.com/slavingia/skills/network/members"><img src="https://img.shields.io/github/forks/slavingia/skills?style=flat-square&labelColor=343b41" alt="Forks: 1138"></a>
+<a href="https://github.com/slavingia/skills/stargazers"><img src="https://img.shields.io/github/stars/slavingia/skills?style=flat-square&labelColor=343b41" alt="Stars: 11355"></a>
+<a href="https://github.com/slavingia/skills/network/members"><img src="https://img.shields.io/github/forks/slavingia/skills?style=flat-square&labelColor=343b41" alt="Forks: 1137"></a>
 </span>
 </div><br/>
 
@@ -1007,44 +1026,35 @@
 <img src="https://avatars.githubusercontent.com/u/1247180?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/Doriandarko/claude-engineer">Doriandarko/claude-engineer</a> 🔥🔥</strong> <br/><br/>
 <em>Claude Engineer is an interactive command-line interface (CLI) that leverages the power of Anthropic's Claude-3.5-Sonnet model to assist with software development tasks.This framework enables Claude to generate and manage its own tools, continuously expanding its capabilities through conversation. Available both as a CLI and a modern web interface</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2024-12-12</small><br/><br/>
 <span>
-<a href="https://github.com/Doriandarko/claude-engineer/stargazers"><img src="https://img.shields.io/github/stars/Doriandarko/claude-engineer?style=flat-square&labelColor=343b41" alt="Stars: 11242"></a>
-<a href="https://github.com/Doriandarko/claude-engineer/network/members"><img src="https://img.shields.io/github/forks/Doriandarko/claude-engineer?style=flat-square&labelColor=343b41" alt="Forks: 1159"></a>
-</span>
-</div><br/>
-
-<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
-<img src="https://avatars.githubusercontent.com/u/6154722?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/microsoft/FreeHand">microsoft/FreeHand</a> 🔥🔥</strong> <br/><br/>
-<em>The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent-harness</code> <code>agentopt</code> <code>ai-agents</code> <code>cli</code> <code>coding-agent</code> <code>llm-agents</code></small><br/><br/>
-<span>
-<a href="https://github.com/microsoft/FreeHand/stargazers"><img src="https://img.shields.io/github/stars/microsoft/FreeHand?style=flat-square&labelColor=343b41" alt="Stars: 11149"></a>
-<a href="https://github.com/microsoft/FreeHand/network/members"><img src="https://img.shields.io/github/forks/microsoft/FreeHand?style=flat-square&labelColor=343b41" alt="Forks: 865"></a>
+<a href="https://github.com/Doriandarko/claude-engineer/stargazers"><img src="https://img.shields.io/github/stars/Doriandarko/claude-engineer?style=flat-square&labelColor=343b41" alt="Stars: 11238"></a>
+<a href="https://github.com/Doriandarko/claude-engineer/network/members"><img src="https://img.shields.io/github/forks/Doriandarko/claude-engineer?style=flat-square&labelColor=343b41" alt="Forks: 1156"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/18461506?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/Tencent/BrowserSkill">Tencent/BrowserSkill</a> 🔥🔥</strong> <br/><br/>
-<em>Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent</code> <code>browser-use</code> <code>dsh-plugin</code></small><br/><br/>
+<em>Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent</code> <code>browser-use</code> <code>dsh-plugin</code></small><br/><br/>
 <span>
-<a href="https://github.com/Tencent/BrowserSkill/stargazers"><img src="https://img.shields.io/github/stars/Tencent/BrowserSkill?style=flat-square&labelColor=343b41" alt="Stars: 11069"></a>
-<a href="https://github.com/Tencent/BrowserSkill/network/members"><img src="https://img.shields.io/github/forks/Tencent/BrowserSkill?style=flat-square&labelColor=343b41" alt="Forks: 826"></a>
-</span>
-</div><br/>
-
-<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
-<img src="https://avatars.githubusercontent.com/u/139012218?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/OpenPipe/ART">OpenPipe/ART</a> 🔥🔥</strong> <br/><br/>
-<em>Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO. Give your agents on-the-job training. Reinforcement learning for Qwen3.6, GPT-OSS, Llama, and more!</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent</code> <code>agentic-ai</code> <code>grpo</code> <code>llms</code> <code>lora</code> <code>qwen</code></small><br/><br/>
-<span>
-<a href="https://github.com/OpenPipe/ART/stargazers"><img src="https://img.shields.io/github/stars/OpenPipe/ART?style=flat-square&labelColor=343b41" alt="Stars: 10938"></a>
-<a href="https://github.com/OpenPipe/ART/network/members"><img src="https://img.shields.io/github/forks/OpenPipe/ART?style=flat-square&labelColor=343b41" alt="Forks: 1020"></a>
+<a href="https://github.com/Tencent/BrowserSkill/stargazers"><img src="https://img.shields.io/github/stars/Tencent/BrowserSkill?style=flat-square&labelColor=343b41" alt="Stars: 11108"></a>
+<a href="https://github.com/Tencent/BrowserSkill/network/members"><img src="https://img.shields.io/github/forks/Tencent/BrowserSkill?style=flat-square&labelColor=343b41" alt="Forks: 828"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/217153862?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/superdesigndev/treg">superdesigndev/treg</a> 🔥🔥</strong> <br/><br/>
-<em>OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agents</code> <code>api-keys</code> <code>cli</code> <code>credentials</code> <code>developer-tools</code> <code>dsh-plugin</code></small><br/><br/>
+<em>OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agents</code> <code>api-keys</code> <code>cli</code> <code>credentials</code> <code>developer-tools</code> <code>dsh-plugin</code></small><br/><br/>
 <span>
-<a href="https://github.com/superdesigndev/treg/stargazers"><img src="https://img.shields.io/github/stars/superdesigndev/treg?style=flat-square&labelColor=343b41" alt="Stars: 10825"></a>
-<a href="https://github.com/superdesigndev/treg/network/members"><img src="https://img.shields.io/github/forks/superdesigndev/treg?style=flat-square&labelColor=343b41" alt="Forks: 1250"></a>
+<a href="https://github.com/superdesigndev/treg/stargazers"><img src="https://img.shields.io/github/stars/superdesigndev/treg?style=flat-square&labelColor=343b41" alt="Stars: 10979"></a>
+<a href="https://github.com/superdesigndev/treg/network/members"><img src="https://img.shields.io/github/forks/superdesigndev/treg?style=flat-square&labelColor=343b41" alt="Forks: 1277"></a>
+</span>
+</div><br/>
+
+<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
+<img src="https://avatars.githubusercontent.com/u/139012218?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/OpenPipe/ART">OpenPipe/ART</a> 🔥🔥</strong> <br/><br/>
+<em>Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO. Give your agents on-the-job training. Reinforcement learning for Qwen3.6, GPT-OSS, Llama, and more!</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent</code> <code>agentic-ai</code> <code>grpo</code> <code>llms</code> <code>lora</code> <code>qwen</code></small><br/><br/>
+<span>
+<a href="https://github.com/OpenPipe/ART/stargazers"><img src="https://img.shields.io/github/stars/OpenPipe/ART?style=flat-square&labelColor=343b41" alt="Stars: 10945"></a>
+<a href="https://github.com/OpenPipe/ART/network/members"><img src="https://img.shields.io/github/forks/OpenPipe/ART?style=flat-square&labelColor=343b41" alt="Forks: 1022"></a>
 </span>
 </div><br/>
 
@@ -1052,8 +1062,8 @@
 <img src="https://avatars.githubusercontent.com/u/1342004?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/google/adk-recipes">google/adk-recipes</a> 🔥🔥</strong> <br/><br/>
 <em>A collection of agent recipes, reference patterns, and vertical plugins built with Agent Development Kit (ADK)</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-11</small><br/><small>🏷️ <code>adk</code> <code>agent-samples</code> <code>agents</code></small><br/><br/>
 <span>
-<a href="https://github.com/google/adk-recipes/stargazers"><img src="https://img.shields.io/github/stars/google/adk-recipes?style=flat-square&labelColor=343b41" alt="Stars: 10788"></a>
-<a href="https://github.com/google/adk-recipes/network/members"><img src="https://img.shields.io/github/forks/google/adk-recipes?style=flat-square&labelColor=343b41" alt="Forks: 2997"></a>
+<a href="https://github.com/google/adk-recipes/stargazers"><img src="https://img.shields.io/github/stars/google/adk-recipes?style=flat-square&labelColor=343b41" alt="Stars: 10797"></a>
+<a href="https://github.com/google/adk-recipes/network/members"><img src="https://img.shields.io/github/forks/google/adk-recipes?style=flat-square&labelColor=343b41" alt="Forks: 2995"></a>
 </span>
 </div><br/>
 
@@ -1061,17 +1071,17 @@
 <img src="https://avatars.githubusercontent.com/u/244819219?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/accomplish-ai/coworker">accomplish-ai/coworker</a> 🔥🔥</strong> <br/><br/>
 <em>Open-source autonomous coworker agent project.</em><br/><small>🕒 Updated 2026-08-13</small><br/><br/>
 <span>
-<a href="https://github.com/accomplish-ai/coworker/stargazers"><img src="https://img.shields.io/github/stars/accomplish-ai/coworker?style=flat-square&labelColor=343b41" alt="Stars: 10761"></a>
-<a href="https://github.com/accomplish-ai/coworker/network/members"><img src="https://img.shields.io/github/forks/accomplish-ai/coworker?style=flat-square&labelColor=343b41" alt="Forks: 1258"></a>
+<a href="https://github.com/accomplish-ai/coworker/stargazers"><img src="https://img.shields.io/github/stars/accomplish-ai/coworker?style=flat-square&labelColor=343b41" alt="Stars: 10758"></a>
+<a href="https://github.com/accomplish-ai/coworker/network/members"><img src="https://img.shields.io/github/forks/accomplish-ai/coworker?style=flat-square&labelColor=343b41" alt="Forks: 1257"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/166046056?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/SWE-agent/mini-swe-agent">SWE-agent/mini-swe-agent</a> 🔥🔥</strong> <br/><br/>
-<em>The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores &gt;74% on SWE-bench verified!</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-08</small><br/><small>🏷️ <code>agent</code> <code>agentic-ai</code> <code>agentic-ai-cli</code> <code>ai</code> <code>ai-agent</code> <code>textual</code></small><br/><br/>
+<em>The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores &gt;74% on SWE-bench verified!</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent</code> <code>agentic-ai</code> <code>agentic-ai-cli</code> <code>ai</code> <code>ai-agent</code> <code>textual</code></small><br/><br/>
 <span>
-<a href="https://github.com/SWE-agent/mini-swe-agent/stargazers"><img src="https://img.shields.io/github/stars/SWE-agent/mini-swe-agent?style=flat-square&labelColor=343b41" alt="Stars: 10535"></a>
-<a href="https://github.com/SWE-agent/mini-swe-agent/network/members"><img src="https://img.shields.io/github/forks/SWE-agent/mini-swe-agent?style=flat-square&labelColor=343b41" alt="Forks: 1425"></a>
+<a href="https://github.com/SWE-agent/mini-swe-agent/stargazers"><img src="https://img.shields.io/github/stars/SWE-agent/mini-swe-agent?style=flat-square&labelColor=343b41" alt="Stars: 10611"></a>
+<a href="https://github.com/SWE-agent/mini-swe-agent/network/members"><img src="https://img.shields.io/github/forks/SWE-agent/mini-swe-agent?style=flat-square&labelColor=343b41" alt="Forks: 1439"></a>
 </span>
 </div><br/>
 
@@ -1079,8 +1089,8 @@
 <img src="https://avatars.githubusercontent.com/u/6154722?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/microsoft/UFO">microsoft/UFO</a> 🔥🔥</strong> <br/><br/>
 <em>UFO³: Weaving the Digital Agent Galaxy</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-10-30</small><br/><small>🏷️ <code>agent</code> <code>automation</code> <code>copilot</code> <code>gui</code> <code>llm</code> <code>windows</code></small><br/><br/>
 <span>
-<a href="https://github.com/microsoft/UFO/stargazers"><img src="https://img.shields.io/github/stars/microsoft/UFO?style=flat-square&labelColor=343b41" alt="Stars: 10286"></a>
-<a href="https://github.com/microsoft/UFO/network/members"><img src="https://img.shields.io/github/forks/microsoft/UFO?style=flat-square&labelColor=343b41" alt="Forks: 1100"></a>
+<a href="https://github.com/microsoft/UFO/stargazers"><img src="https://img.shields.io/github/stars/microsoft/UFO?style=flat-square&labelColor=343b41" alt="Stars: 10248"></a>
+<a href="https://github.com/microsoft/UFO/network/members"><img src="https://img.shields.io/github/forks/microsoft/UFO?style=flat-square&labelColor=343b41" alt="Forks: 1104"></a>
 </span>
 </div><br/>
 
@@ -1088,7 +1098,7 @@
 <img src="https://avatars.githubusercontent.com/u/314135?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/cloudflare/moltworker">cloudflare/moltworker</a> 🔥🔥</strong> <br/><br/>
 <em>Run OpenClaw, (formerly Moltbot, formerly Clawdbot) on Cloudflare Workers</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-05-09</small><br/><small>🏷️ <code>ai-agents</code> <code>cloudflare-workers</code></small><br/><br/>
 <span>
-<a href="https://github.com/cloudflare/moltworker/stargazers"><img src="https://img.shields.io/github/stars/cloudflare/moltworker?style=flat-square&labelColor=343b41" alt="Stars: 9942"></a>
+<a href="https://github.com/cloudflare/moltworker/stargazers"><img src="https://img.shields.io/github/stars/cloudflare/moltworker?style=flat-square&labelColor=343b41" alt="Stars: 9938"></a>
 <a href="https://github.com/cloudflare/moltworker/network/members"><img src="https://img.shields.io/github/forks/cloudflare/moltworker?style=flat-square&labelColor=343b41" alt="Forks: 1689"></a>
 </span>
 </div><br/>
@@ -1097,53 +1107,53 @@
 <img src="https://avatars.githubusercontent.com/u/118165258?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/HKUDS/AutoAgent">HKUDS/AutoAgent</a> 🔥🔥</strong> <br/><br/>
 <em>&quot;AutoAgent: Fully-Automated and Zero-Code LLM Agent Framework&quot;</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2025-10-16</small><br/><small>🏷️ <code>agent</code> <code>llms</code></small><br/><br/>
 <span>
-<a href="https://github.com/HKUDS/AutoAgent/stargazers"><img src="https://img.shields.io/github/stars/HKUDS/AutoAgent?style=flat-square&labelColor=343b41" alt="Stars: 9850"></a>
-<a href="https://github.com/HKUDS/AutoAgent/network/members"><img src="https://img.shields.io/github/forks/HKUDS/AutoAgent?style=flat-square&labelColor=343b41" alt="Forks: 1367"></a>
+<a href="https://github.com/HKUDS/AutoAgent/stargazers"><img src="https://img.shields.io/github/stars/HKUDS/AutoAgent?style=flat-square&labelColor=343b41" alt="Stars: 9852"></a>
+<a href="https://github.com/HKUDS/AutoAgent/network/members"><img src="https://img.shields.io/github/forks/HKUDS/AutoAgent?style=flat-square&labelColor=343b41" alt="Forks: 1364"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/252820863?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/openclaw/clawhub">openclaw/clawhub</a> 🔥🔥</strong> <br/><br/>
-<em>Skill + Plugin Registry for OpenClaw</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>directory</code> <code>skill</code></small><br/><br/>
+<em>Skill + Plugin Registry for OpenClaw</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>directory</code> <code>skill</code></small><br/><br/>
 <span>
-<a href="https://github.com/openclaw/clawhub/stargazers"><img src="https://img.shields.io/github/stars/openclaw/clawhub?style=flat-square&labelColor=343b41" alt="Stars: 9584"></a>
+<a href="https://github.com/openclaw/clawhub/stargazers"><img src="https://img.shields.io/github/stars/openclaw/clawhub?style=flat-square&labelColor=343b41" alt="Stars: 9597"></a>
 <a href="https://github.com/openclaw/clawhub/network/members"><img src="https://img.shields.io/github/forks/openclaw/clawhub?style=flat-square&labelColor=343b41" alt="Forks: 1495"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/171890339?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/mvschwarz/openrig">mvschwarz/openrig</a> 🔥🔥</strong> <br/><br/>
-<em>Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent-harness</code> <code>agent-orchestration</code> <code>agent-skills</code> <code>ai-coding</code> <code>claude-code</code> <code>cli</code></small><br/><br/>
+<em>Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent-harness</code> <code>agent-orchestration</code> <code>agent-skills</code> <code>ai-coding</code> <code>claude-code</code> <code>cli</code></small><br/><br/>
 <span>
-<a href="https://github.com/mvschwarz/openrig/stargazers"><img src="https://img.shields.io/github/stars/mvschwarz/openrig?style=flat-square&labelColor=343b41" alt="Stars: 9089"></a>
+<a href="https://github.com/mvschwarz/openrig/stargazers"><img src="https://img.shields.io/github/stars/mvschwarz/openrig?style=flat-square&labelColor=343b41" alt="Stars: 9101"></a>
 <a href="https://github.com/mvschwarz/openrig/network/members"><img src="https://img.shields.io/github/forks/mvschwarz/openrig?style=flat-square&labelColor=343b41" alt="Forks: 801"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/280516639?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/agent-substrate/substrate">agent-substrate/substrate</a> 🔥🔥</strong> <br/><br/>
-<em>Agent Substrate: the core system</em><br/><small><code>Go</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agents</code> <code>cncf</code> <code>sandboxing</code></small><br/><br/>
+<em>Agent Substrate: the core system</em><br/><small><code>Go</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agents</code> <code>cncf</code> <code>sandboxing</code></small><br/><br/>
 <span>
-<a href="https://github.com/agent-substrate/substrate/stargazers"><img src="https://img.shields.io/github/stars/agent-substrate/substrate?style=flat-square&labelColor=343b41" alt="Stars: 9002"></a>
-<a href="https://github.com/agent-substrate/substrate/network/members"><img src="https://img.shields.io/github/forks/agent-substrate/substrate?style=flat-square&labelColor=343b41" alt="Forks: 1025"></a>
+<a href="https://github.com/agent-substrate/substrate/stargazers"><img src="https://img.shields.io/github/stars/agent-substrate/substrate?style=flat-square&labelColor=343b41" alt="Stars: 9083"></a>
+<a href="https://github.com/agent-substrate/substrate/network/members"><img src="https://img.shields.io/github/forks/agent-substrate/substrate?style=flat-square&labelColor=343b41" alt="Forks: 1035"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/108547162?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/vercel-labs/ui">vercel-labs/ui</a> 🔥🔥</strong> <br/><br/>
-<em>A library of behaviors for agents to build and drive the next generation of user interfaces.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-12</small><br/><small>🏷️ <code>accessibility</code> <code>agent</code> <code>agents</code> <code>ai</code> <code>angular</code> <code>aria</code></small><br/><br/>
+<em>A library of behaviors for agents to build and drive the next generation of user interfaces.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-14</small><br/><small>🏷️ <code>accessibility</code> <code>agent</code> <code>agents</code> <code>ai</code> <code>angular</code> <code>aria</code></small><br/><br/>
 <span>
-<a href="https://github.com/vercel-labs/ui/stargazers"><img src="https://img.shields.io/github/stars/vercel-labs/ui?style=flat-square&labelColor=343b41" alt="Stars: 8992"></a>
-<a href="https://github.com/vercel-labs/ui/network/members"><img src="https://img.shields.io/github/forks/vercel-labs/ui?style=flat-square&labelColor=343b41" alt="Forks: 332"></a>
+<a href="https://github.com/vercel-labs/ui/stargazers"><img src="https://img.shields.io/github/stars/vercel-labs/ui?style=flat-square&labelColor=343b41" alt="Stars: 9063"></a>
+<a href="https://github.com/vercel-labs/ui/network/members"><img src="https://img.shields.io/github/forks/vercel-labs/ui?style=flat-square&labelColor=343b41" alt="Forks: 334"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/76263028?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/anthropics/claude-agent-sdk-python">anthropics/claude-agent-sdk-python</a> 🔥🔥</strong> <br/><br/>
-<em>Official Python SDK for building and orchestrating agents with Claude.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><br/>
+<em>Official Python SDK for building and orchestrating agents with Claude.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><br/>
 <span>
-<a href="https://github.com/anthropics/claude-agent-sdk-python/stargazers"><img src="https://img.shields.io/github/stars/anthropics/claude-agent-sdk-python?style=flat-square&labelColor=343b41" alt="Stars: 8785"></a>
-<a href="https://github.com/anthropics/claude-agent-sdk-python/network/members"><img src="https://img.shields.io/github/forks/anthropics/claude-agent-sdk-python?style=flat-square&labelColor=343b41" alt="Forks: 1524"></a>
+<a href="https://github.com/anthropics/claude-agent-sdk-python/stargazers"><img src="https://img.shields.io/github/stars/anthropics/claude-agent-sdk-python?style=flat-square&labelColor=343b41" alt="Stars: 8800"></a>
+<a href="https://github.com/anthropics/claude-agent-sdk-python/network/members"><img src="https://img.shields.io/github/forks/anthropics/claude-agent-sdk-python?style=flat-square&labelColor=343b41" alt="Forks: 1532"></a>
 </span>
 </div><br/>
 
@@ -1152,34 +1162,34 @@
 <em>The sandbox agent framework.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-11</small><br/><br/>
 <span>
 <a href="https://github.com/withastro/flue/stargazers"><img src="https://img.shields.io/github/stars/withastro/flue?style=flat-square&labelColor=343b41" alt="Stars: 8740"></a>
-<a href="https://github.com/withastro/flue/network/members"><img src="https://img.shields.io/github/forks/withastro/flue?style=flat-square&labelColor=343b41" alt="Forks: 535"></a>
+<a href="https://github.com/withastro/flue/network/members"><img src="https://img.shields.io/github/forks/withastro/flue?style=flat-square&labelColor=343b41" alt="Forks: 538"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/878437?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/JetBrains/thinkrail">JetBrains/thinkrail</a> 🔥🔥</strong> <br/><br/>
-<em>ThinkRail is the agentic IDE that gets better every time you use it</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent</code> <code>agent-skills</code> <code>agentic-ai</code> <code>agentic-workflow</code> <code>ai-coding</code> <code>ai-tools</code></small><br/><br/>
+<em>ThinkRail is the agentic IDE that gets better every time you use it</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent</code> <code>agent-skills</code> <code>agentic-ai</code> <code>agentic-workflow</code> <code>ai-coding</code> <code>ai-tools</code></small><br/><br/>
 <span>
-<a href="https://github.com/JetBrains/thinkrail/stargazers"><img src="https://img.shields.io/github/stars/JetBrains/thinkrail?style=flat-square&labelColor=343b41" alt="Stars: 8591"></a>
-<a href="https://github.com/JetBrains/thinkrail/network/members"><img src="https://img.shields.io/github/forks/JetBrains/thinkrail?style=flat-square&labelColor=343b41" alt="Forks: 563"></a>
+<a href="https://github.com/JetBrains/thinkrail/stargazers"><img src="https://img.shields.io/github/stars/JetBrains/thinkrail?style=flat-square&labelColor=343b41" alt="Stars: 8611"></a>
+<a href="https://github.com/JetBrains/thinkrail/network/members"><img src="https://img.shields.io/github/forks/JetBrains/thinkrail?style=flat-square&labelColor=343b41" alt="Forks: 570"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/183960033?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/steel-dev/steel-browser">steel-dev/steel-browser</a> 🔥🔥</strong> <br/><br/>
-<em>🔥 Open Source Browser API for AI Agents &amp; Apps. Steel Browser is a batteries-included browser sandbox that lets you automate the web without worrying about infrastructure.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-12</small><br/><small>🏷️ <code>ai</code> <code>ai-agents</code> <code>ai-tools</code> <code>browser-automation</code> <code>browser-use</code> <code>computer-use</code></small><br/><br/>
+<em>🔥 Open Source Browser API for AI Agents &amp; Apps. Steel Browser is a batteries-included browser sandbox that lets you automate the web without worrying about infrastructure.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>ai</code> <code>ai-agents</code> <code>ai-tools</code> <code>browser-automation</code> <code>browser-use</code> <code>computer-use</code></small><br/><br/>
 <span>
-<a href="https://github.com/steel-dev/steel-browser/stargazers"><img src="https://img.shields.io/github/stars/steel-dev/steel-browser?style=flat-square&labelColor=343b41" alt="Stars: 8102"></a>
-<a href="https://github.com/steel-dev/steel-browser/network/members"><img src="https://img.shields.io/github/forks/steel-dev/steel-browser?style=flat-square&labelColor=343b41" alt="Forks: 1030"></a>
+<a href="https://github.com/steel-dev/steel-browser/stargazers"><img src="https://img.shields.io/github/stars/steel-dev/steel-browser?style=flat-square&labelColor=343b41" alt="Stars: 8109"></a>
+<a href="https://github.com/steel-dev/steel-browser/network/members"><img src="https://img.shields.io/github/forks/steel-dev/steel-browser?style=flat-square&labelColor=343b41" alt="Forks: 1035"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/238764598?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/algorithmicsuperintelligence/openevolve">algorithmicsuperintelligence/openevolve</a> 🔥🔥</strong> <br/><br/>
-<em>Open-source implementation of AlphaEvolve</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-11</small><br/><small>🏷️ <code>alpha-evolve</code> <code>alphacode</code> <code>alphaevolve</code> <code>coding-agent</code> <code>deepmind</code> <code>deepmind-lab</code></small><br/><br/>
+<em>Open-source implementation of AlphaEvolve</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>alpha-evolve</code> <code>alphacode</code> <code>alphaevolve</code> <code>coding-agent</code> <code>deepmind</code> <code>deepmind-lab</code></small><br/><br/>
 <span>
-<a href="https://github.com/algorithmicsuperintelligence/openevolve/stargazers"><img src="https://img.shields.io/github/stars/algorithmicsuperintelligence/openevolve?style=flat-square&labelColor=343b41" alt="Stars: 8010"></a>
-<a href="https://github.com/algorithmicsuperintelligence/openevolve/network/members"><img src="https://img.shields.io/github/forks/algorithmicsuperintelligence/openevolve?style=flat-square&labelColor=343b41" alt="Forks: 1263"></a>
+<a href="https://github.com/algorithmicsuperintelligence/openevolve/stargazers"><img src="https://img.shields.io/github/stars/algorithmicsuperintelligence/openevolve?style=flat-square&labelColor=343b41" alt="Stars: 8035"></a>
+<a href="https://github.com/algorithmicsuperintelligence/openevolve/network/members"><img src="https://img.shields.io/github/forks/algorithmicsuperintelligence/openevolve?style=flat-square&labelColor=343b41" alt="Forks: 1267"></a>
 </span>
 </div><br/>
 
@@ -1187,7 +1197,7 @@
 <img src="https://avatars.githubusercontent.com/u/6154722?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/microsoft/TinyTroupe">microsoft/TinyTroupe</a> 🔥🔥</strong> <br/><br/>
 <em>LLM-powered multiagent persona simulation for imagination enhancement and business insights.</em><br/><small><code>Jupyter Notebook</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-12</small><br/><br/>
 <span>
-<a href="https://github.com/microsoft/TinyTroupe/stargazers"><img src="https://img.shields.io/github/stars/microsoft/TinyTroupe?style=flat-square&labelColor=343b41" alt="Stars: 7769"></a>
+<a href="https://github.com/microsoft/TinyTroupe/stargazers"><img src="https://img.shields.io/github/stars/microsoft/TinyTroupe?style=flat-square&labelColor=343b41" alt="Stars: 7770"></a>
 <a href="https://github.com/microsoft/TinyTroupe/network/members"><img src="https://img.shields.io/github/forks/microsoft/TinyTroupe?style=flat-square&labelColor=343b41" alt="Forks: 700"></a>
 </span>
 </div><br/>
@@ -1196,17 +1206,8 @@
 <img src="https://avatars.githubusercontent.com/u/132635806?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/refly-ai/refly">refly-ai/refly</a> 🔥🔥</strong> <br/><br/>
 <em>The first open-source agent skills builder. Define skills by vibe workflow, run on Claude Code, Cursor, Codex &amp; more. Build Clawdbot 🦞· APIs for Lovable · Bots for Slack &amp; Lark/Feishu · Skills are infrastructure, not prompts.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; 🕒 Updated 2026-11-02</small><br/><small>🏷️ <code>agent</code> <code>agent-skills</code> <code>automation</code> <code>claude</code> <code>clawdbot</code> <code>codex</code></small><br/><br/>
 <span>
-<a href="https://github.com/refly-ai/refly/stargazers"><img src="https://img.shields.io/github/stars/refly-ai/refly?style=flat-square&labelColor=343b41" alt="Stars: 7579"></a>
-<a href="https://github.com/refly-ai/refly/network/members"><img src="https://img.shields.io/github/forks/refly-ai/refly?style=flat-square&labelColor=343b41" alt="Forks: 732"></a>
-</span>
-</div><br/>
-
-<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
-<img src="https://avatars.githubusercontent.com/u/98760976?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/kyegomez/swarms">kyegomez/swarms</a> 🔥🔥</strong> <br/><br/>
-<em>The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agentic-ai</code> <code>agentic-workflow</code> <code>agents</code> <code>ai</code> <code>artificial-intelligence</code> <code>chatgpt</code></small><br/><br/>
-<span>
-<a href="https://github.com/kyegomez/swarms/stargazers"><img src="https://img.shields.io/github/stars/kyegomez/swarms?style=flat-square&labelColor=343b41" alt="Stars: 7443"></a>
-<a href="https://github.com/kyegomez/swarms/network/members"><img src="https://img.shields.io/github/forks/kyegomez/swarms?style=flat-square&labelColor=343b41" alt="Forks: 1095"></a>
+<a href="https://github.com/refly-ai/refly/stargazers"><img src="https://img.shields.io/github/stars/refly-ai/refly?style=flat-square&labelColor=343b41" alt="Stars: 7584"></a>
+<a href="https://github.com/refly-ai/refly/network/members"><img src="https://img.shields.io/github/forks/refly-ai/refly?style=flat-square&labelColor=343b41" alt="Forks: 733"></a>
 </span>
 </div><br/>
 
@@ -1214,26 +1215,35 @@
 <img src="https://avatars.githubusercontent.com/u/130748619?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/danyuchn/asd-ste100-skill">danyuchn/asd-ste100-skill</a> 🔥🔥</strong> <br/><br/>
 <em>ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-04</small><br/><br/>
 <span>
-<a href="https://github.com/danyuchn/asd-ste100-skill/stargazers"><img src="https://img.shields.io/github/stars/danyuchn/asd-ste100-skill?style=flat-square&labelColor=343b41" alt="Stars: 7424"></a>
-<a href="https://github.com/danyuchn/asd-ste100-skill/network/members"><img src="https://img.shields.io/github/forks/danyuchn/asd-ste100-skill?style=flat-square&labelColor=343b41" alt="Forks: 429"></a>
+<a href="https://github.com/danyuchn/asd-ste100-skill/stargazers"><img src="https://img.shields.io/github/stars/danyuchn/asd-ste100-skill?style=flat-square&labelColor=343b41" alt="Stars: 7504"></a>
+<a href="https://github.com/danyuchn/asd-ste100-skill/network/members"><img src="https://img.shields.io/github/forks/danyuchn/asd-ste100-skill?style=flat-square&labelColor=343b41" alt="Forks: 435"></a>
+</span>
+</div><br/>
+
+<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
+<img src="https://avatars.githubusercontent.com/u/98760976?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/kyegomez/swarms">kyegomez/swarms</a> 🔥🔥</strong> <br/><br/>
+<em>The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agentic-ai</code> <code>agentic-workflow</code> <code>agents</code> <code>ai</code> <code>artificial-intelligence</code> <code>chatgpt</code></small><br/><br/>
+<span>
+<a href="https://github.com/kyegomez/swarms/stargazers"><img src="https://img.shields.io/github/stars/kyegomez/swarms?style=flat-square&labelColor=343b41" alt="Stars: 7455"></a>
+<a href="https://github.com/kyegomez/swarms/network/members"><img src="https://img.shields.io/github/forks/kyegomez/swarms?style=flat-square&labelColor=343b41" alt="Forks: 1106"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/65687018?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/macro-inc/macro">macro-inc/macro</a> 🔥🔥</strong> <br/><br/>
-<em>Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ AGPL-3.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent</code> <code>ai</code> <code>ai-agents</code> <code>all-in-one</code> <code>crm</code> <code>crm-system</code></small><br/><br/>
+<em>Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ AGPL-3.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-14</small><br/><small>🏷️ <code>agent</code> <code>ai</code> <code>ai-agents</code> <code>all-in-one</code> <code>crm</code> <code>crm-system</code></small><br/><br/>
 <span>
-<a href="https://github.com/macro-inc/macro/stargazers"><img src="https://img.shields.io/github/stars/macro-inc/macro?style=flat-square&labelColor=343b41" alt="Stars: 6991"></a>
-<a href="https://github.com/macro-inc/macro/network/members"><img src="https://img.shields.io/github/forks/macro-inc/macro?style=flat-square&labelColor=343b41" alt="Forks: 668"></a>
+<a href="https://github.com/macro-inc/macro/stargazers"><img src="https://img.shields.io/github/stars/macro-inc/macro?style=flat-square&labelColor=343b41" alt="Stars: 7039"></a>
+<a href="https://github.com/macro-inc/macro/network/members"><img src="https://img.shields.io/github/forks/macro-inc/macro?style=flat-square&labelColor=343b41" alt="Forks: 676"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/331332701?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/loopx-project/loopx">loopx-project/loopx</a> 🔥🔥</strong> <br/><br/>
-<em>The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Claude Code, and custom runtimes—from local SQLite to team scale.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent-control-plane</code> <code>agent-harness</code> <code>agentic-software</code> <code>ai-agents</code> <code>always-on-agents</code> <code>auto-research</code></small><br/><br/>
+<em>The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Claude Code, and custom runtimes—from local SQLite to team scale.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent-control-plane</code> <code>agent-harness</code> <code>agentic-software</code> <code>ai-agents</code> <code>always-on-agents</code> <code>auto-research</code></small><br/><br/>
 <span>
-<a href="https://github.com/loopx-project/loopx/stargazers"><img src="https://img.shields.io/github/stars/loopx-project/loopx?style=flat-square&labelColor=343b41" alt="Stars: 6856"></a>
-<a href="https://github.com/loopx-project/loopx/network/members"><img src="https://img.shields.io/github/forks/loopx-project/loopx?style=flat-square&labelColor=343b41" alt="Forks: 653"></a>
+<a href="https://github.com/loopx-project/loopx/stargazers"><img src="https://img.shields.io/github/stars/loopx-project/loopx?style=flat-square&labelColor=343b41" alt="Stars: 6864"></a>
+<a href="https://github.com/loopx-project/loopx/network/members"><img src="https://img.shields.io/github/forks/loopx-project/loopx?style=flat-square&labelColor=343b41" alt="Forks: 655"></a>
 </span>
 </div><br/>
 
@@ -1242,7 +1252,7 @@
 <em>Open-source platform creating a customizable experience similar to OpenAI GPTs and Assistants API.</em><br/><small><code>Rich Text Format</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2025-06-26</small><br/><br/>
 <span>
 <a href="https://github.com/langchain-ai/opengpts/stargazers"><img src="https://img.shields.io/github/stars/langchain-ai/opengpts?style=flat-square&labelColor=343b41" alt="Stars: 6688"></a>
-<a href="https://github.com/langchain-ai/opengpts/network/members"><img src="https://img.shields.io/github/forks/langchain-ai/opengpts?style=flat-square&labelColor=343b41" alt="Forks: 888"></a>
+<a href="https://github.com/langchain-ai/opengpts/network/members"><img src="https://img.shields.io/github/forks/langchain-ai/opengpts?style=flat-square&labelColor=343b41" alt="Forks: 887"></a>
 </span>
 </div><br/>
 
@@ -1250,7 +1260,7 @@
 <img src="https://avatars.githubusercontent.com/u/163125966?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/lavague-ai/LaVague">lavague-ai/LaVague</a> 🔥🔥</strong> <br/><br/>
 <em>Large Action Model framework to develop AI Web Agents</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2025-01-21</small><br/><small>🏷️ <code>ai</code> <code>browser</code> <code>large-action-model</code> <code>llm</code> <code>oss</code> <code>rag</code></small><br/><br/>
 <span>
-<a href="https://github.com/lavague-ai/LaVague/stargazers"><img src="https://img.shields.io/github/stars/lavague-ai/LaVague?style=flat-square&labelColor=343b41" alt="Stars: 6405"></a>
+<a href="https://github.com/lavague-ai/LaVague/stargazers"><img src="https://img.shields.io/github/stars/lavague-ai/LaVague?style=flat-square&labelColor=343b41" alt="Stars: 6404"></a>
 <a href="https://github.com/lavague-ai/LaVague/network/members"><img src="https://img.shields.io/github/forks/lavague-ai/LaVague?style=flat-square&labelColor=343b41" alt="Forks: 578"></a>
 </span>
 </div><br/>
@@ -1259,7 +1269,7 @@
 <img src="https://avatars.githubusercontent.com/u/22895867?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/nirholas/fresh-start">nirholas/fresh-start</a> 🔥🔥</strong> <br/><br/>
 <em>Record of the former nirholas/claude-code mirror: the DMCA, the leak timeline and the x402 correction. No Anthropic code</em><br/><small>🕒 Updated 2026-12-10</small><br/><small>🏷️ <code>anthropic</code> <code>claude</code> <code>claude-code</code> <code>dmca</code> <code>documentation</code> <code>fact-check</code></small><br/><br/>
 <span>
-<a href="https://github.com/nirholas/fresh-start/stargazers"><img src="https://img.shields.io/github/stars/nirholas/fresh-start?style=flat-square&labelColor=343b41" alt="Stars: 6223"></a>
+<a href="https://github.com/nirholas/fresh-start/stargazers"><img src="https://img.shields.io/github/stars/nirholas/fresh-start?style=flat-square&labelColor=343b41" alt="Stars: 6219"></a>
 <a href="https://github.com/nirholas/fresh-start/network/members"><img src="https://img.shields.io/github/forks/nirholas/fresh-start?style=flat-square&labelColor=343b41" alt="Forks: 21"></a>
 </span>
 </div><br/>
@@ -1268,8 +1278,8 @@
 <img src="https://avatars.githubusercontent.com/u/170677839?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/crewAIInc/crewAI-examples">crewAIInc/crewAI-examples</a> 🔥🔥</strong> <code>⚠️ Archived</code><br/><br/>
 <em>A collection of examples that show how to use CrewAI framework to automate workflows.</em><br/><small><code>Jupyter Notebook</code> &nbsp;•&nbsp; 🕒 Updated 2026-04-20</small><br/><small>🏷️ <code>crewai</code> <code>examples</code></small><br/><br/>
 <span>
-<a href="https://github.com/crewAIInc/crewAI-examples/stargazers"><img src="https://img.shields.io/github/stars/crewAIInc/crewAI-examples?style=flat-square&labelColor=343b41" alt="Stars: 6169"></a>
-<a href="https://github.com/crewAIInc/crewAI-examples/network/members"><img src="https://img.shields.io/github/forks/crewAIInc/crewAI-examples?style=flat-square&labelColor=343b41" alt="Forks: 2223"></a>
+<a href="https://github.com/crewAIInc/crewAI-examples/stargazers"><img src="https://img.shields.io/github/stars/crewAIInc/crewAI-examples?style=flat-square&labelColor=343b41" alt="Stars: 6170"></a>
+<a href="https://github.com/crewAIInc/crewAI-examples/network/members"><img src="https://img.shields.io/github/forks/crewAIInc/crewAI-examples?style=flat-square&labelColor=343b41" alt="Forks: 2224"></a>
 </span>
 </div><br/>
 
@@ -1277,8 +1287,8 @@
 <img src="https://avatars.githubusercontent.com/u/6154722?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/microsoft/skill-recorder">microsoft/skill-recorder</a> 🔥🔥</strong> <br/><br/>
 <em>Desktop app that records your on-screen work session and uses the GitHub Copilot SDK to reconstruct it as an intent + ordered steps, then builds a reusable Skill or Automation for Microsoft Autopilots like Scout, Microsoft Copilot Cowork, or Copilot Studio.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-11-25</small><br/><small>🏷️ <code>agent-skills</code> <code>ai-agents</code> <code>automation</code> <code>copilot</code> <code>copilot-cli</code> <code>copilot-cowork</code></small><br/><br/>
 <span>
-<a href="https://github.com/microsoft/skill-recorder/stargazers"><img src="https://img.shields.io/github/stars/microsoft/skill-recorder?style=flat-square&labelColor=343b41" alt="Stars: 6016"></a>
-<a href="https://github.com/microsoft/skill-recorder/network/members"><img src="https://img.shields.io/github/forks/microsoft/skill-recorder?style=flat-square&labelColor=343b41" alt="Forks: 677"></a>
+<a href="https://github.com/microsoft/skill-recorder/stargazers"><img src="https://img.shields.io/github/stars/microsoft/skill-recorder?style=flat-square&labelColor=343b41" alt="Stars: 6027"></a>
+<a href="https://github.com/microsoft/skill-recorder/network/members"><img src="https://img.shields.io/github/forks/microsoft/skill-recorder?style=flat-square&labelColor=343b41" alt="Forks: 676"></a>
 </span>
 </div><br/>
 
@@ -1287,7 +1297,7 @@
 <em>An Open-source Framework for Data-centric, Self-evolving Autonomous Language Agents</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2024-09-26</small><br/><small>🏷️ <code>autonomous-agents</code> <code>language-model</code> <code>llm</code></small><br/><br/>
 <span>
 <a href="https://github.com/aiwaves-cn/agents/stargazers"><img src="https://img.shields.io/github/stars/aiwaves-cn/agents?style=flat-square&labelColor=343b41" alt="Stars: 5961"></a>
-<a href="https://github.com/aiwaves-cn/agents/network/members"><img src="https://img.shields.io/github/forks/aiwaves-cn/agents?style=flat-square&labelColor=343b41" alt="Forks: 480"></a>
+<a href="https://github.com/aiwaves-cn/agents/network/members"><img src="https://img.shields.io/github/forks/aiwaves-cn/agents?style=flat-square&labelColor=343b41" alt="Forks: 481"></a>
 </span>
 </div><br/>
 
@@ -1302,10 +1312,10 @@
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/306618541?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/HarnessRouter/harnessrouter">HarnessRouter/harnessrouter</a> 🔥</strong> <br/><br/>
-<em>HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent-api</code> <code>agent-framework</code> <code>agent-harness</code> <code>ai-agents</code> <code>ai-infrastructure</code> <code>coding-agent</code></small><br/><br/>
+<em>HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent-api</code> <code>agent-framework</code> <code>agent-harness</code> <code>ai-agents</code> <code>ai-infrastructure</code> <code>coding-agent</code></small><br/><br/>
 <span>
-<a href="https://github.com/HarnessRouter/harnessrouter/stargazers"><img src="https://img.shields.io/github/stars/HarnessRouter/harnessrouter?style=flat-square&labelColor=343b41" alt="Stars: 4677"></a>
-<a href="https://github.com/HarnessRouter/harnessrouter/network/members"><img src="https://img.shields.io/github/forks/HarnessRouter/harnessrouter?style=flat-square&labelColor=343b41" alt="Forks: 521"></a>
+<a href="https://github.com/HarnessRouter/harnessrouter/stargazers"><img src="https://img.shields.io/github/stars/HarnessRouter/harnessrouter?style=flat-square&labelColor=343b41" alt="Stars: 4687"></a>
+<a href="https://github.com/HarnessRouter/harnessrouter/network/members"><img src="https://img.shields.io/github/forks/HarnessRouter/harnessrouter?style=flat-square&labelColor=343b41" alt="Forks: 526"></a>
 </span>
 </div><br/>
 
@@ -1313,8 +1323,8 @@
 <img src="https://avatars.githubusercontent.com/u/8251002?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/JoshuaC215/agent-service-toolkit">JoshuaC215/agent-service-toolkit</a> 🔥</strong> <br/><br/>
 <em>Full toolkit for running an AI agent service built with LangGraph, FastAPI and Streamlit</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agents</code> <code>langgraph</code> <code>streamlit</code></small><br/><br/>
 <span>
-<a href="https://github.com/JoshuaC215/agent-service-toolkit/stargazers"><img src="https://img.shields.io/github/stars/JoshuaC215/agent-service-toolkit?style=flat-square&labelColor=343b41" alt="Stars: 4609"></a>
-<a href="https://github.com/JoshuaC215/agent-service-toolkit/network/members"><img src="https://img.shields.io/github/forks/JoshuaC215/agent-service-toolkit?style=flat-square&labelColor=343b41" alt="Forks: 822"></a>
+<a href="https://github.com/JoshuaC215/agent-service-toolkit/stargazers"><img src="https://img.shields.io/github/stars/JoshuaC215/agent-service-toolkit?style=flat-square&labelColor=343b41" alt="Stars: 4608"></a>
+<a href="https://github.com/JoshuaC215/agent-service-toolkit/network/members"><img src="https://img.shields.io/github/forks/JoshuaC215/agent-service-toolkit?style=flat-square&labelColor=343b41" alt="Forks: 823"></a>
 </span>
 </div><br/>
 
@@ -1322,17 +1332,17 @@
 <img src="https://avatars.githubusercontent.com/u/267807433?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/composio-community/open-claude-cowork">composio-community/open-claude-cowork</a> 🔥</strong> <br/><br/>
 <em>Open Source version of Claude Cowork with 500+ SaaS app integrations</em><br/><small><code>JavaScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-05-23</small><br/><small>🏷️ <code>aiagents</code> <code>anthropic</code> <code>anthropic-claude</code> <code>claude-code</code> <code>claude-cowork</code> <code>eclectron-app</code></small><br/><br/>
 <span>
-<a href="https://github.com/composio-community/open-claude-cowork/stargazers"><img src="https://img.shields.io/github/stars/composio-community/open-claude-cowork?style=flat-square&labelColor=343b41" alt="Stars: 4330"></a>
+<a href="https://github.com/composio-community/open-claude-cowork/stargazers"><img src="https://img.shields.io/github/stars/composio-community/open-claude-cowork?style=flat-square&labelColor=343b41" alt="Stars: 4329"></a>
 <a href="https://github.com/composio-community/open-claude-cowork/network/members"><img src="https://img.shields.io/github/forks/composio-community/open-claude-cowork?style=flat-square&labelColor=343b41" alt="Forks: 701"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/277752932?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/cosmicstack-labs/mercury-agent">cosmicstack-labs/mercury-agent</a> 🔥</strong> <br/><br/>
-<em>Soul-driven AI agent with permission-hardened tools, token budgets, and multi-channel access. Runs 24/7 from CLI, Telegram or More.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>ai-agent</code> <code>ai-assistant</code> <code>llm</code></small><br/><br/>
+<em>Soul-driven AI agent with permission-hardened tools, token budgets, and multi-channel access. Runs 24/7 from CLI, Telegram or More.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>ai-agent</code> <code>ai-assistant</code> <code>llm</code></small><br/><br/>
 <span>
-<a href="https://github.com/cosmicstack-labs/mercury-agent/stargazers"><img src="https://img.shields.io/github/stars/cosmicstack-labs/mercury-agent?style=flat-square&labelColor=343b41" alt="Stars: 4114"></a>
-<a href="https://github.com/cosmicstack-labs/mercury-agent/network/members"><img src="https://img.shields.io/github/forks/cosmicstack-labs/mercury-agent?style=flat-square&labelColor=343b41" alt="Forks: 429"></a>
+<a href="https://github.com/cosmicstack-labs/mercury-agent/stargazers"><img src="https://img.shields.io/github/stars/cosmicstack-labs/mercury-agent?style=flat-square&labelColor=343b41" alt="Stars: 4235"></a>
+<a href="https://github.com/cosmicstack-labs/mercury-agent/network/members"><img src="https://img.shields.io/github/forks/cosmicstack-labs/mercury-agent?style=flat-square&labelColor=343b41" alt="Forks: 437"></a>
 </span>
 </div><br/>
 
@@ -1340,7 +1350,7 @@
 <img src="https://avatars.githubusercontent.com/u/211618649?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/Paper2Poster/Paper2Poster">Paper2Poster/Paper2Poster</a> 🔥</strong> <br/><br/>
 <em>[NeurIPS 2025] Open-source Multi-agent Poster Generation from Papers</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-07</small><br/><small>🏷️ <code>agent</code> <code>multi-agent-systems</code> <code>paper</code> <code>poster</code> <code>pptx</code> <code>task-automation</code></small><br/><br/>
 <span>
-<a href="https://github.com/Paper2Poster/Paper2Poster/stargazers"><img src="https://img.shields.io/github/stars/Paper2Poster/Paper2Poster?style=flat-square&labelColor=343b41" alt="Stars: 4104"></a>
+<a href="https://github.com/Paper2Poster/Paper2Poster/stargazers"><img src="https://img.shields.io/github/stars/Paper2Poster/Paper2Poster?style=flat-square&labelColor=343b41" alt="Stars: 4110"></a>
 <a href="https://github.com/Paper2Poster/Paper2Poster/network/members"><img src="https://img.shields.io/github/forks/Paper2Poster/Paper2Poster?style=flat-square&labelColor=343b41" alt="Forks: 290"></a>
 </span>
 </div><br/>
@@ -1349,7 +1359,7 @@
 <img src="https://avatars.githubusercontent.com/u/31992251?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/yuruotong1/autoMate">yuruotong1/autoMate</a> 🔥</strong> <br/><br/>
 <em>Like Manus, Computer Use Agent(CUA) and Omniparser, we are computer-using agents.AI-driven local automation assistant that uses natural language to make computers work by themselves</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-07</small><br/><small>🏷️ <code>agent</code> <code>ai</code> <code>computeruse</code> <code>deepseek</code> <code>manus</code> <code>ollama</code></small><br/><br/>
 <span>
-<a href="https://github.com/yuruotong1/autoMate/stargazers"><img src="https://img.shields.io/github/stars/yuruotong1/autoMate?style=flat-square&labelColor=343b41" alt="Stars: 4011"></a>
+<a href="https://github.com/yuruotong1/autoMate/stargazers"><img src="https://img.shields.io/github/stars/yuruotong1/autoMate?style=flat-square&labelColor=343b41" alt="Stars: 4012"></a>
 <a href="https://github.com/yuruotong1/autoMate/network/members"><img src="https://img.shields.io/github/forks/yuruotong1/autoMate?style=flat-square&labelColor=343b41" alt="Forks: 495"></a>
 </span>
 </div><br/>
@@ -1367,8 +1377,8 @@
 <img src="https://avatars.githubusercontent.com/u/152537519?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/superagent-ai/grok-cli">superagent-ai/grok-cli</a> 🔥</strong> <br/><br/>
 <em>An open-source coding agent for the Grok API</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-07-06</small><br/><small>🏷️ <code>agents</code> <code>ai</code> <code>cli</code> <code>code</code> <code>coding-agent</code> <code>grok</code></small><br/><br/>
 <span>
-<a href="https://github.com/superagent-ai/grok-cli/stargazers"><img src="https://img.shields.io/github/stars/superagent-ai/grok-cli?style=flat-square&labelColor=343b41" alt="Stars: 3531"></a>
-<a href="https://github.com/superagent-ai/grok-cli/network/members"><img src="https://img.shields.io/github/forks/superagent-ai/grok-cli?style=flat-square&labelColor=343b41" alt="Forks: 428"></a>
+<a href="https://github.com/superagent-ai/grok-cli/stargazers"><img src="https://img.shields.io/github/stars/superagent-ai/grok-cli?style=flat-square&labelColor=343b41" alt="Stars: 3533"></a>
+<a href="https://github.com/superagent-ai/grok-cli/network/members"><img src="https://img.shields.io/github/forks/superagent-ai/grok-cli?style=flat-square&labelColor=343b41" alt="Forks: 427"></a>
 </span>
 </div><br/>
 
@@ -1376,35 +1386,35 @@
 <img src="https://avatars.githubusercontent.com/u/173073912?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/Intelligent-Internet/ii-agent">Intelligent-Internet/ii-agent</a> 🔥</strong> <br/><br/>
 <em>II-Agent: a new open-source framework to build and deploy intelligent agents</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-08-16</small><br/><small>🏷️ <code>agent</code> <code>agentic-ai</code> <code>ai</code> <code>ai-agent</code> <code>ai-agent-framework</code> <code>llm</code></small><br/><br/>
 <span>
-<a href="https://github.com/Intelligent-Internet/ii-agent/stargazers"><img src="https://img.shields.io/github/stars/Intelligent-Internet/ii-agent?style=flat-square&labelColor=343b41" alt="Stars: 3402"></a>
+<a href="https://github.com/Intelligent-Internet/ii-agent/stargazers"><img src="https://img.shields.io/github/stars/Intelligent-Internet/ii-agent?style=flat-square&labelColor=343b41" alt="Stars: 3403"></a>
 <a href="https://github.com/Intelligent-Internet/ii-agent/network/members"><img src="https://img.shields.io/github/forks/Intelligent-Internet/ii-agent?style=flat-square&labelColor=343b41" alt="Forks: 525"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/120314019?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/metorial/metorial">metorial/metorial</a> 🔥</strong> <br/><br/>
-<em>Connect any AI model to 1200+ integrations (MCP, CLI, API)</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-12</small><br/><small>🏷️ <code>agent</code> <code>agentic-ai</code> <code>agentic-workflow</code> <code>container</code> <code>docker</code> <code>mcp</code></small><br/><br/>
+<em>Connect any AI model to 1200+ integrations (MCP, CLI, API)</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent</code> <code>agentic-ai</code> <code>agentic-workflow</code> <code>container</code> <code>docker</code> <code>mcp</code></small><br/><br/>
 <span>
-<a href="https://github.com/metorial/metorial/stargazers"><img src="https://img.shields.io/github/stars/metorial/metorial?style=flat-square&labelColor=343b41" alt="Stars: 3388"></a>
-<a href="https://github.com/metorial/metorial/network/members"><img src="https://img.shields.io/github/forks/metorial/metorial?style=flat-square&labelColor=343b41" alt="Forks: 375"></a>
-</span>
-</div><br/>
-
-<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
-<img src="https://avatars.githubusercontent.com/u/126733545?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/langchain-ai/social-media-agent">langchain-ai/social-media-agent</a> 🔥</strong> <br/><br/>
-<em>📲 An agent for sourcing, curating, and scheduling social media posts with human-in-the-loop.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-09</small><br/><br/>
-<span>
-<a href="https://github.com/langchain-ai/social-media-agent/stargazers"><img src="https://img.shields.io/github/stars/langchain-ai/social-media-agent?style=flat-square&labelColor=343b41" alt="Stars: 3093"></a>
-<a href="https://github.com/langchain-ai/social-media-agent/network/members"><img src="https://img.shields.io/github/forks/langchain-ai/social-media-agent?style=flat-square&labelColor=343b41" alt="Forks: 557"></a>
+<a href="https://github.com/metorial/metorial/stargazers"><img src="https://img.shields.io/github/stars/metorial/metorial?style=flat-square&labelColor=343b41" alt="Stars: 3389"></a>
+<a href="https://github.com/metorial/metorial/network/members"><img src="https://img.shields.io/github/forks/metorial/metorial?style=flat-square&labelColor=343b41" alt="Forks: 376"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/223140489?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/AgriciDaniel/claude-blog">AgriciDaniel/claude-blog</a> 🔥</strong> <br/><br/>
-<em>Free, open source blog writer for Claude Code. Researches current sources, writes answer-first posts for Google and AI answers, has an independent reviewer score each one out of 100 and ships only after five delivery gates. 32 skills, 30 /blog commands, 5 agents. Active development at AI-Marketing-Hub/claude-blog; public releases ship here.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent-skills</code> <code>ai</code> <code>ai-citations</code> <code>ai-content</code> <code>ai-marketing</code> <code>ai-marketing-hub</code></small><br/><br/>
+<em>Free, open source blog writer for Claude Code. Researches current sources, writes answer-first posts for Google and AI answers, has an independent reviewer score each one out of 100 and ships only after five delivery gates. 32 skills, 30 /blog commands, 5 agents. Active development at AI-Marketing-Hub/claude-blog; public releases ship here.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>agent-skills</code> <code>ai</code> <code>ai-citations</code> <code>ai-content</code> <code>ai-marketing</code> <code>ai-marketing-hub</code></small><br/><br/>
 <span>
-<a href="https://github.com/AgriciDaniel/claude-blog/stargazers"><img src="https://img.shields.io/github/stars/AgriciDaniel/claude-blog?style=flat-square&labelColor=343b41" alt="Stars: 3081"></a>
-<a href="https://github.com/AgriciDaniel/claude-blog/network/members"><img src="https://img.shields.io/github/forks/AgriciDaniel/claude-blog?style=flat-square&labelColor=343b41" alt="Forks: 522"></a>
+<a href="https://github.com/AgriciDaniel/claude-blog/stargazers"><img src="https://img.shields.io/github/stars/AgriciDaniel/claude-blog?style=flat-square&labelColor=343b41" alt="Stars: 3127"></a>
+<a href="https://github.com/AgriciDaniel/claude-blog/network/members"><img src="https://img.shields.io/github/forks/AgriciDaniel/claude-blog?style=flat-square&labelColor=343b41" alt="Forks: 528"></a>
+</span>
+</div><br/>
+
+<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
+<img src="https://avatars.githubusercontent.com/u/126733545?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/langchain-ai/social-media-agent">langchain-ai/social-media-agent</a> 🔥</strong> <code>⚠️ Archived</code><br/><br/>
+<em>📲 An agent for sourcing, curating, and scheduling social media posts with human-in-the-loop.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><br/>
+<span>
+<a href="https://github.com/langchain-ai/social-media-agent/stargazers"><img src="https://img.shields.io/github/stars/langchain-ai/social-media-agent?style=flat-square&labelColor=343b41" alt="Stars: 3094"></a>
+<a href="https://github.com/langchain-ai/social-media-agent/network/members"><img src="https://img.shields.io/github/forks/langchain-ai/social-media-agent?style=flat-square&labelColor=343b41" alt="Forks: 557"></a>
 </span>
 </div><br/>
 
@@ -1412,8 +1422,8 @@
 <img src="https://avatars.githubusercontent.com/u/27274029?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/chauncygu/collection-claude-code-source-code">chauncygu/collection-claude-code-source-code</a> 🔥</strong> <br/><br/>
 <em>🔥 A collection of the Claude Code open source</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-04-11</small><br/><br/>
 <span>
-<a href="https://github.com/chauncygu/collection-claude-code-source-code/stargazers"><img src="https://img.shields.io/github/stars/chauncygu/collection-claude-code-source-code?style=flat-square&labelColor=343b41" alt="Stars: 2880"></a>
-<a href="https://github.com/chauncygu/collection-claude-code-source-code/network/members"><img src="https://img.shields.io/github/forks/chauncygu/collection-claude-code-source-code?style=flat-square&labelColor=343b41" alt="Forks: 2444"></a>
+<a href="https://github.com/chauncygu/collection-claude-code-source-code/stargazers"><img src="https://img.shields.io/github/stars/chauncygu/collection-claude-code-source-code?style=flat-square&labelColor=343b41" alt="Stars: 2884"></a>
+<a href="https://github.com/chauncygu/collection-claude-code-source-code/network/members"><img src="https://img.shields.io/github/forks/chauncygu/collection-claude-code-source-code?style=flat-square&labelColor=343b41" alt="Forks: 2441"></a>
 </span>
 </div><br/>
 
@@ -1421,8 +1431,8 @@
 <img src="https://avatars.githubusercontent.com/u/20087438?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/1rgs/nanocode">1rgs/nanocode</a> 🔥</strong> <br/><br/>
 <em>Minimal Claude Code alternative. Single Python file, zero dependencies, ~250 lines.</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-01-14</small><br/><br/>
 <span>
-<a href="https://github.com/1rgs/nanocode/stargazers"><img src="https://img.shields.io/github/stars/1rgs/nanocode?style=flat-square&labelColor=343b41" alt="Stars: 2854"></a>
-<a href="https://github.com/1rgs/nanocode/network/members"><img src="https://img.shields.io/github/forks/1rgs/nanocode?style=flat-square&labelColor=343b41" alt="Forks: 286"></a>
+<a href="https://github.com/1rgs/nanocode/stargazers"><img src="https://img.shields.io/github/stars/1rgs/nanocode?style=flat-square&labelColor=343b41" alt="Stars: 2856"></a>
+<a href="https://github.com/1rgs/nanocode/network/members"><img src="https://img.shields.io/github/forks/1rgs/nanocode?style=flat-square&labelColor=343b41" alt="Forks: 287"></a>
 </span>
 </div><br/>
 
@@ -1430,8 +1440,8 @@
 <img src="https://avatars.githubusercontent.com/u/1448366?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/achimala/dream-loop">achimala/dream-loop</a> 🔥</strong> <br/><br/>
 <em>Agent skill for impressive 3D visuals using Blender + image gen + subagent critic</em><br/><small><code>JavaScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-02</small><br/><br/>
 <span>
-<a href="https://github.com/achimala/dream-loop/stargazers"><img src="https://img.shields.io/github/stars/achimala/dream-loop?style=flat-square&labelColor=343b41" alt="Stars: 2779"></a>
-<a href="https://github.com/achimala/dream-loop/network/members"><img src="https://img.shields.io/github/forks/achimala/dream-loop?style=flat-square&labelColor=343b41" alt="Forks: 266"></a>
+<a href="https://github.com/achimala/dream-loop/stargazers"><img src="https://img.shields.io/github/stars/achimala/dream-loop?style=flat-square&labelColor=343b41" alt="Stars: 2812"></a>
+<a href="https://github.com/achimala/dream-loop/network/members"><img src="https://img.shields.io/github/forks/achimala/dream-loop?style=flat-square&labelColor=343b41" alt="Forks: 270"></a>
 </span>
 </div><br/>
 
@@ -1439,17 +1449,17 @@
 <img src="https://avatars.githubusercontent.com/u/219277434?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/QoderAI/better-harness">QoderAI/better-harness</a> 🔥</strong> <br/><br/>
 <em>An open-source Harness Engineering platform for coding agents—define harnesses as code, run controlled experiments, inspect evidence, and compare outcomes. Turn task evidence into actionable team and organization insights.</em><br/><small><code>JavaScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-11-11</small><br/><small>🏷️ <code>agent-plugin</code> <code>claude-code</code> <code>codex</code> <code>cursor</code> <code>harness-design</code> <code>harness-engineering</code></small><br/><br/>
 <span>
-<a href="https://github.com/QoderAI/better-harness/stargazers"><img src="https://img.shields.io/github/stars/QoderAI/better-harness?style=flat-square&labelColor=343b41" alt="Stars: 2499"></a>
+<a href="https://github.com/QoderAI/better-harness/stargazers"><img src="https://img.shields.io/github/stars/QoderAI/better-harness?style=flat-square&labelColor=343b41" alt="Stars: 2500"></a>
 <a href="https://github.com/QoderAI/better-harness/network/members"><img src="https://img.shields.io/github/forks/QoderAI/better-harness?style=flat-square&labelColor=343b41" alt="Forks: 215"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/132681217?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/OpenAdaptAI/OpenAdapt">OpenAdaptAI/OpenAdapt</a> 🔥</strong> <br/><br/>
-<em>Compile, verify, and self-heal any GUI workflow or AI agent. 0% silent errors, Ed25519 receipts, 1,000x cheaper &amp; 5x faster once compiled.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent-harness</code> <code>ai-agents</code> <code>browser-automation</code> <code>claude-code</code> <code>codex</code> <code>computer-use</code></small><br/><br/>
+<em>Compile, verify, and self-heal any GUI workflow or AI agent. 0% silent errors, Ed25519 receipts, 1,000x cheaper &amp; 5x faster once compiled.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>agent-harness</code> <code>ai-agents</code> <code>browser-automation</code> <code>claude-code</code> <code>codex</code> <code>computer-use</code></small><br/><br/>
 <span>
-<a href="https://github.com/OpenAdaptAI/OpenAdapt/stargazers"><img src="https://img.shields.io/github/stars/OpenAdaptAI/OpenAdapt?style=flat-square&labelColor=343b41" alt="Stars: 1925"></a>
-<a href="https://github.com/OpenAdaptAI/OpenAdapt/network/members"><img src="https://img.shields.io/github/forks/OpenAdaptAI/OpenAdapt?style=flat-square&labelColor=343b41" alt="Forks: 286"></a>
+<a href="https://github.com/OpenAdaptAI/OpenAdapt/stargazers"><img src="https://img.shields.io/github/stars/OpenAdaptAI/OpenAdapt?style=flat-square&labelColor=343b41" alt="Stars: 1932"></a>
+<a href="https://github.com/OpenAdaptAI/OpenAdapt/network/members"><img src="https://img.shields.io/github/forks/OpenAdaptAI/OpenAdapt?style=flat-square&labelColor=343b41" alt="Forks: 289"></a>
 </span>
 </div><br/>
 
@@ -1457,16 +1467,16 @@
 <img src="https://avatars.githubusercontent.com/u/6154722?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/microsoft/Mage">microsoft/Mage</a> 🔥</strong> <br/><br/>
 <em>No description provided.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-11-02</small><br/><small>🏷️ <code>computer-use</code> <code>computer-use-agent</code> <code>flow-matching</code> <code>gui-agent</code> <code>image-editing</code> <code>microsoft</code></small><br/><br/>
 <span>
-<a href="https://github.com/microsoft/Mage/stargazers"><img src="https://img.shields.io/github/stars/microsoft/Mage?style=flat-square&labelColor=343b41" alt="Stars: 1815"></a>
-<a href="https://github.com/microsoft/Mage/network/members"><img src="https://img.shields.io/github/forks/microsoft/Mage?style=flat-square&labelColor=343b41" alt="Forks: 186"></a>
+<a href="https://github.com/microsoft/Mage/stargazers"><img src="https://img.shields.io/github/stars/microsoft/Mage?style=flat-square&labelColor=343b41" alt="Stars: 1817"></a>
+<a href="https://github.com/microsoft/Mage/network/members"><img src="https://img.shields.io/github/forks/microsoft/Mage?style=flat-square&labelColor=343b41" alt="Forks: 187"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/268502891?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/Twigpine/zero">Twigpine/zero</a> 🔥</strong> <br/><br/>
-<em>The coding agent that answers to you, your model, your machine, your rules.</em><br/><small><code>Go</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-12</small><br/><small>🏷️ <code>ai</code> <code>ai-agent</code> <code>anthropic</code> <code>cli</code> <code>code-assistant</code> <code>coding-agent</code></small><br/><br/>
+<em>The coding agent that answers to you, your model, your machine, your rules.</em><br/><small><code>Go</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>ai</code> <code>ai-agent</code> <code>anthropic</code> <code>cli</code> <code>code-assistant</code> <code>coding-agent</code></small><br/><br/>
 <span>
-<a href="https://github.com/Twigpine/zero/stargazers"><img src="https://img.shields.io/github/stars/Twigpine/zero?style=flat-square&labelColor=343b41" alt="Stars: 1792"></a>
+<a href="https://github.com/Twigpine/zero/stargazers"><img src="https://img.shields.io/github/stars/Twigpine/zero?style=flat-square&labelColor=343b41" alt="Stars: 1793"></a>
 <a href="https://github.com/Twigpine/zero/network/members"><img src="https://img.shields.io/github/forks/Twigpine/zero?style=flat-square&labelColor=343b41" alt="Forks: 217"></a>
 </span>
 </div><br/>
@@ -1475,7 +1485,7 @@
 <img src="https://avatars.githubusercontent.com/u/28316913?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/NirDiamant/Controllable-RAG-Agent">NirDiamant/Controllable-RAG-Agent</a> 🔥</strong> <br/><br/>
 <em>This repository provides an advanced Retrieval-Augmented Generation (RAG) solution for complex question answering. It uses sophisticated graph based algorithm to handle the tasks.</em><br/><small><code>Jupyter Notebook</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-01</small><br/><small>🏷️ <code>advanced-rag</code> <code>agent</code> <code>genai</code> <code>langchain</code> <code>langgraph</code> <code>llm</code></small><br/><br/>
 <span>
-<a href="https://github.com/NirDiamant/Controllable-RAG-Agent/stargazers"><img src="https://img.shields.io/github/stars/NirDiamant/Controllable-RAG-Agent?style=flat-square&labelColor=343b41" alt="Stars: 1644"></a>
+<a href="https://github.com/NirDiamant/Controllable-RAG-Agent/stargazers"><img src="https://img.shields.io/github/stars/NirDiamant/Controllable-RAG-Agent?style=flat-square&labelColor=343b41" alt="Stars: 1643"></a>
 <a href="https://github.com/NirDiamant/Controllable-RAG-Agent/network/members"><img src="https://img.shields.io/github/forks/NirDiamant/Controllable-RAG-Agent?style=flat-square&labelColor=343b41" alt="Forks: 273"></a>
 </span>
 </div><br/>
@@ -1484,13 +1494,13 @@
 <img src="https://avatars.githubusercontent.com/u/797193?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/nvk/llm-wiki">nvk/llm-wiki</a> 🔥</strong> <br/><br/>
 <em>LLM-compiled knowledge bases for any AI agent. Parallel multi-agent research, thesis-driven investigation, source ingestion, wiki compilation, querying, and artifact generation.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-10-25</small><br/><small>🏷️ <code>agentic-ai</code> <code>agentic-skills</code> <code>agentic-workflow</code> <code>claude-code</code> <code>codex</code> <code>llm</code></small><br/><br/>
 <span>
-<a href="https://github.com/nvk/llm-wiki/stargazers"><img src="https://img.shields.io/github/stars/nvk/llm-wiki?style=flat-square&labelColor=343b41" alt="Stars: 1609"></a>
+<a href="https://github.com/nvk/llm-wiki/stargazers"><img src="https://img.shields.io/github/stars/nvk/llm-wiki?style=flat-square&labelColor=343b41" alt="Stars: 1615"></a>
 <a href="https://github.com/nvk/llm-wiki/network/members"><img src="https://img.shields.io/github/forks/nvk/llm-wiki?style=flat-square&labelColor=343b41" alt="Forks: 148"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
-<img src="https://avatars.githubusercontent.com/u/126733545?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/langchain-ai/langgraph-swarm-py">langchain-ai/langgraph-swarm-py</a> 🔥</strong> <br/><br/>
+<img src="https://avatars.githubusercontent.com/u/126733545?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/langchain-ai/langgraph-swarm-py">langchain-ai/langgraph-swarm-py</a> 🔥</strong> <code>⚠️ Archived</code><br/><br/>
 <em>For your multi-agent needs</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-03</small><br/><small>🏷️ <code>agents</code> <code>langgraph</code> <code>llms</code> <code>multiagent</code> <code>multiagent-systems</code> <code>python</code></small><br/><br/>
 <span>
 <a href="https://github.com/langchain-ai/langgraph-swarm-py/stargazers"><img src="https://img.shields.io/github/stars/langchain-ai/langgraph-swarm-py?style=flat-square&labelColor=343b41" alt="Stars: 1607"></a>
@@ -1502,8 +1512,8 @@
 <img src="https://avatars.githubusercontent.com/u/170677839?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/crewAIInc/crewAI-tools">crewAIInc/crewAI-tools</a> 🔥</strong> <code>⚠️ Archived</code><br/><br/>
 <em>Extend the capabilities of your CrewAI agents with Tools</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2025-10-23</small><br/><small>🏷️ <code>ai</code> <code>aiagents</code> <code>crewai</code> <code>crewai-tools</code></small><br/><br/>
 <span>
-<a href="https://github.com/crewAIInc/crewAI-tools/stargazers"><img src="https://img.shields.io/github/stars/crewAIInc/crewAI-tools?style=flat-square&labelColor=343b41" alt="Stars: 1490"></a>
-<a href="https://github.com/crewAIInc/crewAI-tools/network/members"><img src="https://img.shields.io/github/forks/crewAIInc/crewAI-tools?style=flat-square&labelColor=343b41" alt="Forks: 559"></a>
+<a href="https://github.com/crewAIInc/crewAI-tools/stargazers"><img src="https://img.shields.io/github/stars/crewAIInc/crewAI-tools?style=flat-square&labelColor=343b41" alt="Stars: 1489"></a>
+<a href="https://github.com/crewAIInc/crewAI-tools/network/members"><img src="https://img.shields.io/github/forks/crewAIInc/crewAI-tools?style=flat-square&labelColor=343b41" alt="Forks: 560"></a>
 </span>
 </div><br/>
 
@@ -1511,7 +1521,7 @@
 <img src="https://avatars.githubusercontent.com/u/127754094?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/myshell-ai/AIlice">myshell-ai/AIlice</a> 🔥</strong> <br/><br/>
 <em>AIlice is a fully autonomous, general-purpose AI agent.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2025-08-18</small><br/><small>🏷️ <code>agent</code> <code>ai</code> <code>llm</code> <code>llm-agent</code></small><br/><br/>
 <span>
-<a href="https://github.com/myshell-ai/AIlice/stargazers"><img src="https://img.shields.io/github/stars/myshell-ai/AIlice?style=flat-square&labelColor=343b41" alt="Stars: 1423"></a>
+<a href="https://github.com/myshell-ai/AIlice/stargazers"><img src="https://img.shields.io/github/stars/myshell-ai/AIlice?style=flat-square&labelColor=343b41" alt="Stars: 1425"></a>
 <a href="https://github.com/myshell-ai/AIlice/network/members"><img src="https://img.shields.io/github/forks/myshell-ai/AIlice?style=flat-square&labelColor=343b41" alt="Forks: 210"></a>
 </span>
 </div><br/>
@@ -1520,7 +1530,7 @@
 <img src="https://avatars.githubusercontent.com/u/164897710?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/soongenwong/claudecode">soongenwong/claudecode</a> 🔥</strong> <br/><br/>
 <em>Open Source ClaudeCode Leaked. Same functionalities as Claude Code by Anthropic. Written in Rust, Ready to use immediately for free.</em><br/><small><code>Rust</code> &nbsp;•&nbsp; 🕒 Updated 2026-06-21</small><br/><small>🏷️ <code>agentic-ai</code> <code>anthropic</code> <code>claude-code</code> <code>coding</code> <code>free</code> <code>functionality</code></small><br/><br/>
 <span>
-<a href="https://github.com/soongenwong/claudecode/stargazers"><img src="https://img.shields.io/github/stars/soongenwong/claudecode?style=flat-square&labelColor=343b41" alt="Stars: 1227"></a>
+<a href="https://github.com/soongenwong/claudecode/stargazers"><img src="https://img.shields.io/github/stars/soongenwong/claudecode?style=flat-square&labelColor=343b41" alt="Stars: 1228"></a>
 <a href="https://github.com/soongenwong/claudecode/network/members"><img src="https://img.shields.io/github/forks/soongenwong/claudecode?style=flat-square&labelColor=343b41" alt="Forks: 420"></a>
 </span>
 </div><br/>
@@ -1530,7 +1540,7 @@
 <em>Salesforce Enterprise Deep Research</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-10-26</small><br/><small>🏷️ <code>deep-research-agent</code> <code>e2b</code> <code>fastapi</code> <code>langchain</code> <code>llm-benchmarking</code> <code>multi-agent-systems</code></small><br/><br/>
 <span>
 <a href="https://github.com/SalesforceAIResearch/enterprise-deep-research/stargazers"><img src="https://img.shields.io/github/stars/SalesforceAIResearch/enterprise-deep-research?style=flat-square&labelColor=343b41" alt="Stars: 1226"></a>
-<a href="https://github.com/SalesforceAIResearch/enterprise-deep-research/network/members"><img src="https://img.shields.io/github/forks/SalesforceAIResearch/enterprise-deep-research?style=flat-square&labelColor=343b41" alt="Forks: 194"></a>
+<a href="https://github.com/SalesforceAIResearch/enterprise-deep-research/network/members"><img src="https://img.shields.io/github/forks/SalesforceAIResearch/enterprise-deep-research?style=flat-square&labelColor=343b41" alt="Forks: 193"></a>
 </span>
 </div><br/>
 
@@ -1538,17 +1548,17 @@
 <img src="https://avatars.githubusercontent.com/u/205874579?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/browserable/browserable">browserable/browserable</a> 🔥</strong> <br/><br/>
 <em>Open source and self-hostable browser automation library for AI agents</em><br/><small><code>JavaScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2025-08-27</small><br/><small>🏷️ <code>ai-agents</code> <code>ai-tools</code> <code>browser-automation</code> <code>browser-use</code> <code>browser-use-js</code> <code>deep-research</code></small><br/><br/>
 <span>
-<a href="https://github.com/browserable/browserable/stargazers"><img src="https://img.shields.io/github/stars/browserable/browserable?style=flat-square&labelColor=343b41" alt="Stars: 1223"></a>
-<a href="https://github.com/browserable/browserable/network/members"><img src="https://img.shields.io/github/forks/browserable/browserable?style=flat-square&labelColor=343b41" alt="Forks: 104"></a>
+<a href="https://github.com/browserable/browserable/stargazers"><img src="https://img.shields.io/github/stars/browserable/browserable?style=flat-square&labelColor=343b41" alt="Stars: 1222"></a>
+<a href="https://github.com/browserable/browserable/network/members"><img src="https://img.shields.io/github/forks/browserable/browserable?style=flat-square&labelColor=343b41" alt="Forks: 103"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/252050005?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/AgentWorkforce/relay">AgentWorkforce/relay</a> 🔥</strong> <br/><br/>
-<em>Infrastructure for coding agents</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent</code> <code>agent-collaboration</code> <code>agent-communication</code> <code>agent-skills</code> <code>agentic-ai</code> <code>agents</code></small><br/><br/>
+<em>Infrastructure for coding agents</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-16</small><br/><small>🏷️ <code>agent</code> <code>agent-collaboration</code> <code>agent-communication</code> <code>agent-skills</code> <code>agentic-ai</code> <code>agents</code></small><br/><br/>
 <span>
-<a href="https://github.com/AgentWorkforce/relay/stargazers"><img src="https://img.shields.io/github/stars/AgentWorkforce/relay?style=flat-square&labelColor=343b41" alt="Stars: 1186"></a>
-<a href="https://github.com/AgentWorkforce/relay/network/members"><img src="https://img.shields.io/github/forks/AgentWorkforce/relay?style=flat-square&labelColor=343b41" alt="Forks: 112"></a>
+<a href="https://github.com/AgentWorkforce/relay/stargazers"><img src="https://img.shields.io/github/stars/AgentWorkforce/relay?style=flat-square&labelColor=343b41" alt="Stars: 1193"></a>
+<a href="https://github.com/AgentWorkforce/relay/network/members"><img src="https://img.shields.io/github/forks/AgentWorkforce/relay?style=flat-square&labelColor=343b41" alt="Forks: 116"></a>
 </span>
 </div><br/>
 
@@ -1557,7 +1567,16 @@
 <em>Python library for Agentic Document Extraction (ADE).</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-11-18</small><br/><br/>
 <span>
 <a href="https://github.com/landing-ai/ade-python/stargazers"><img src="https://img.shields.io/github/stars/landing-ai/ade-python?style=flat-square&labelColor=343b41" alt="Stars: 1047"></a>
-<a href="https://github.com/landing-ai/ade-python/network/members"><img src="https://img.shields.io/github/forks/landing-ai/ade-python?style=flat-square&labelColor=343b41" alt="Forks: 168"></a>
+<a href="https://github.com/landing-ai/ade-python/network/members"><img src="https://img.shields.io/github/forks/landing-ai/ade-python?style=flat-square&labelColor=343b41" alt="Forks: 167"></a>
+</span>
+</div><br/>
+
+<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
+<img src="https://avatars.githubusercontent.com/u/6154722?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/microsoft/Agensh">microsoft/Agensh</a> 🔥</strong> <br/><br/>
+<em>Multiagent Intelligence at Scale</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><br/>
+<span>
+<a href="https://github.com/microsoft/Agensh/stargazers"><img src="https://img.shields.io/github/stars/microsoft/Agensh?style=flat-square&labelColor=343b41" alt="Stars: 1037"></a>
+<a href="https://github.com/microsoft/Agensh/network/members"><img src="https://img.shields.io/github/forks/microsoft/Agensh?style=flat-square&labelColor=343b41" alt="Forks: 127"></a>
 </span>
 </div><br/>
 
@@ -1567,15 +1586,6 @@
 <span>
 <a href="https://github.com/hrithikkoduri/WebRover/stargazers"><img src="https://img.shields.io/github/stars/hrithikkoduri/WebRover?style=flat-square&labelColor=343b41" alt="Stars: 1024"></a>
 <a href="https://github.com/hrithikkoduri/WebRover/network/members"><img src="https://img.shields.io/github/forks/hrithikkoduri/WebRover?style=flat-square&labelColor=343b41" alt="Forks: 178"></a>
-</span>
-</div><br/>
-
-<div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
-<img src="https://avatars.githubusercontent.com/u/6154722?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/microsoft/Agensh">microsoft/Agensh</a> 🔥</strong> <br/><br/>
-<em>Multiagent Intelligence at Scale</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-07</small><br/><br/>
-<span>
-<a href="https://github.com/microsoft/Agensh/stargazers"><img src="https://img.shields.io/github/stars/microsoft/Agensh?style=flat-square&labelColor=343b41" alt="Stars: 1020"></a>
-<a href="https://github.com/microsoft/Agensh/network/members"><img src="https://img.shields.io/github/forks/microsoft/Agensh?style=flat-square&labelColor=343b41" alt="Forks: 125"></a>
 </span>
 </div><br/>
 
@@ -1590,10 +1600,10 @@
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/22479449?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/MicrosoftDocs/Agent-Skills">MicrosoftDocs/Agent-Skills</a> </strong> <br/><br/>
-<em>Curated Agent Skills for Microsoft &amp; Azure – giving AI coding assistants structured, real-time expertise from Microsoft Learn docs.</em><br/><small>⚖️ CC-BY-4.0 &nbsp;•&nbsp; 🕒 Updated 2026-11-09</small><br/><small>🏷️ <code>agent</code> <code>agent-skills</code> <code>agentic-skills</code> <code>agentskill</code> <code>ai</code> <code>ai-agents</code></small><br/><br/>
+<em>Curated Agent Skills for Microsoft &amp; Azure – giving AI coding assistants structured, real-time expertise from Microsoft Learn docs.</em><br/><small>⚖️ CC-BY-4.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>agent</code> <code>agent-skills</code> <code>agentic-skills</code> <code>agentskill</code> <code>ai</code> <code>ai-agents</code></small><br/><br/>
 <span>
 <a href="https://github.com/MicrosoftDocs/Agent-Skills/stargazers"><img src="https://img.shields.io/github/stars/MicrosoftDocs/Agent-Skills?style=flat-square&labelColor=343b41" alt="Stars: 840"></a>
-<a href="https://github.com/MicrosoftDocs/Agent-Skills/network/members"><img src="https://img.shields.io/github/forks/MicrosoftDocs/Agent-Skills?style=flat-square&labelColor=343b41" alt="Forks: 134"></a>
+<a href="https://github.com/MicrosoftDocs/Agent-Skills/network/members"><img src="https://img.shields.io/github/forks/MicrosoftDocs/Agent-Skills?style=flat-square&labelColor=343b41" alt="Forks: 135"></a>
 </span>
 </div><br/>
 
@@ -1601,26 +1611,26 @@
 <img src="https://avatars.githubusercontent.com/u/195963520?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/temporal-community/temporal-ai-agent">temporal-community/temporal-ai-agent</a> </strong> <br/><br/>
 <em>This demo shows a multi-turn conversation with an AI agent running inside a Temporal workflow.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-03-27</small><br/><br/>
 <span>
-<a href="https://github.com/temporal-community/temporal-ai-agent/stargazers"><img src="https://img.shields.io/github/stars/temporal-community/temporal-ai-agent?style=flat-square&labelColor=343b41" alt="Stars: 802"></a>
+<a href="https://github.com/temporal-community/temporal-ai-agent/stargazers"><img src="https://img.shields.io/github/stars/temporal-community/temporal-ai-agent?style=flat-square&labelColor=343b41" alt="Stars: 803"></a>
 <a href="https://github.com/temporal-community/temporal-ai-agent/network/members"><img src="https://img.shields.io/github/forks/temporal-community/temporal-ai-agent?style=flat-square&labelColor=343b41" alt="Forks: 194"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/126733545?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/langchain-ai/agentevals">langchain-ai/agentevals</a> </strong> <br/><br/>
-<em>Readymade evaluators for agent trajectories</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-07-14</small><br/><br/>
+<em>Readymade evaluators for agent trajectories</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-14</small><br/><br/>
 <span>
-<a href="https://github.com/langchain-ai/agentevals/stargazers"><img src="https://img.shields.io/github/stars/langchain-ai/agentevals?style=flat-square&labelColor=343b41" alt="Stars: 767"></a>
-<a href="https://github.com/langchain-ai/agentevals/network/members"><img src="https://img.shields.io/github/forks/langchain-ai/agentevals?style=flat-square&labelColor=343b41" alt="Forks: 73"></a>
+<a href="https://github.com/langchain-ai/agentevals/stargazers"><img src="https://img.shields.io/github/stars/langchain-ai/agentevals?style=flat-square&labelColor=343b41" alt="Stars: 771"></a>
+<a href="https://github.com/langchain-ai/agentevals/network/members"><img src="https://img.shields.io/github/forks/langchain-ai/agentevals?style=flat-square&labelColor=343b41" alt="Forks: 75"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/245669230?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/runesleo/quietharness">runesleo/quietharness</a> </strong> <br/><br/>
-<em>QuietHarness — AI 一人公司操作系统（AI One-Person Company OS）：机会研究、产品研发、内容生产、Agent 协作的开源工具与工作流。</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-04</small><br/><small>🏷️ <code>agent-harness</code> <code>agent-workflow</code> <code>ai-agents</code> <code>claude-code</code> <code>codex</code> <code>cursor</code></small><br/><br/>
+<em>QuietHarness — AI 一人公司操作系统（AI One-Person Company OS）：机会研究、产品研发、内容生产、Agent 协作的开源工具与工作流。</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>agent-harness</code> <code>agent-workflow</code> <code>ai-agents</code> <code>claude-code</code> <code>codex</code> <code>cursor</code></small><br/><br/>
 <span>
 <a href="https://github.com/runesleo/quietharness/stargazers"><img src="https://img.shields.io/github/stars/runesleo/quietharness?style=flat-square&labelColor=343b41" alt="Stars: 716"></a>
-<a href="https://github.com/runesleo/quietharness/network/members"><img src="https://img.shields.io/github/forks/runesleo/quietharness?style=flat-square&labelColor=343b41" alt="Forks: 87"></a>
+<a href="https://github.com/runesleo/quietharness/network/members"><img src="https://img.shields.io/github/forks/runesleo/quietharness?style=flat-square&labelColor=343b41" alt="Forks: 86"></a>
 </span>
 </div><br/>
 
@@ -1691,7 +1701,7 @@
 <img src="https://avatars.githubusercontent.com/u/224983506?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/Oqura-ai/deepdoc">Oqura-ai/deepdoc</a> </strong> <br/><br/>
 <em>Deep research tool for local knowledge base.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-09-26</small><br/><small>🏷️ <code>agentic-ai</code> <code>deepresearch</code> <code>jev</code> <code>jev-ai</code> <code>jev-api</code> <code>jev-model</code></small><br/><br/>
 <span>
-<a href="https://github.com/Oqura-ai/deepdoc/stargazers"><img src="https://img.shields.io/github/stars/Oqura-ai/deepdoc?style=flat-square&labelColor=343b41" alt="Stars: 322"></a>
+<a href="https://github.com/Oqura-ai/deepdoc/stargazers"><img src="https://img.shields.io/github/stars/Oqura-ai/deepdoc?style=flat-square&labelColor=343b41" alt="Stars: 323"></a>
 <a href="https://github.com/Oqura-ai/deepdoc/network/members"><img src="https://img.shields.io/github/forks/Oqura-ai/deepdoc?style=flat-square&labelColor=343b41" alt="Forks: 46"></a>
 </span>
 </div><br/>
@@ -1770,10 +1780,10 @@
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/219069643?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/ahwurm/localharness">ahwurm/localharness</a> </strong> <br/><br/>
-<em>An open-source, coding agent harness designed specifically for local LLMs. Designed as everything a user needs to jumpstart their own harness (detailed event steams, logs, and performance data)  or quickly replace closed source one (featuring out of the box plugins for web search, image gen, memory, auto research and more in dev).</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-13</small><br/><small>🏷️ <code>agent</code> <code>agent-framework</code> <code>agent-harness</code> <code>agentic-ai</code> <code>ai-agents</code> <code>claude</code></small><br/><br/>
+<em>An open-source, coding agent harness designed specifically for local LLMs. Designed as everything a user needs to jumpstart their own harness (detailed event steams, logs, and performance data)  or quickly replace closed source one (featuring out of the box plugins for web search, image gen, memory, auto research and more in dev).</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-15</small><br/><small>🏷️ <code>agent</code> <code>agent-framework</code> <code>agent-harness</code> <code>agentic-ai</code> <code>ai-agents</code> <code>claude</code></small><br/><br/>
 <span>
 <a href="https://github.com/ahwurm/localharness/stargazers"><img src="https://img.shields.io/github/stars/ahwurm/localharness?style=flat-square&labelColor=343b41" alt="Stars: 87"></a>
-<a href="https://github.com/ahwurm/localharness/network/members"><img src="https://img.shields.io/github/forks/ahwurm/localharness?style=flat-square&labelColor=343b41" alt="Forks: 10"></a>
+<a href="https://github.com/ahwurm/localharness/network/members"><img src="https://img.shields.io/github/forks/ahwurm/localharness?style=flat-square&labelColor=343b41" alt="Forks: 11"></a>
 </span>
 </div><br/>
 
