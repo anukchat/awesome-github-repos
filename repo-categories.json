@@ -443,6 +443,7 @@
   "landing-ai/ade-cli": "Computer Vision & Image Generation",
   "landing-ai/ade-python": "AI Agents & Multi-Agent Systems",
   "landing-ai/agentic-doc": "AI Agents & Multi-Agent Systems",
+  "langbot-app/LangBot": "Retrieval-Augmented Generation (RAG)",
   "langchain-ai/agent-protocol": "AI Agents & Multi-Agent Systems",
   "langchain-ai/agentevals": "AI Agents & Multi-Agent Systems",
   "langchain-ai/data-enrichment": "Data Engineering & Pipelines",
