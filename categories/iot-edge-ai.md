@@ -8,13 +8,13 @@
 
 | Repository | Stars | Language | Updated | Description |
 | :--- | ---: | :--- | :--- | :--- |
-| [**ruvnet/RuView**](https://github.com/ruvnet/RuView) | ⭐ 108k | Rust | 2026-12-19 | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign... |
-| [**microsoft/IoT-For-Beginners**](https://github.com/microsoft/IoT-For-Beginners) | ⭐ 17k | Jupyter Notebook | 2026-12-19 | 12 Weeks, 24 Lessons, IoT for All! |
+| [**ruvnet/RuView**](https://github.com/ruvnet/RuView) | ⭐ 109k | Rust | 2026-12-22 | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign... |
+| [**microsoft/IoT-For-Beginners**](https://github.com/microsoft/IoT-For-Beginners) | ⭐ 17k | Jupyter Notebook | 2026-12-20 | 12 Weeks, 24 Lessons, IoT for All! |
 | [**openinterpreter/01**](https://github.com/openinterpreter/01) | ⭐ 5.2k | Python | 2024-11-01 | The #1 open-source voice interface for desktop, mobile, and ESP32 chips. |
 | [**cpaczek/skylight**](https://github.com/cpaczek/skylight) | ⭐ 3.5k | TypeScript | 2026-10-17 | Project the aircraft passing overhead onto your ceiling in real time, from an RTL-SDR... |
 | [**adamcohenhillel/ADeus**](https://github.com/adamcohenhillel/ADeus) | ⭐ 3.4k | TypeScript | 2024-04-22 | An open source AI wearable device that captures what you say and hear in the real wor... |
 | [**DaveBben/esp32-llm**](https://github.com/DaveBben/esp32-llm) | ⭐ 679 | C | 2024-09-04 | Running a LLM on the ESP32 |
-| [**ai-hpc/ai-hardware-engineer-roadmap**](https://github.com/ai-hpc/ai-hardware-engineer-roadmap) | ⭐ 324 | Python | 2026-12-18 | Master AI inference, AI agent harness systems, and hardware engineering — then design... |
+| [**ai-hpc/ai-hardware-engineer-roadmap**](https://github.com/ai-hpc/ai-hardware-engineer-roadmap) | ⭐ 326 | Python | 2026-12-21 | Master AI inference, AI agent harness systems, and hardware engineering — then design... |
 | [**anukchat/postbot**](https://github.com/anukchat/postbot) | ⭐ 1 | Python | 2026-01-02 | Agent based system for automatic blogs generation using twitter bookmarks and tweet r... |
 
 </details>
@@ -23,19 +23,19 @@
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/2934394?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/ruvnet/RuView">ruvnet/RuView</a> 🔥🔥🔥</strong> <br/><br/>
-<em>π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-19</small><br/><small>🏷️ <code>claude</code> <code>claude-code</code> <code>esp32</code> <code>firmware</code> <code>home-assistant</code> <code>home-automation</code></small><br/><br/>
+<em>π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-22</small><br/><small>🏷️ <code>claude</code> <code>claude-code</code> <code>esp32</code> <code>firmware</code> <code>home-assistant</code> <code>home-automation</code></small><br/><br/>
 <span>
-<a href="https://github.com/ruvnet/RuView/stargazers"><img src="https://img.shields.io/github/stars/ruvnet/RuView?style=flat-square&labelColor=343b41" alt="Stars: 107733"></a>
-<a href="https://github.com/ruvnet/RuView/network/members"><img src="https://img.shields.io/github/forks/ruvnet/RuView?style=flat-square&labelColor=343b41" alt="Forks: 14026"></a>
+<a href="https://github.com/ruvnet/RuView/stargazers"><img src="https://img.shields.io/github/stars/ruvnet/RuView?style=flat-square&labelColor=343b41" alt="Stars: 108858"></a>
+<a href="https://github.com/ruvnet/RuView/network/members"><img src="https://img.shields.io/github/forks/ruvnet/RuView?style=flat-square&labelColor=343b41" alt="Forks: 14081"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/6154722?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/microsoft/IoT-For-Beginners">microsoft/IoT-For-Beginners</a> 🔥🔥</strong> <br/><br/>
-<em>12 Weeks, 24 Lessons, IoT for All!</em><br/><small><code>Jupyter Notebook</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-19</small><br/><small>🏷️ <code>cpp</code> <code>hacktoberfest</code> <code>iot</code> <code>iot-device</code> <code>iot-edge</code> <code>microcontroller</code></small><br/><br/>
+<em>12 Weeks, 24 Lessons, IoT for All!</em><br/><small><code>Jupyter Notebook</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-20</small><br/><small>🏷️ <code>cpp</code> <code>hacktoberfest</code> <code>iot</code> <code>iot-device</code> <code>iot-edge</code> <code>microcontroller</code></small><br/><br/>
 <span>
-<a href="https://github.com/microsoft/IoT-For-Beginners/stargazers"><img src="https://img.shields.io/github/stars/microsoft/IoT-For-Beginners?style=flat-square&labelColor=343b41" alt="Stars: 17258"></a>
-<a href="https://github.com/microsoft/IoT-For-Beginners/network/members"><img src="https://img.shields.io/github/forks/microsoft/IoT-For-Beginners?style=flat-square&labelColor=343b41" alt="Forks: 2978"></a>
+<a href="https://github.com/microsoft/IoT-For-Beginners/stargazers"><img src="https://img.shields.io/github/stars/microsoft/IoT-For-Beginners?style=flat-square&labelColor=343b41" alt="Stars: 17264"></a>
+<a href="https://github.com/microsoft/IoT-For-Beginners/network/members"><img src="https://img.shields.io/github/forks/microsoft/IoT-For-Beginners?style=flat-square&labelColor=343b41" alt="Forks: 2980"></a>
 </span>
 </div><br/>
 
@@ -52,8 +52,8 @@
 <img src="https://avatars.githubusercontent.com/u/25715982?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/cpaczek/skylight">cpaczek/skylight</a> 🔥</strong> <br/><br/>
 <em>Project the aircraft passing overhead onto your ceiling in real time, from an RTL-SDR — with a live sky layer (sun, moon, stars, ISS) and where each plane is headed.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-10-17</small><br/><small>🏷️ <code>ads-b</code> <code>aircraft</code> <code>art-installation</code> <code>flight-tracker</code> <code>projector</code> <code>raspberry-pi</code></small><br/><br/>
 <span>
-<a href="https://github.com/cpaczek/skylight/stargazers"><img src="https://img.shields.io/github/stars/cpaczek/skylight?style=flat-square&labelColor=343b41" alt="Stars: 3499"></a>
-<a href="https://github.com/cpaczek/skylight/network/members"><img src="https://img.shields.io/github/forks/cpaczek/skylight?style=flat-square&labelColor=343b41" alt="Forks: 432"></a>
+<a href="https://github.com/cpaczek/skylight/stargazers"><img src="https://img.shields.io/github/stars/cpaczek/skylight?style=flat-square&labelColor=343b41" alt="Stars: 3505"></a>
+<a href="https://github.com/cpaczek/skylight/network/members"><img src="https://img.shields.io/github/forks/cpaczek/skylight?style=flat-square&labelColor=343b41" alt="Forks: 433"></a>
 </span>
 </div><br/>
 
@@ -77,10 +77,10 @@
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/183861985?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/ai-hpc/ai-hardware-engineer-roadmap">ai-hpc/ai-hardware-engineer-roadmap</a> </strong> <br/><br/>
-<em>Master AI inference, AI agent harness systems, and hardware engineering — then design a physical AI chip. That is the goal.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-18</small><br/><small>🏷️ <code>ai-accelerators</code> <code>ai-agents</code> <code>ai-hardware</code> <code>autonomous-vehicles</code> <code>computer-architecture</code> <code>computer-vision</code></small><br/><br/>
+<em>Master AI inference, AI agent harness systems, and hardware engineering — then design a physical AI chip. That is the goal.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-21</small><br/><small>🏷️ <code>ai-accelerators</code> <code>ai-agents</code> <code>ai-hardware</code> <code>autonomous-vehicles</code> <code>computer-architecture</code> <code>computer-vision</code></small><br/><br/>
 <span>
-<a href="https://github.com/ai-hpc/ai-hardware-engineer-roadmap/stargazers"><img src="https://img.shields.io/github/stars/ai-hpc/ai-hardware-engineer-roadmap?style=flat-square&labelColor=343b41" alt="Stars: 324"></a>
-<a href="https://github.com/ai-hpc/ai-hardware-engineer-roadmap/network/members"><img src="https://img.shields.io/github/forks/ai-hpc/ai-hardware-engineer-roadmap?style=flat-square&labelColor=343b41" alt="Forks: 50"></a>
+<a href="https://github.com/ai-hpc/ai-hardware-engineer-roadmap/stargazers"><img src="https://img.shields.io/github/stars/ai-hpc/ai-hardware-engineer-roadmap?style=flat-square&labelColor=343b41" alt="Stars: 326"></a>
+<a href="https://github.com/ai-hpc/ai-hardware-engineer-roadmap/network/members"><img src="https://img.shields.io/github/forks/ai-hpc/ai-hardware-engineer-roadmap?style=flat-square&labelColor=343b41" alt="Forks: 52"></a>
 </span>
 </div><br/>
 
