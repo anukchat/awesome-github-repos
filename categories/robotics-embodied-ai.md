@@ -8,16 +8,16 @@
 
 | Repository | Stars | Language | Updated | Description |
 | :--- | ---: | :--- | :--- | :--- |
-| [**commaai/openpilot**](https://github.com/commaai/openpilot) | ⭐ 66k | Python | 2026-12-22 | openpilot is an operating system for robotics. Currently, it upgrades the driver assi... |
-| [**harvard-edge/cs249r_book**](https://github.com/harvard-edge/cs249r_book) | ⭐ 31k | Python | 2026-12-22 | Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–I... |
-| [**Genesis-Embodied-AI/genesis-world**](https://github.com/Genesis-Embodied-AI/genesis-world) | ⭐ 31k | Python | 2026-12-21 | Simulation platform for general-purpose robotics &amp; embodied AI learning. |
-| [**huggingface/lerobot**](https://github.com/huggingface/lerobot) | ⭐ 30k | Python | 2026-12-22 | 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning |
+| [**commaai/openpilot**](https://github.com/commaai/openpilot) | ⭐ 67k | Python | 2026-12-25 | openpilot is an operating system for robotics. Currently, it upgrades the driver assi... |
+| [**harvard-edge/cs249r_book**](https://github.com/harvard-edge/cs249r_book) | ⭐ 31k | Python | 2026-12-25 | Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–I... |
+| [**Genesis-Embodied-AI/genesis-world**](https://github.com/Genesis-Embodied-AI/genesis-world) | ⭐ 31k | Python | 2026-12-24 | Simulation platform for general-purpose robotics &amp; embodied AI learning. |
+| [**huggingface/lerobot**](https://github.com/huggingface/lerobot) | ⭐ 30k | Python | 2026-12-25 | 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning |
 | [**Physical-Intelligence/openpi**](https://github.com/Physical-Intelligence/openpi) | ⭐ 15k | Python | 2026-08-24 | Open-source foundation models and packages for robotics published by Physical Intelli... |
 | [**dusty-nv/jetson-inference**](https://github.com/dusty-nv/jetson-inference) | ⭐ 9k | C++ | 2025-10-16 | Hello AI World guide to deploying deep-learning inference networks and deep vision pr... |
-| [**isaac-sim/IsaacLab**](https://github.com/isaac-sim/IsaacLab) | ⭐ 8.9k | Python | 2026-12-22 | Unified framework for robot learning with multi-physics/renderer support |
-| [**TheRobotStudio/SO-ARM100**](https://github.com/TheRobotStudio/SO-ARM100) | ⭐ 8.6k | — | 2026-11-20 | Standard Open Arm 100 |
-| [**ros-navigation/navigation2**](https://github.com/ros-navigation/navigation2) | ⭐ 5.2k | C++ | 2026-12-18 | ROS 2 Navigation Framework and System |
-| [**philfung/awesome-reliable-robotics**](https://github.com/philfung/awesome-reliable-robotics) | ⭐ 168 | — | 2026-09-25 | Robotics research demonstrating reliability and robustness in the real world (continu... |
+| [**isaac-sim/IsaacLab**](https://github.com/isaac-sim/IsaacLab) | ⭐ 9k | Python | 2026-12-25 | Unified framework for robot learning with multi-physics/renderer support |
+| [**TheRobotStudio/SO-ARM100**](https://github.com/TheRobotStudio/SO-ARM100) | ⭐ 8.7k | — | 2026-11-20 | Standard Open Arm 100 |
+| [**ros-navigation/navigation2**](https://github.com/ros-navigation/navigation2) | ⭐ 5.3k | C++ | 2026-12-23 | ROS 2 Navigation Framework and System |
+| [**philfung/awesome-reliable-robotics**](https://github.com/philfung/awesome-reliable-robotics) | ⭐ 168 | — | 2026-12-23 | Robotics research demonstrating reliability and robustness in the real world (continu... |
 | [**open-ai-robot/robot-101**](https://github.com/open-ai-robot/robot-101) | ⭐ 137 | — | 2019-09-19 | Tutorial, books, videos, resources to help us learn and DIY Open Sources Robot |
 | [**Improbable-AI/airobot**](https://github.com/Improbable-AI/airobot) | ⭐ 100 | Python | 2024-03-07 | A python library for robot learning - An extension to PyRobot |
 | [**turhancan97/Artificial-Intelligence-for-Robotics**](https://github.com/turhancan97/Artificial-Intelligence-for-Robotics) | ⭐ 6 | Jupyter Notebook | 2023-02-04 | Basic methods in Artificial Intelligence, including: probabilistic inference, plannin... |
@@ -29,37 +29,37 @@
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/16128714?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/commaai/openpilot">commaai/openpilot</a> 🔥🔥🔥</strong> <br/><br/>
-<em>openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-22</small><br/><small>🏷️ <code>advanced-driver-assistance-systems</code> <code>driver-assistance-systems</code> <code>robotics</code></small><br/><br/>
+<em>openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-25</small><br/><small>🏷️ <code>advanced-driver-assistance-systems</code> <code>driver-assistance-systems</code> <code>robotics</code></small><br/><br/>
 <span>
-<a href="https://github.com/commaai/openpilot/stargazers"><img src="https://img.shields.io/github/stars/commaai/openpilot?style=flat-square&labelColor=343b41" alt="Stars: 66490"></a>
-<a href="https://github.com/commaai/openpilot/network/members"><img src="https://img.shields.io/github/forks/commaai/openpilot?style=flat-square&labelColor=343b41" alt="Forks: 11681"></a>
+<a href="https://github.com/commaai/openpilot/stargazers"><img src="https://img.shields.io/github/stars/commaai/openpilot?style=flat-square&labelColor=343b41" alt="Stars: 66767"></a>
+<a href="https://github.com/commaai/openpilot/network/members"><img src="https://img.shields.io/github/forks/commaai/openpilot?style=flat-square&labelColor=343b41" alt="Forks: 11712"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/47722602?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/harvard-edge/cs249r_book">harvard-edge/cs249r_book</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-22</small><br/><small>🏷️ <code>agentic-ai</code> <code>ai-agents</code> <code>artificial-intelligence</code> <code>cloud-ml</code> <code>computer-systems</code> <code>courseware</code></small><br/><br/>
+<em>Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-25</small><br/><small>🏷️ <code>agentic-ai</code> <code>ai-agents</code> <code>artificial-intelligence</code> <code>cloud-ml</code> <code>computer-systems</code> <code>courseware</code></small><br/><br/>
 <span>
-<a href="https://github.com/harvard-edge/cs249r_book/stargazers"><img src="https://img.shields.io/github/stars/harvard-edge/cs249r_book?style=flat-square&labelColor=343b41" alt="Stars: 30589"></a>
-<a href="https://github.com/harvard-edge/cs249r_book/network/members"><img src="https://img.shields.io/github/forks/harvard-edge/cs249r_book?style=flat-square&labelColor=343b41" alt="Forks: 3714"></a>
+<a href="https://github.com/harvard-edge/cs249r_book/stargazers"><img src="https://img.shields.io/github/stars/harvard-edge/cs249r_book?style=flat-square&labelColor=343b41" alt="Stars: 30610"></a>
+<a href="https://github.com/harvard-edge/cs249r_book/network/members"><img src="https://img.shields.io/github/forks/harvard-edge/cs249r_book?style=flat-square&labelColor=343b41" alt="Forks: 3703"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/149333263?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/Genesis-Embodied-AI/genesis-world">Genesis-Embodied-AI/genesis-world</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Simulation platform for general-purpose robotics &amp; embodied AI learning.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-21</small><br/><br/>
+<em>Simulation platform for general-purpose robotics &amp; embodied AI learning.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-24</small><br/><br/>
 <span>
-<a href="https://github.com/Genesis-Embodied-AI/genesis-world/stargazers"><img src="https://img.shields.io/github/stars/Genesis-Embodied-AI/genesis-world?style=flat-square&labelColor=343b41" alt="Stars: 30502"></a>
-<a href="https://github.com/Genesis-Embodied-AI/genesis-world/network/members"><img src="https://img.shields.io/github/forks/Genesis-Embodied-AI/genesis-world?style=flat-square&labelColor=343b41" alt="Forks: 2979"></a>
+<a href="https://github.com/Genesis-Embodied-AI/genesis-world/stargazers"><img src="https://img.shields.io/github/stars/Genesis-Embodied-AI/genesis-world?style=flat-square&labelColor=343b41" alt="Stars: 30538"></a>
+<a href="https://github.com/Genesis-Embodied-AI/genesis-world/network/members"><img src="https://img.shields.io/github/forks/Genesis-Embodied-AI/genesis-world?style=flat-square&labelColor=343b41" alt="Forks: 2989"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/25720743?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/huggingface/lerobot">huggingface/lerobot</a> 🔥🔥🔥</strong> <br/><br/>
-<em>🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-22</small><br/><br/>
+<em>🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-25</small><br/><br/>
 <span>
-<a href="https://github.com/huggingface/lerobot/stargazers"><img src="https://img.shields.io/github/stars/huggingface/lerobot?style=flat-square&labelColor=343b41" alt="Stars: 29621"></a>
-<a href="https://github.com/huggingface/lerobot/network/members"><img src="https://img.shields.io/github/forks/huggingface/lerobot?style=flat-square&labelColor=343b41" alt="Forks: 6315"></a>
+<a href="https://github.com/huggingface/lerobot/stargazers"><img src="https://img.shields.io/github/stars/huggingface/lerobot?style=flat-square&labelColor=343b41" alt="Stars: 29668"></a>
+<a href="https://github.com/huggingface/lerobot/network/members"><img src="https://img.shields.io/github/forks/huggingface/lerobot?style=flat-square&labelColor=343b41" alt="Forks: 6334"></a>
 </span>
 </div><br/>
 
@@ -67,8 +67,8 @@
 <img src="https://avatars.githubusercontent.com/u/162759805?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/Physical-Intelligence/openpi">Physical-Intelligence/openpi</a> 🔥🔥</strong> <br/><br/>
 <em>Open-source foundation models and packages for robotics published by Physical Intelligence.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-08-24</small><br/><br/>
 <span>
-<a href="https://github.com/Physical-Intelligence/openpi/stargazers"><img src="https://img.shields.io/github/stars/Physical-Intelligence/openpi?style=flat-square&labelColor=343b41" alt="Stars: 15071"></a>
-<a href="https://github.com/Physical-Intelligence/openpi/network/members"><img src="https://img.shields.io/github/forks/Physical-Intelligence/openpi?style=flat-square&labelColor=343b41" alt="Forks: 2721"></a>
+<a href="https://github.com/Physical-Intelligence/openpi/stargazers"><img src="https://img.shields.io/github/stars/Physical-Intelligence/openpi?style=flat-square&labelColor=343b41" alt="Stars: 15096"></a>
+<a href="https://github.com/Physical-Intelligence/openpi/network/members"><img src="https://img.shields.io/github/forks/Physical-Intelligence/openpi?style=flat-square&labelColor=343b41" alt="Forks: 2720"></a>
 </span>
 </div><br/>
 
@@ -77,16 +77,16 @@
 <em>Hello AI World guide to deploying deep-learning inference networks and deep vision primitives with TensorRT and NVIDIA Jetson.</em><br/><small><code>C++</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2025-10-16</small><br/><small>🏷️ <code>caffe</code> <code>computer-vision</code> <code>deep-learning</code> <code>digits</code> <code>embedded</code> <code>image-recognition</code></small><br/><br/>
 <span>
 <a href="https://github.com/dusty-nv/jetson-inference/stargazers"><img src="https://img.shields.io/github/stars/dusty-nv/jetson-inference?style=flat-square&labelColor=343b41" alt="Stars: 9045"></a>
-<a href="https://github.com/dusty-nv/jetson-inference/network/members"><img src="https://img.shields.io/github/forks/dusty-nv/jetson-inference?style=flat-square&labelColor=343b41" alt="Forks: 3116"></a>
+<a href="https://github.com/dusty-nv/jetson-inference/network/members"><img src="https://img.shields.io/github/forks/dusty-nv/jetson-inference?style=flat-square&labelColor=343b41" alt="Forks: 3115"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/157846462?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/isaac-sim/IsaacLab">isaac-sim/IsaacLab</a> 🔥🔥</strong> <br/><br/>
-<em>Unified framework for robot learning with multi-physics/renderer support</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-22</small><br/><small>🏷️ <code>isaac-sim</code> <code>omniverse-kit-extension</code> <code>robot-learning</code> <code>robotics</code></small><br/><br/>
+<em>Unified framework for robot learning with multi-physics/renderer support</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-25</small><br/><small>🏷️ <code>isaac-sim</code> <code>omniverse-kit-extension</code> <code>robot-learning</code> <code>robotics</code></small><br/><br/>
 <span>
-<a href="https://github.com/isaac-sim/IsaacLab/stargazers"><img src="https://img.shields.io/github/stars/isaac-sim/IsaacLab?style=flat-square&labelColor=343b41" alt="Stars: 8928"></a>
-<a href="https://github.com/isaac-sim/IsaacLab/network/members"><img src="https://img.shields.io/github/forks/isaac-sim/IsaacLab?style=flat-square&labelColor=343b41" alt="Forks: 4072"></a>
+<a href="https://github.com/isaac-sim/IsaacLab/stargazers"><img src="https://img.shields.io/github/stars/isaac-sim/IsaacLab?style=flat-square&labelColor=343b41" alt="Stars: 8960"></a>
+<a href="https://github.com/isaac-sim/IsaacLab/network/members"><img src="https://img.shields.io/github/forks/isaac-sim/IsaacLab?style=flat-square&labelColor=343b41" alt="Forks: 4080"></a>
 </span>
 </div><br/>
 
@@ -94,23 +94,23 @@
 <img src="https://avatars.githubusercontent.com/u/5095811?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/TheRobotStudio/SO-ARM100">TheRobotStudio/SO-ARM100</a> 🔥🔥</strong> <br/><br/>
 <em>Standard Open Arm 100</em><br/><small>⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-11-20</small><br/><br/>
 <span>
-<a href="https://github.com/TheRobotStudio/SO-ARM100/stargazers"><img src="https://img.shields.io/github/stars/TheRobotStudio/SO-ARM100?style=flat-square&labelColor=343b41" alt="Stars: 8604"></a>
-<a href="https://github.com/TheRobotStudio/SO-ARM100/network/members"><img src="https://img.shields.io/github/forks/TheRobotStudio/SO-ARM100?style=flat-square&labelColor=343b41" alt="Forks: 811"></a>
+<a href="https://github.com/TheRobotStudio/SO-ARM100/stargazers"><img src="https://img.shields.io/github/stars/TheRobotStudio/SO-ARM100?style=flat-square&labelColor=343b41" alt="Stars: 8661"></a>
+<a href="https://github.com/TheRobotStudio/SO-ARM100/network/members"><img src="https://img.shields.io/github/forks/TheRobotStudio/SO-ARM100?style=flat-square&labelColor=343b41" alt="Forks: 821"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/150733807?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/ros-navigation/navigation2">ros-navigation/navigation2</a> 🔥🔥</strong> <br/><br/>
-<em>ROS 2 Navigation Framework and System</em><br/><small><code>C++</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-18</small><br/><small>🏷️ <code>navigation</code> <code>robotics</code> <code>ros2</code></small><br/><br/>
+<em>ROS 2 Navigation Framework and System</em><br/><small><code>C++</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-23</small><br/><small>🏷️ <code>navigation</code> <code>robotics</code> <code>ros2</code></small><br/><br/>
 <span>
-<a href="https://github.com/ros-navigation/navigation2/stargazers"><img src="https://img.shields.io/github/stars/ros-navigation/navigation2?style=flat-square&labelColor=343b41" alt="Stars: 5244"></a>
-<a href="https://github.com/ros-navigation/navigation2/network/members"><img src="https://img.shields.io/github/forks/ros-navigation/navigation2?style=flat-square&labelColor=343b41" alt="Forks: 2094"></a>
+<a href="https://github.com/ros-navigation/navigation2/stargazers"><img src="https://img.shields.io/github/stars/ros-navigation/navigation2?style=flat-square&labelColor=343b41" alt="Stars: 5254"></a>
+<a href="https://github.com/ros-navigation/navigation2/network/members"><img src="https://img.shields.io/github/forks/ros-navigation/navigation2?style=flat-square&labelColor=343b41" alt="Forks: 2097"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/1054593?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/philfung/awesome-reliable-robotics">philfung/awesome-reliable-robotics</a> </strong> <br/><br/>
-<em>Robotics research demonstrating reliability and robustness in the real world (continuously updated)</em><br/><small>⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-09-25</small><br/><small>🏷️ <code>fine-tuning</code> <code>imitation-learning</code> <code>manipulation</code> <code>manipulator-robotics</code> <code>reinforcement-learning</code> <code>reward-shaping</code></small><br/><br/>
+<em>Robotics research demonstrating reliability and robustness in the real world (continuously updated)</em><br/><small>⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-23</small><br/><small>🏷️ <code>fine-tuning</code> <code>imitation-learning</code> <code>manipulation</code> <code>manipulator-robotics</code> <code>reinforcement-learning</code> <code>reward-shaping</code></small><br/><br/>
 <span>
 <a href="https://github.com/philfung/awesome-reliable-robotics/stargazers"><img src="https://img.shields.io/github/stars/philfung/awesome-reliable-robotics?style=flat-square&labelColor=343b41" alt="Stars: 168"></a>
 <a href="https://github.com/philfung/awesome-reliable-robotics/network/members"><img src="https://img.shields.io/github/forks/philfung/awesome-reliable-robotics?style=flat-square&labelColor=343b41" alt="Forks: 9"></a>

@@ -8,10 +8,10 @@
 
 | Repository | Stars | Language | Updated | Description |
 | :--- | ---: | :--- | :--- | :--- |
-| [**LadybirdBrowser/ladybird**](https://github.com/LadybirdBrowser/ladybird) | ⭐ 73k | Rust | 2026-12-22 | Truly independent web browser |
-| [**odoo/odoo**](https://github.com/odoo/odoo) | ⭐ 57k | Python | 2026-12-22 | Odoo. Open Source Apps To Grow Your Business. |
-| [**anthropics/rattle**](https://github.com/anthropics/rattle) | ⭐ 30k | Rust | 2026-12-17 | Rattle Research preview. Not maintained and not accepting contributions. &gt; [!WARNING]... |
-| [**antiwork/gumroad**](https://github.com/antiwork/gumroad) | ⭐ 10k | Ruby | 2026-12-22 | See what sticks |
+| [**LadybirdBrowser/ladybird**](https://github.com/LadybirdBrowser/ladybird) | ⭐ 73k | Rust | 2026-12-25 | Truly independent web browser |
+| [**odoo/odoo**](https://github.com/odoo/odoo) | ⭐ 57k | Python | 2026-12-25 | Odoo. Open Source Apps To Grow Your Business. |
+| [**anthropics/rattle**](https://github.com/anthropics/rattle) | ⭐ 33k | Rust | 2026-12-17 | Rattle Research preview. Not maintained and not accepting contributions. &gt; [!WARNING]... |
+| [**antiwork/gumroad**](https://github.com/antiwork/gumroad) | ⭐ 10k | Ruby | 2026-12-25 | See what sticks |
 | [**Darwin-Agent/HarnessX**](https://github.com/Darwin-Agent/HarnessX) | ⭐ 524 | Python | 2026-11-03 | HarnessX is a harness foundry: forge any number of agent harnesses from reusable proc... |
 
 </details>
@@ -20,19 +20,19 @@
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/134672918?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/LadybirdBrowser/ladybird">LadybirdBrowser/ladybird</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Truly independent web browser</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ BSD-2-Clause &nbsp;•&nbsp; 🕒 Updated 2026-12-22</small><br/><small>🏷️ <code>browser</code> <code>browser-engine</code></small><br/><br/>
+<em>Truly independent web browser</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ BSD-2-Clause &nbsp;•&nbsp; 🕒 Updated 2026-12-25</small><br/><small>🏷️ <code>browser</code> <code>browser-engine</code></small><br/><br/>
 <span>
-<a href="https://github.com/LadybirdBrowser/ladybird/stargazers"><img src="https://img.shields.io/github/stars/LadybirdBrowser/ladybird?style=flat-square&labelColor=343b41" alt="Stars: 72621"></a>
-<a href="https://github.com/LadybirdBrowser/ladybird/network/members"><img src="https://img.shields.io/github/forks/LadybirdBrowser/ladybird?style=flat-square&labelColor=343b41" alt="Forks: 3501"></a>
+<a href="https://github.com/LadybirdBrowser/ladybird/stargazers"><img src="https://img.shields.io/github/stars/LadybirdBrowser/ladybird?style=flat-square&labelColor=343b41" alt="Stars: 72760"></a>
+<a href="https://github.com/LadybirdBrowser/ladybird/network/members"><img src="https://img.shields.io/github/forks/LadybirdBrowser/ladybird?style=flat-square&labelColor=343b41" alt="Forks: 3512"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/6368483?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/odoo/odoo">odoo/odoo</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Odoo. Open Source Apps To Grow Your Business.</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-22</small><br/><small>🏷️ <code>apps</code> <code>business</code> <code>erp</code> <code>management</code> <code>odoo</code> <code>odoo-apps</code></small><br/><br/>
+<em>Odoo. Open Source Apps To Grow Your Business.</em><br/><small><code>Python</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-25</small><br/><small>🏷️ <code>apps</code> <code>business</code> <code>erp</code> <code>management</code> <code>odoo</code> <code>odoo-apps</code></small><br/><br/>
 <span>
-<a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=flat-square&labelColor=343b41" alt="Stars: 56625"></a>
-<a href="https://github.com/odoo/odoo/network/members"><img src="https://img.shields.io/github/forks/odoo/odoo?style=flat-square&labelColor=343b41" alt="Forks: 34605"></a>
+<a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=flat-square&labelColor=343b41" alt="Stars: 56670"></a>
+<a href="https://github.com/odoo/odoo/network/members"><img src="https://img.shields.io/github/forks/odoo/odoo?style=flat-square&labelColor=343b41" alt="Forks: 34625"></a>
 </span>
 </div><br/>
 
@@ -40,16 +40,16 @@
 <img src="https://avatars.githubusercontent.com/u/76263028?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/anthropics/rattle">anthropics/rattle</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Rattle Research preview. Not maintained and not accepting contributions. &gt; [!WARNING] &gt; Rattle is not security audited, so it should not be used for deployment...</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-17</small><br/><br/>
 <span>
-<a href="https://github.com/anthropics/rattle/stargazers"><img src="https://img.shields.io/github/stars/anthropics/rattle?style=flat-square&labelColor=343b41" alt="Stars: 30209"></a>
-<a href="https://github.com/anthropics/rattle/network/members"><img src="https://img.shields.io/github/forks/anthropics/rattle?style=flat-square&labelColor=343b41" alt="Forks: 2456"></a>
+<a href="https://github.com/anthropics/rattle/stargazers"><img src="https://img.shields.io/github/stars/anthropics/rattle?style=flat-square&labelColor=343b41" alt="Stars: 33027"></a>
+<a href="https://github.com/anthropics/rattle/network/members"><img src="https://img.shields.io/github/forks/anthropics/rattle?style=flat-square&labelColor=343b41" alt="Forks: 2770"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/1178890?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/antiwork/gumroad">antiwork/gumroad</a> 🔥🔥</strong> <br/><br/>
-<em>See what sticks</em><br/><small><code>Ruby</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-22</small><br/><br/>
+<em>See what sticks</em><br/><small><code>Ruby</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-25</small><br/><br/>
 <span>
-<a href="https://github.com/antiwork/gumroad/stargazers"><img src="https://img.shields.io/github/stars/antiwork/gumroad?style=flat-square&labelColor=343b41" alt="Stars: 10334"></a>
+<a href="https://github.com/antiwork/gumroad/stargazers"><img src="https://img.shields.io/github/stars/antiwork/gumroad?style=flat-square&labelColor=343b41" alt="Stars: 10336"></a>
 <a href="https://github.com/antiwork/gumroad/network/members"><img src="https://img.shields.io/github/forks/antiwork/gumroad?style=flat-square&labelColor=343b41" alt="Forks: 2155"></a>
 </span>
 </div><br/>
