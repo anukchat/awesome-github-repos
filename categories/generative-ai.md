@@ -9,18 +9,18 @@
 | Repository | Stars | Language | Updated | Description |
 | :--- | ---: | :--- | :--- | :--- |
 | [**Comfy-Org/ComfyUI**](https://github.com/Comfy-Org/ComfyUI) | ⭐ 154k | Python | 2026-12-31 | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes... |
-| [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) | ⭐ 117k | TypeScript | 2026-12-31 | Open-source AI video editor: edit your footage, create and remake any video with Clau... |
+| [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) | ⭐ 118k | TypeScript | 2027-01-01 | Open-source AI video editor: edit your footage, create and remake any video with Clau... |
 | [**OpenMontageInc/OpenMontage**](https://github.com/OpenMontageInc/OpenMontage) | ⭐ 92k | Python | 2026-12-28 | Create and edit videos with AI agents. OpenMontage is an open-source video production... |
-| [**ManimCommunity/manim**](https://github.com/ManimCommunity/manim) | ⭐ 45k | Python | 2026-12-30 | A community-maintained Python framework for creating mathematical animations. |
+| [**ManimCommunity/manim**](https://github.com/ManimCommunity/manim) | ⭐ 45k | Python | 2027-01-01 | A community-maintained Python framework for creating mathematical animations. |
 | [**storytold/artcraft**](https://github.com/storytold/artcraft) | ⭐ 45k | Rust | 2026-12-30 | ArtCraft is an intentional crafting engine for artists, designers, and filmmakers |
 | [**google-ai-edge/gallery**](https://github.com/google-ai-edge/gallery) | ⭐ 26k | Kotlin | 2026-12-23 | A gallery that showcases on-device ML/GenAI use cases and allows people to try and us... |
-| [**elebumm/RedditVideoMakerBot**](https://github.com/elebumm/RedditVideoMakerBot) | ⭐ 13k | Python | 2026-12-30 | Create Reddit Videos with just✨ one command ✨ |
-| [**Nutlope/logocreator**](https://github.com/Nutlope/logocreator) | ⭐ 9k | TypeScript | 2026-10-23 | A free + OSS logo generator powered by Flux on Together AI |
-| [**ai-dynamo/dynamo**](https://github.com/ai-dynamo/dynamo) | ⭐ 8.8k | Rust | 2026-12-31 | A Datacenter Scale Distributed Inference Serving Framework |
-| [**ogx-ai/ogx**](https://github.com/ogx-ai/ogx) | ⭐ 8.5k | Python | 2026-12-30 | Open GenAI Stack |
+| [**elebumm/RedditVideoMakerBot**](https://github.com/elebumm/RedditVideoMakerBot) | ⭐ 13k | Python | 2026-12-31 | Create Reddit Videos with just✨ one command ✨ |
+| [**Nutlope/logocreator**](https://github.com/Nutlope/logocreator) | ⭐ 9.1k | TypeScript | 2026-10-23 | A free + OSS logo generator powered by Flux on Together AI |
+| [**ai-dynamo/dynamo**](https://github.com/ai-dynamo/dynamo) | ⭐ 8.8k | Rust | 2027-01-01 | A Datacenter Scale Distributed Inference Serving Framework |
+| [**ogx-ai/ogx**](https://github.com/ogx-ai/ogx) | ⭐ 8.5k | Python | 2026-12-31 | Open GenAI Stack |
 | [**souzatharsis/podcastfy**](https://github.com/souzatharsis/podcastfy) | ⭐ 6.9k | Python | 2026-05-04 | An Open Source Python alternative to NotebookLM's podcast feature: Transforming Multi... |
 | [**microsoft/ResearchStudio**](https://github.com/microsoft/ResearchStudio) | ⭐ 4.1k | Python | 2026-12-25 | ResearchStudio: Our AI co-author, from research problem to final publication. |
-| [**JDhruv14/line-art-animation**](https://github.com/JDhruv14/line-art-animation) | ⭐ 1.8k | TypeScript | 2026-11-28 | A Claude skill and TypeScript library for animated line-art SVG components: ink figur... |
+| [**JDhruv14/line-art-animation**](https://github.com/JDhruv14/line-art-animation) | ⭐ 1.9k | TypeScript | 2026-11-28 | A Claude skill and TypeScript library for animated line-art SVG components: ink figur... |
 | [**taeold/djev-run**](https://github.com/taeold/djev-run) | ⭐ 589 | HTML | 2026-10-14 | Serve the experimental DiffusionGemma-Jev diffusion model on Cloud Run GPUs (vLLM, RT... |
 | [**JinjieNi/MegaDLMs**](https://github.com/JinjieNi/MegaDLMs) | ⭐ 342 | Python | 2025-11-11 | GPU-optimized framework for training diffusion language models at any scale. The back... |
 
@@ -32,17 +32,17 @@
 <img src="https://avatars.githubusercontent.com/u/166579949?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/Comfy-Org/ComfyUI">Comfy-Org/ComfyUI</a> 🔥🔥🔥</strong> <br/><br/>
 <em>The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ GPL-3.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-31</small><br/><small>🏷️ <code>ai</code> <code>comfy</code> <code>comfyui</code> <code>python</code> <code>pytorch</code> <code>stable-diffusion</code></small><br/><br/>
 <span>
-<a href="https://github.com/Comfy-Org/ComfyUI/stargazers"><img src="https://img.shields.io/github/stars/Comfy-Org/ComfyUI?style=flat-square&labelColor=343b41" alt="Stars: 154026"></a>
-<a href="https://github.com/Comfy-Org/ComfyUI/network/members"><img src="https://img.shields.io/github/forks/Comfy-Org/ComfyUI?style=flat-square&labelColor=343b41" alt="Forks: 18630"></a>
+<a href="https://github.com/Comfy-Org/ComfyUI/stargazers"><img src="https://img.shields.io/github/stars/Comfy-Org/ComfyUI?style=flat-square&labelColor=343b41" alt="Stars: 154158"></a>
+<a href="https://github.com/Comfy-Org/ComfyUI/network/members"><img src="https://img.shields.io/github/forks/Comfy-Org/ComfyUI?style=flat-square&labelColor=343b41" alt="Forks: 18657"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/65394575?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a> 🔥🔥🔥</strong> <br/><br/>
-<em>Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-31</small><br/><small>🏷️ <code>agent-skills</code> <code>ai</code> <code>ai-agents</code> <code>ai-video</code> <code>ai-video-editor</code> <code>animation</code></small><br/><br/>
+<em>Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2027-01-01</small><br/><small>🏷️ <code>agent-skills</code> <code>ai</code> <code>ai-agents</code> <code>ai-video</code> <code>ai-video-editor</code> <code>animation</code></small><br/><br/>
 <span>
-<a href="https://github.com/heygen-com/hyperframes/stargazers"><img src="https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat-square&labelColor=343b41" alt="Stars: 117192"></a>
-<a href="https://github.com/heygen-com/hyperframes/network/members"><img src="https://img.shields.io/github/forks/heygen-com/hyperframes?style=flat-square&labelColor=343b41" alt="Forks: 11421"></a>
+<a href="https://github.com/heygen-com/hyperframes/stargazers"><img src="https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat-square&labelColor=343b41" alt="Stars: 117715"></a>
+<a href="https://github.com/heygen-com/hyperframes/network/members"><img src="https://img.shields.io/github/forks/heygen-com/hyperframes?style=flat-square&labelColor=343b41" alt="Forks: 11530"></a>
 </span>
 </div><br/>
 
@@ -50,17 +50,17 @@
 <img src="https://avatars.githubusercontent.com/u/332268629?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/OpenMontageInc/OpenMontage">OpenMontageInc/OpenMontage</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ AGPL-3.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-28</small><br/><small>🏷️ <code>agent</code> <code>agentic-ai</code> <code>ai</code> <code>claude</code> <code>copilot</code> <code>cursor</code></small><br/><br/>
 <span>
-<a href="https://github.com/OpenMontageInc/OpenMontage/stargazers"><img src="https://img.shields.io/github/stars/OpenMontageInc/OpenMontage?style=flat-square&labelColor=343b41" alt="Stars: 92119"></a>
-<a href="https://github.com/OpenMontageInc/OpenMontage/network/members"><img src="https://img.shields.io/github/forks/OpenMontageInc/OpenMontage?style=flat-square&labelColor=343b41" alt="Forks: 12621"></a>
+<a href="https://github.com/OpenMontageInc/OpenMontage/stargazers"><img src="https://img.shields.io/github/stars/OpenMontageInc/OpenMontage?style=flat-square&labelColor=343b41" alt="Stars: 92303"></a>
+<a href="https://github.com/OpenMontageInc/OpenMontage/network/members"><img src="https://img.shields.io/github/forks/OpenMontageInc/OpenMontage?style=flat-square&labelColor=343b41" alt="Forks: 12643"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/65579849?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/ManimCommunity/manim">ManimCommunity/manim</a> 🔥🔥🔥</strong> <br/><br/>
-<em>A community-maintained Python framework for creating mathematical animations.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-30</small><br/><small>🏷️ <code>animations</code> <code>hacktoberfest</code> <code>manim</code> <code>math</code> <code>python</code></small><br/><br/>
+<em>A community-maintained Python framework for creating mathematical animations.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2027-01-01</small><br/><small>🏷️ <code>animations</code> <code>hacktoberfest</code> <code>manim</code> <code>math</code> <code>python</code></small><br/><br/>
 <span>
-<a href="https://github.com/ManimCommunity/manim/stargazers"><img src="https://img.shields.io/github/stars/ManimCommunity/manim?style=flat-square&labelColor=343b41" alt="Stars: 45234"></a>
-<a href="https://github.com/ManimCommunity/manim/network/members"><img src="https://img.shields.io/github/forks/ManimCommunity/manim?style=flat-square&labelColor=343b41" alt="Forks: 3790"></a>
+<a href="https://github.com/ManimCommunity/manim/stargazers"><img src="https://img.shields.io/github/stars/ManimCommunity/manim?style=flat-square&labelColor=343b41" alt="Stars: 45283"></a>
+<a href="https://github.com/ManimCommunity/manim/network/members"><img src="https://img.shields.io/github/forks/ManimCommunity/manim?style=flat-square&labelColor=343b41" alt="Forks: 3801"></a>
 </span>
 </div><br/>
 
@@ -68,8 +68,8 @@
 <img src="https://avatars.githubusercontent.com/u/76897702?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/storytold/artcraft">storytold/artcraft</a> 🔥🔥🔥</strong> <br/><br/>
 <em>ArtCraft is an intentional crafting engine for artists, designers, and filmmakers</em><br/><small><code>Rust</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-30</small><br/><small>🏷️ <code>3d-graphics</code> <code>ai</code> <code>aivideo</code> <code>filmmaking</code> <code>imagegeneration</code></small><br/><br/>
 <span>
-<a href="https://github.com/storytold/artcraft/stargazers"><img src="https://img.shields.io/github/stars/storytold/artcraft?style=flat-square&labelColor=343b41" alt="Stars: 44680"></a>
-<a href="https://github.com/storytold/artcraft/network/members"><img src="https://img.shields.io/github/forks/storytold/artcraft?style=flat-square&labelColor=343b41" alt="Forks: 6720"></a>
+<a href="https://github.com/storytold/artcraft/stargazers"><img src="https://img.shields.io/github/stars/storytold/artcraft?style=flat-square&labelColor=343b41" alt="Stars: 44741"></a>
+<a href="https://github.com/storytold/artcraft/network/members"><img src="https://img.shields.io/github/forks/storytold/artcraft?style=flat-square&labelColor=343b41" alt="Forks: 6721"></a>
 </span>
 </div><br/>
 
@@ -77,17 +77,17 @@
 <img src="https://avatars.githubusercontent.com/u/150697620?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/google-ai-edge/gallery">google-ai-edge/gallery</a> 🔥🔥🔥</strong> <br/><br/>
 <em>A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.</em><br/><small><code>Kotlin</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-23</small><br/><br/>
 <span>
-<a href="https://github.com/google-ai-edge/gallery/stargazers"><img src="https://img.shields.io/github/stars/google-ai-edge/gallery?style=flat-square&labelColor=343b41" alt="Stars: 25957"></a>
-<a href="https://github.com/google-ai-edge/gallery/network/members"><img src="https://img.shields.io/github/forks/google-ai-edge/gallery?style=flat-square&labelColor=343b41" alt="Forks: 2952"></a>
+<a href="https://github.com/google-ai-edge/gallery/stargazers"><img src="https://img.shields.io/github/stars/google-ai-edge/gallery?style=flat-square&labelColor=343b41" alt="Stars: 25973"></a>
+<a href="https://github.com/google-ai-edge/gallery/network/members"><img src="https://img.shields.io/github/forks/google-ai-edge/gallery?style=flat-square&labelColor=343b41" alt="Forks: 2953"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/6053155?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/elebumm/RedditVideoMakerBot">elebumm/RedditVideoMakerBot</a> 🔥🔥</strong> <br/><br/>
-<em>Create Reddit Videos with just✨ one command ✨</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ GPL-3.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-30</small><br/><br/>
+<em>Create Reddit Videos with just✨ one command ✨</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ GPL-3.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-31</small><br/><br/>
 <span>
-<a href="https://github.com/elebumm/RedditVideoMakerBot/stargazers"><img src="https://img.shields.io/github/stars/elebumm/RedditVideoMakerBot?style=flat-square&labelColor=343b41" alt="Stars: 12574"></a>
-<a href="https://github.com/elebumm/RedditVideoMakerBot/network/members"><img src="https://img.shields.io/github/forks/elebumm/RedditVideoMakerBot?style=flat-square&labelColor=343b41" alt="Forks: 2845"></a>
+<a href="https://github.com/elebumm/RedditVideoMakerBot/stargazers"><img src="https://img.shields.io/github/stars/elebumm/RedditVideoMakerBot?style=flat-square&labelColor=343b41" alt="Stars: 12575"></a>
+<a href="https://github.com/elebumm/RedditVideoMakerBot/network/members"><img src="https://img.shields.io/github/forks/elebumm/RedditVideoMakerBot?style=flat-square&labelColor=343b41" alt="Forks: 2843"></a>
 </span>
 </div><br/>
 
@@ -95,25 +95,25 @@
 <img src="https://avatars.githubusercontent.com/u/63742054?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/Nutlope/logocreator">Nutlope/logocreator</a> 🔥🔥</strong> <br/><br/>
 <em>A free + OSS logo generator powered by Flux on Together AI</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; 🕒 Updated 2026-10-23</small><br/><br/>
 <span>
-<a href="https://github.com/Nutlope/logocreator/stargazers"><img src="https://img.shields.io/github/stars/Nutlope/logocreator?style=flat-square&labelColor=343b41" alt="Stars: 9047"></a>
-<a href="https://github.com/Nutlope/logocreator/network/members"><img src="https://img.shields.io/github/forks/Nutlope/logocreator?style=flat-square&labelColor=343b41" alt="Forks: 847"></a>
+<a href="https://github.com/Nutlope/logocreator/stargazers"><img src="https://img.shields.io/github/stars/Nutlope/logocreator?style=flat-square&labelColor=343b41" alt="Stars: 9050"></a>
+<a href="https://github.com/Nutlope/logocreator/network/members"><img src="https://img.shields.io/github/forks/Nutlope/logocreator?style=flat-square&labelColor=343b41" alt="Forks: 846"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/201626793?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/ai-dynamo/dynamo">ai-dynamo/dynamo</a> 🔥🔥</strong> <br/><br/>
-<em>A Datacenter Scale Distributed Inference Serving Framework</em><br/><small><code>Rust</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-31</small><br/><small>🏷️ <code>diffusion</code> <code>disaggregated-serving</code> <code>kubernetes</code> <code>llm-inference</code> <code>omni</code> <code>routing-engine</code></small><br/><br/>
+<em>A Datacenter Scale Distributed Inference Serving Framework</em><br/><small><code>Rust</code> &nbsp;•&nbsp; 🕒 Updated 2027-01-01</small><br/><small>🏷️ <code>diffusion</code> <code>disaggregated-serving</code> <code>kubernetes</code> <code>llm-inference</code> <code>omni</code> <code>routing-engine</code></small><br/><br/>
 <span>
-<a href="https://github.com/ai-dynamo/dynamo/stargazers"><img src="https://img.shields.io/github/stars/ai-dynamo/dynamo?style=flat-square&labelColor=343b41" alt="Stars: 8804"></a>
-<a href="https://github.com/ai-dynamo/dynamo/network/members"><img src="https://img.shields.io/github/forks/ai-dynamo/dynamo?style=flat-square&labelColor=343b41" alt="Forks: 2102"></a>
+<a href="https://github.com/ai-dynamo/dynamo/stargazers"><img src="https://img.shields.io/github/stars/ai-dynamo/dynamo?style=flat-square&labelColor=343b41" alt="Stars: 8810"></a>
+<a href="https://github.com/ai-dynamo/dynamo/network/members"><img src="https://img.shields.io/github/forks/ai-dynamo/dynamo?style=flat-square&labelColor=343b41" alt="Forks: 2104"></a>
 </span>
 </div><br/>
 
 <div align="left" style="border:1px solid #e5e7eb; border-radius:10px; padding:18px 20px; background:#fff;">
 <img src="https://avatars.githubusercontent.com/u/272781975?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/ogx-ai/ogx">ogx-ai/ogx</a> 🔥🔥</strong> <br/><br/>
-<em>Open GenAI Stack</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-30</small><br/><br/>
+<em>Open GenAI Stack</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-31</small><br/><br/>
 <span>
-<a href="https://github.com/ogx-ai/ogx/stargazers"><img src="https://img.shields.io/github/stars/ogx-ai/ogx?style=flat-square&labelColor=343b41" alt="Stars: 8486"></a>
+<a href="https://github.com/ogx-ai/ogx/stargazers"><img src="https://img.shields.io/github/stars/ogx-ai/ogx?style=flat-square&labelColor=343b41" alt="Stars: 8484"></a>
 <a href="https://github.com/ogx-ai/ogx/network/members"><img src="https://img.shields.io/github/forks/ogx-ai/ogx?style=flat-square&labelColor=343b41" alt="Forks: 1438"></a>
 </span>
 </div><br/>
@@ -122,8 +122,8 @@
 <img src="https://avatars.githubusercontent.com/u/15125613?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/souzatharsis/podcastfy">souzatharsis/podcastfy</a> 🔥🔥</strong> <br/><br/>
 <em>An Open Source Python alternative to NotebookLM's podcast feature: Transforming Multimodal Content into Captivating Multilingual Audio Conversations with GenAI</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-05-04</small><br/><small>🏷️ <code>elevenlabs</code> <code>gemini</code> <code>genai</code> <code>notebooklm</code> <code>openai</code> <code>podcast</code></small><br/><br/>
 <span>
-<a href="https://github.com/souzatharsis/podcastfy/stargazers"><img src="https://img.shields.io/github/stars/souzatharsis/podcastfy?style=flat-square&labelColor=343b41" alt="Stars: 6913"></a>
-<a href="https://github.com/souzatharsis/podcastfy/network/members"><img src="https://img.shields.io/github/forks/souzatharsis/podcastfy?style=flat-square&labelColor=343b41" alt="Forks: 805"></a>
+<a href="https://github.com/souzatharsis/podcastfy/stargazers"><img src="https://img.shields.io/github/stars/souzatharsis/podcastfy?style=flat-square&labelColor=343b41" alt="Stars: 6915"></a>
+<a href="https://github.com/souzatharsis/podcastfy/network/members"><img src="https://img.shields.io/github/forks/souzatharsis/podcastfy?style=flat-square&labelColor=343b41" alt="Forks: 804"></a>
 </span>
 </div><br/>
 
@@ -131,7 +131,7 @@
 <img src="https://avatars.githubusercontent.com/u/6154722?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/microsoft/ResearchStudio">microsoft/ResearchStudio</a> 🔥</strong> <br/><br/>
 <em>ResearchStudio: Our AI co-author, from research problem to final publication.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-25</small><br/><small>🏷️ <code>blog-generation</code> <code>idea-generation</code> <code>poster-generation</code> <code>presentation</code> <code>researchstudio-idea</code> <code>researchstudio-reel</code></small><br/><br/>
 <span>
-<a href="https://github.com/microsoft/ResearchStudio/stargazers"><img src="https://img.shields.io/github/stars/microsoft/ResearchStudio?style=flat-square&labelColor=343b41" alt="Stars: 4122"></a>
+<a href="https://github.com/microsoft/ResearchStudio/stargazers"><img src="https://img.shields.io/github/stars/microsoft/ResearchStudio?style=flat-square&labelColor=343b41" alt="Stars: 4127"></a>
 <a href="https://github.com/microsoft/ResearchStudio/network/members"><img src="https://img.shields.io/github/forks/microsoft/ResearchStudio?style=flat-square&labelColor=343b41" alt="Forks: 244"></a>
 </span>
 </div><br/>
@@ -140,8 +140,8 @@
 <img src="https://avatars.githubusercontent.com/u/112489039?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/JDhruv14/line-art-animation">JDhruv14/line-art-animation</a> 🔥</strong> <br/><br/>
 <em>A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-11-28</small><br/><small>🏷️ <code>claude-skill</code> <code>line-art</code> <code>svg-animation</code> <code>typescript</code></small><br/><br/>
 <span>
-<a href="https://github.com/JDhruv14/line-art-animation/stargazers"><img src="https://img.shields.io/github/stars/JDhruv14/line-art-animation?style=flat-square&labelColor=343b41" alt="Stars: 1838"></a>
-<a href="https://github.com/JDhruv14/line-art-animation/network/members"><img src="https://img.shields.io/github/forks/JDhruv14/line-art-animation?style=flat-square&labelColor=343b41" alt="Forks: 237"></a>
+<a href="https://github.com/JDhruv14/line-art-animation/stargazers"><img src="https://img.shields.io/github/stars/JDhruv14/line-art-animation?style=flat-square&labelColor=343b41" alt="Stars: 1868"></a>
+<a href="https://github.com/JDhruv14/line-art-animation/network/members"><img src="https://img.shields.io/github/forks/JDhruv14/line-art-animation?style=flat-square&labelColor=343b41" alt="Forks: 242"></a>
 </span>
 </div><br/>
 

@@ -27,8 +27,8 @@
 <img src="https://avatars.githubusercontent.com/u/25720743?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/huggingface/transformers">huggingface/transformers</a> 🔥🔥🔥</strong> <br/><br/>
 <em>🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-31</small><br/><small>🏷️ <code>audio</code> <code>deep-learning</code> <code>deepseek</code> <code>gemma</code> <code>glm</code> <code>hacktoberfest</code></small><br/><br/>
 <span>
-<a href="https://github.com/huggingface/transformers/stargazers"><img src="https://img.shields.io/github/stars/huggingface/transformers?style=flat-square&labelColor=343b41" alt="Stars: 170541"></a>
-<a href="https://github.com/huggingface/transformers/network/members"><img src="https://img.shields.io/github/forks/huggingface/transformers?style=flat-square&labelColor=343b41" alt="Forks: 35671"></a>
+<a href="https://github.com/huggingface/transformers/stargazers"><img src="https://img.shields.io/github/stars/huggingface/transformers?style=flat-square&labelColor=343b41" alt="Stars: 170573"></a>
+<a href="https://github.com/huggingface/transformers/network/members"><img src="https://img.shields.io/github/forks/huggingface/transformers?style=flat-square&labelColor=343b41" alt="Forks: 35675"></a>
 </span>
 </div><br/>
 
@@ -36,8 +36,8 @@
 <img src="https://avatars.githubusercontent.com/u/16256802?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/hiyouga/LlamaFactory">hiyouga/LlamaFactory</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Unified Efficient Fine-Tuning of 100+ LLMs &amp; VLMs (ACL 2024)</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-31</small><br/><small>🏷️ <code>agent</code> <code>ai</code> <code>deepseek</code> <code>fine-tuning</code> <code>gemma</code> <code>gpt</code></small><br/><br/>
 <span>
-<a href="https://github.com/hiyouga/LlamaFactory/stargazers"><img src="https://img.shields.io/github/stars/hiyouga/LlamaFactory?style=flat-square&labelColor=343b41" alt="Stars: 76758"></a>
-<a href="https://github.com/hiyouga/LlamaFactory/network/members"><img src="https://img.shields.io/github/forks/hiyouga/LlamaFactory?style=flat-square&labelColor=343b41" alt="Forks: 9517"></a>
+<a href="https://github.com/hiyouga/LlamaFactory/stargazers"><img src="https://img.shields.io/github/stars/hiyouga/LlamaFactory?style=flat-square&labelColor=343b41" alt="Stars: 76762"></a>
+<a href="https://github.com/hiyouga/LlamaFactory/network/members"><img src="https://img.shields.io/github/forks/hiyouga/LlamaFactory?style=flat-square&labelColor=343b41" alt="Forks: 9519"></a>
 </span>
 </div><br/>
 
@@ -45,8 +45,8 @@
 <img src="https://avatars.githubusercontent.com/u/241138?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/karpathy/nanochat">karpathy/nanochat</a> 🔥🔥🔥</strong> <br/><br/>
 <em>The best ChatGPT that $100 can buy.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-09-07</small><br/><br/>
 <span>
-<a href="https://github.com/karpathy/nanochat/stargazers"><img src="https://img.shields.io/github/stars/karpathy/nanochat?style=flat-square&labelColor=343b41" alt="Stars: 61693"></a>
-<a href="https://github.com/karpathy/nanochat/network/members"><img src="https://img.shields.io/github/forks/karpathy/nanochat?style=flat-square&labelColor=343b41" alt="Forks: 8677"></a>
+<a href="https://github.com/karpathy/nanochat/stargazers"><img src="https://img.shields.io/github/stars/karpathy/nanochat?style=flat-square&labelColor=343b41" alt="Stars: 61716"></a>
+<a href="https://github.com/karpathy/nanochat/network/members"><img src="https://img.shields.io/github/forks/karpathy/nanochat?style=flat-square&labelColor=343b41" alt="Forks: 8678"></a>
 </span>
 </div><br/>
 
@@ -54,8 +54,8 @@
 <img src="https://avatars.githubusercontent.com/u/1342004?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/google/langextract">google/langextract</a> 🔥🔥🔥</strong> <br/><br/>
 <em>A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2026-12-23</small><br/><small>🏷️ <code>gemini</code> <code>gemini-ai</code> <code>gemini-api</code> <code>gemini-flash</code> <code>gemini-pro</code> <code>information-extration</code></small><br/><br/>
 <span>
-<a href="https://github.com/google/langextract/stargazers"><img src="https://img.shields.io/github/stars/google/langextract?style=flat-square&labelColor=343b41" alt="Stars: 40155"></a>
-<a href="https://github.com/google/langextract/network/members"><img src="https://img.shields.io/github/forks/google/langextract?style=flat-square&labelColor=343b41" alt="Forks: 2854"></a>
+<a href="https://github.com/google/langextract/stargazers"><img src="https://img.shields.io/github/stars/google/langextract?style=flat-square&labelColor=343b41" alt="Stars: 40165"></a>
+<a href="https://github.com/google/langextract/network/members"><img src="https://img.shields.io/github/forks/google/langextract?style=flat-square&labelColor=343b41" alt="Forks: 2859"></a>
 </span>
 </div><br/>
 
@@ -63,8 +63,8 @@
 <img src="https://avatars.githubusercontent.com/u/43830688?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/google-research/bert">google-research/bert</a> 🔥🔥🔥</strong> <code>⚠️ Archived</code><br/><br/>
 <em>TensorFlow code and pre-trained models for BERT</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2024-07-23</small><br/><small>🏷️ <code>google</code> <code>natural-language-processing</code> <code>natural-language-understanding</code> <code>nlp</code> <code>tensorflow</code></small><br/><br/>
 <span>
-<a href="https://github.com/google-research/bert/stargazers"><img src="https://img.shields.io/github/stars/google-research/bert?style=flat-square&labelColor=343b41" alt="Stars: 39989"></a>
-<a href="https://github.com/google-research/bert/network/members"><img src="https://img.shields.io/github/forks/google-research/bert?style=flat-square&labelColor=343b41" alt="Forks: 9613"></a>
+<a href="https://github.com/google-research/bert/stargazers"><img src="https://img.shields.io/github/stars/google-research/bert?style=flat-square&labelColor=343b41" alt="Stars: 39988"></a>
+<a href="https://github.com/google-research/bert/network/members"><img src="https://img.shields.io/github/forks/google-research/bert?style=flat-square&labelColor=343b41" alt="Forks: 9612"></a>
 </span>
 </div><br/>
 
@@ -90,7 +90,7 @@
 <img src="https://avatars.githubusercontent.com/u/177965497?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/MinishLab/model2vec">MinishLab/model2vec</a> 🔥</strong> <br/><br/>
 <em>Fast State-of-the-Art Static Embeddings</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-27</small><br/><small>🏷️ <code>ai</code> <code>embeddings</code> <code>machine-learning</code> <code>model2vec</code> <code>nlp</code> <code>python</code></small><br/><br/>
 <span>
-<a href="https://github.com/MinishLab/model2vec/stargazers"><img src="https://img.shields.io/github/stars/MinishLab/model2vec?style=flat-square&labelColor=343b41" alt="Stars: 2336"></a>
+<a href="https://github.com/MinishLab/model2vec/stargazers"><img src="https://img.shields.io/github/stars/MinishLab/model2vec?style=flat-square&labelColor=343b41" alt="Stars: 2337"></a>
 <a href="https://github.com/MinishLab/model2vec/network/members"><img src="https://img.shields.io/github/forks/MinishLab/model2vec?style=flat-square&labelColor=343b41" alt="Forks: 138"></a>
 </span>
 </div><br/>

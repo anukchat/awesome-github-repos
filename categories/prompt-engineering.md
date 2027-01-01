@@ -31,8 +31,8 @@
 <img src="https://avatars.githubusercontent.com/u/30384625?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/dair-ai/Prompt-Engineering-Guide">dair-ai/Prompt-Engineering-Guide</a> 🔥🔥🔥</strong> <br/><br/>
 <em>🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.</em><br/><small><code>MDX</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-03-11</small><br/><small>🏷️ <code>agent</code> <code>agents</code> <code>ai-agents</code> <code>chatgpt</code> <code>deep-learning</code> <code>generative-ai</code></small><br/><br/>
 <span>
-<a href="https://github.com/dair-ai/Prompt-Engineering-Guide/stargazers"><img src="https://img.shields.io/github/stars/dair-ai/Prompt-Engineering-Guide?style=flat-square&labelColor=343b41" alt="Stars: 81116"></a>
-<a href="https://github.com/dair-ai/Prompt-Engineering-Guide/network/members"><img src="https://img.shields.io/github/forks/dair-ai/Prompt-Engineering-Guide?style=flat-square&labelColor=343b41" alt="Forks: 8849"></a>
+<a href="https://github.com/dair-ai/Prompt-Engineering-Guide/stargazers"><img src="https://img.shields.io/github/stars/dair-ai/Prompt-Engineering-Guide?style=flat-square&labelColor=343b41" alt="Stars: 81124"></a>
+<a href="https://github.com/dair-ai/Prompt-Engineering-Guide/network/members"><img src="https://img.shields.io/github/forks/dair-ai/Prompt-Engineering-Guide?style=flat-square&labelColor=343b41" alt="Forks: 8850"></a>
 </span>
 </div><br/>
 
@@ -40,8 +40,8 @@
 <img src="https://avatars.githubusercontent.com/u/260490621?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/gsd-build/get-shit-done">gsd-build/get-shit-done</a> 🔥🔥🔥</strong> <code>⚠️ Archived</code><br/><br/>
 <em>A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.</em><br/><small><code>JavaScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-05-31</small><br/><small>🏷️ <code>claude-code</code> <code>context-engineering</code> <code>meta-prompting</code> <code>spec-driven-development</code></small><br/><br/>
 <span>
-<a href="https://github.com/gsd-build/get-shit-done/stargazers"><img src="https://img.shields.io/github/stars/gsd-build/get-shit-done?style=flat-square&labelColor=343b41" alt="Stars: 63979"></a>
-<a href="https://github.com/gsd-build/get-shit-done/network/members"><img src="https://img.shields.io/github/forks/gsd-build/get-shit-done?style=flat-square&labelColor=343b41" alt="Forks: 5440"></a>
+<a href="https://github.com/gsd-build/get-shit-done/stargazers"><img src="https://img.shields.io/github/stars/gsd-build/get-shit-done?style=flat-square&labelColor=343b41" alt="Stars: 63978"></a>
+<a href="https://github.com/gsd-build/get-shit-done/network/members"><img src="https://img.shields.io/github/forks/gsd-build/get-shit-done?style=flat-square&labelColor=343b41" alt="Forks: 5438"></a>
 </span>
 </div><br/>
 
@@ -49,7 +49,7 @@
 <img src="https://avatars.githubusercontent.com/u/76263028?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/anthropics/prompt-eng-interactive-tutorial">anthropics/prompt-eng-interactive-tutorial</a> 🔥🔥🔥</strong> <br/><br/>
 <em>Anthropic's Interactive Prompt Engineering Tutorial</em><br/><small><code>Jupyter Notebook</code> &nbsp;•&nbsp; 🕒 Updated 2026-12-21</small><br/><br/>
 <span>
-<a href="https://github.com/anthropics/prompt-eng-interactive-tutorial/stargazers"><img src="https://img.shields.io/github/stars/anthropics/prompt-eng-interactive-tutorial?style=flat-square&labelColor=343b41" alt="Stars: 41069"></a>
+<a href="https://github.com/anthropics/prompt-eng-interactive-tutorial/stargazers"><img src="https://img.shields.io/github/stars/anthropics/prompt-eng-interactive-tutorial?style=flat-square&labelColor=343b41" alt="Stars: 41068"></a>
 <a href="https://github.com/anthropics/prompt-eng-interactive-tutorial/network/members"><img src="https://img.shields.io/github/forks/anthropics/prompt-eng-interactive-tutorial?style=flat-square&labelColor=343b41" alt="Forks: 4622"></a>
 </span>
 </div><br/>
@@ -58,8 +58,8 @@
 <img src="https://avatars.githubusercontent.com/u/132029956?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering">muratcankoylan/Agent-Skills-for-Context-Engineering</a> 🔥🔥</strong> <br/><br/>
 <em>A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-24</small><br/><br/>
 <span>
-<a href="https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/stargazers"><img src="https://img.shields.io/github/stars/muratcankoylan/Agent-Skills-for-Context-Engineering?style=flat-square&labelColor=343b41" alt="Stars: 18597"></a>
-<a href="https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/network/members"><img src="https://img.shields.io/github/forks/muratcankoylan/Agent-Skills-for-Context-Engineering?style=flat-square&labelColor=343b41" alt="Forks: 1538"></a>
+<a href="https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/stargazers"><img src="https://img.shields.io/github/stars/muratcankoylan/Agent-Skills-for-Context-Engineering?style=flat-square&labelColor=343b41" alt="Stars: 18599"></a>
+<a href="https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/network/members"><img src="https://img.shields.io/github/forks/muratcankoylan/Agent-Skills-for-Context-Engineering?style=flat-square&labelColor=343b41" alt="Forks: 1540"></a>
 </span>
 </div><br/>
 
@@ -76,8 +76,8 @@
 <img src="https://avatars.githubusercontent.com/u/152629781?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/567-labs/instructor">567-labs/instructor</a> 🔥🔥</strong> <br/><br/>
 <em>structured outputs for llms</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-29</small><br/><small>🏷️ <code>openai</code> <code>openai-function-calli</code> <code>openai-functions</code> <code>pydantic-v2</code> <code>python</code> <code>validation</code></small><br/><br/>
 <span>
-<a href="https://github.com/567-labs/instructor/stargazers"><img src="https://img.shields.io/github/stars/567-labs/instructor?style=flat-square&labelColor=343b41" alt="Stars: 14231"></a>
-<a href="https://github.com/567-labs/instructor/network/members"><img src="https://img.shields.io/github/forks/567-labs/instructor?style=flat-square&labelColor=343b41" alt="Forks: 1530"></a>
+<a href="https://github.com/567-labs/instructor/stargazers"><img src="https://img.shields.io/github/stars/567-labs/instructor?style=flat-square&labelColor=343b41" alt="Stars: 14237"></a>
+<a href="https://github.com/567-labs/instructor/network/members"><img src="https://img.shields.io/github/forks/567-labs/instructor?style=flat-square&labelColor=343b41" alt="Forks: 1534"></a>
 </span>
 </div><br/>
 
@@ -85,7 +85,7 @@
 <img src="https://avatars.githubusercontent.com/u/6154722?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/microsoft/promptflow">microsoft/promptflow</a> 🔥🔥</strong> <br/><br/>
 <em>Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring.</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-11-22</small><br/><small>🏷️ <code>ai</code> <code>ai-application-development</code> <code>ai-applications</code> <code>chatgpt</code> <code>gpt</code> <code>llm</code></small><br/><br/>
 <span>
-<a href="https://github.com/microsoft/promptflow/stargazers"><img src="https://img.shields.io/github/stars/microsoft/promptflow?style=flat-square&labelColor=343b41" alt="Stars: 11305"></a>
+<a href="https://github.com/microsoft/promptflow/stargazers"><img src="https://img.shields.io/github/stars/microsoft/promptflow?style=flat-square&labelColor=343b41" alt="Stars: 11304"></a>
 <a href="https://github.com/microsoft/promptflow/network/members"><img src="https://img.shields.io/github/forks/microsoft/promptflow?style=flat-square&labelColor=343b41" alt="Forks: 1124"></a>
 </span>
 </div><br/>
@@ -103,8 +103,8 @@
 <img src="https://avatars.githubusercontent.com/u/224673167?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/gepa-ai/gepa">gepa-ai/gepa</a> 🔥🔥</strong> <br/><br/>
 <em>Optimize prompts, code, and more with AI-powered Reflective Optimization</em><br/><small><code>Jupyter Notebook</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-28</small><br/><small>🏷️ <code>agent-skills</code> <code>coding-agent</code> <code>discovery</code> <code>distributed-evolutionary-algorithms</code> <code>evolutionary-algorithms</code> <code>genetic-algorithm</code></small><br/><br/>
 <span>
-<a href="https://github.com/gepa-ai/gepa/stargazers"><img src="https://img.shields.io/github/stars/gepa-ai/gepa?style=flat-square&labelColor=343b41" alt="Stars: 8062"></a>
-<a href="https://github.com/gepa-ai/gepa/network/members"><img src="https://img.shields.io/github/forks/gepa-ai/gepa?style=flat-square&labelColor=343b41" alt="Forks: 690"></a>
+<a href="https://github.com/gepa-ai/gepa/stargazers"><img src="https://img.shields.io/github/stars/gepa-ai/gepa?style=flat-square&labelColor=343b41" alt="Stars: 8074"></a>
+<a href="https://github.com/gepa-ai/gepa/network/members"><img src="https://img.shields.io/github/forks/gepa-ai/gepa?style=flat-square&labelColor=343b41" alt="Forks: 692"></a>
 </span>
 </div><br/>
 
@@ -113,7 +113,7 @@
 <em>TokenWise: Self-Evolving Context with Up to 50% Token Savings</em><br/><small><code>TypeScript</code> &nbsp;•&nbsp; ⚖️ MIT &nbsp;•&nbsp; 🕒 Updated 2026-12-28</small><br/><small>🏷️ <code>ai-agents</code> <code>claude-code</code> <code>codex</code> <code>context-engineering</code> <code>llm</code> <code>token-optimization</code></small><br/><br/>
 <span>
 <a href="https://github.com/HKUDS/TokenWise/stargazers"><img src="https://img.shields.io/github/stars/HKUDS/TokenWise?style=flat-square&labelColor=343b41" alt="Stars: 2312"></a>
-<a href="https://github.com/HKUDS/TokenWise/network/members"><img src="https://img.shields.io/github/forks/HKUDS/TokenWise?style=flat-square&labelColor=343b41" alt="Forks: 272"></a>
+<a href="https://github.com/HKUDS/TokenWise/network/members"><img src="https://img.shields.io/github/forks/HKUDS/TokenWise?style=flat-square&labelColor=343b41" alt="Forks: 271"></a>
 </span>
 </div><br/>
 
@@ -121,7 +121,7 @@
 <img src="https://avatars.githubusercontent.com/u/48590610?v=4" width="28" style="vertical-align:middle; border-radius:50%;"/> <strong><a href="https://github.com/THUDM/P-tuning-v2">THUDM/P-tuning-v2</a> 🔥</strong> <br/><br/>
 <em>An optimized deep prompt tuning strategy comparable to fine-tuning across scales and tasks</em><br/><small><code>Python</code> &nbsp;•&nbsp; ⚖️ Apache-2.0 &nbsp;•&nbsp; 🕒 Updated 2023-11-16</small><br/><small>🏷️ <code>natural-language-processing</code> <code>p-tuning</code> <code>parameter-efficient-learning</code> <code>pretrained-language-model</code> <code>prompt-tuning</code></small><br/><br/>
 <span>
-<a href="https://github.com/THUDM/P-tuning-v2/stargazers"><img src="https://img.shields.io/github/stars/THUDM/P-tuning-v2?style=flat-square&labelColor=343b41" alt="Stars: 2076"></a>
+<a href="https://github.com/THUDM/P-tuning-v2/stargazers"><img src="https://img.shields.io/github/stars/THUDM/P-tuning-v2?style=flat-square&labelColor=343b41" alt="Stars: 2075"></a>
 <a href="https://github.com/THUDM/P-tuning-v2/network/members"><img src="https://img.shields.io/github/forks/THUDM/P-tuning-v2?style=flat-square&labelColor=343b41" alt="Forks: 211"></a>
 </span>
 </div><br/>

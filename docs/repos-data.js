@@ -1,6 +1,6 @@
 window.AWESOME_REPOS_DATA = {
-  "generatedAt": "2026-12-31T05:15:07.955Z",
-  "totalRepos": 867,
+  "generatedAt": "2027-01-01T05:38:57.790Z",
+  "totalRepos": 870,
   "categories": [
     {
       "name": "Large Language Models (LLMs)",
@@ -42,7 +42,7 @@ window.AWESOME_REPOS_DATA = {
       "icon": "🔌",
       "slug": "model-context-protocol-mcp",
       "desc": "Tools, clients, servers, and implementations for managing model context.",
-      "count": 40
+      "count": 41
     },
     {
       "name": "AI Frameworks & Toolkits",
@@ -70,7 +70,7 @@ window.AWESOME_REPOS_DATA = {
       "icon": "👁️",
       "slug": "computer-vision-image-generation",
       "desc": "Vision models, image editing, Stable Diffusion tools, multimodal setups.",
-      "count": 26
+      "count": 27
     },
     {
       "name": "Speech & Audio (TTS, ASR, Music)",
@@ -105,7 +105,7 @@ window.AWESOME_REPOS_DATA = {
       "icon": "🎓",
       "slug": "ai-in-education-courses",
       "desc": "Bootcamps, lecture notes, LLM/ML tutorials, beginner guides.",
-      "count": 80
+      "count": 81
     },
     {
       "name": "AI Testing & Evaluation",
@@ -223,6 +223,81 @@ window.AWESOME_REPOS_DATA = {
   "repos": [
     {
       "rankOrder": 0,
+      "full_name": "Thysrael/Horizon",
+      "name": "Horizon",
+      "owner": "Thysrael",
+      "avatar": "https://avatars.githubusercontent.com/u/72613958?v=4",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "category": "Model Context Protocol (MCP)",
+      "stars": 25030,
+      "forks": 3203,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "aggregator",
+        "feishu-bot",
+        "llm",
+        "mcp",
+        "news",
+        "openclaw",
+        "personal-assistant",
+        "python"
+      ],
+      "archived": false,
+      "pushed_at": "2027-01-01",
+      "starred_at": "2026-12-31",
+      "homepage": "https://www.horizon1123.top"
+    },
+    {
+      "rankOrder": 1,
+      "full_name": "opendatalab/MinerU",
+      "name": "MinerU",
+      "owner": "opendatalab",
+      "avatar": "https://avatars.githubusercontent.com/u/97503431?v=4",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "category": "Computer Vision & Image Generation",
+      "stars": 90723,
+      "forks": 7280,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "topics": [
+        "ai4science",
+        "document-analysis",
+        "docx",
+        "extract-data",
+        "iwork",
+        "layout-analysis",
+        "ocr",
+        "parser"
+      ],
+      "archived": false,
+      "pushed_at": "2027-01-01",
+      "starred_at": "2026-12-31",
+      "homepage": "https://opendatalab.github.io/MinerU/"
+    },
+    {
+      "rankOrder": 2,
+      "full_name": "hmason/pretraining-handbook",
+      "name": "pretraining-handbook",
+      "owner": "hmason",
+      "avatar": "https://avatars.githubusercontent.com/u/17936?v=4",
+      "url": "https://github.com/hmason/pretraining-handbook",
+      "description": "Training an LLM from scratch: a pre-training handbook",
+      "category": "AI in Education & Courses",
+      "stars": 619,
+      "forks": 153,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "archived": false,
+      "pushed_at": "2026-12-24",
+      "starred_at": "2026-12-31",
+      "homepage": null
+    },
+    {
+      "rankOrder": 3,
       "full_name": "doorlessai/explainer-video",
       "name": "explainer-video",
       "owner": "doorlessai",
@@ -230,8 +305,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/doorlessai/explainer-video",
       "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 8061,
-      "forks": 1295,
+      "stars": 8327,
+      "forks": 1325,
       "language": "HTML",
       "license": "MIT",
       "topics": [
@@ -245,12 +320,12 @@ window.AWESOME_REPOS_DATA = {
         "data-visualization"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-12-28",
       "homepage": "https://doorlessai.github.io/explainer-video/"
     },
     {
-      "rankOrder": 1,
+      "rankOrder": 4,
       "full_name": "PopostAI/popost",
       "name": "popost",
       "owner": "PopostAI",
@@ -258,8 +333,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/PopostAI/popost",
       "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 13753,
-      "forks": 909,
+      "stars": 14097,
+      "forks": 945,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "topics": [
@@ -278,7 +353,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://popost.ai"
     },
     {
-      "rankOrder": 2,
+      "rankOrder": 5,
       "full_name": "tw93/Kami",
       "name": "Kami",
       "owner": "tw93",
@@ -286,8 +361,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/tw93/Kami",
       "description": "👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 13353,
-      "forks": 610,
+      "stars": 13379,
+      "forks": 611,
       "language": "HTML",
       "license": "MIT",
       "topics": [
@@ -306,7 +381,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://kami.tw93.fun"
     },
     {
-      "rankOrder": 3,
+      "rankOrder": 6,
       "full_name": "alchaincyf/huashu-design",
       "name": "huashu-design",
       "owner": "alchaincyf",
@@ -314,8 +389,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/alchaincyf/huashu-design",
       "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 33074,
-      "forks": 3403,
+      "stars": 33107,
+      "forks": 3405,
       "language": "HTML",
       "license": "MIT",
       "topics": [
@@ -334,7 +409,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.huasheng.ai/skills/huashu-design/"
     },
     {
-      "rankOrder": 4,
+      "rankOrder": 7,
       "full_name": "tt-a1i/archify",
       "name": "archify",
       "owner": "tt-a1i",
@@ -342,8 +417,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 116008,
-      "forks": 7973,
+      "stars": 116365,
+      "forks": 7995,
       "language": "JavaScript",
       "license": "Apache-2.0",
       "topics": [
@@ -357,12 +432,12 @@ window.AWESOME_REPOS_DATA = {
         "coding-agents"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-12-28",
       "homepage": "https://archify.si"
     },
     {
-      "rankOrder": 5,
+      "rankOrder": 8,
       "full_name": "op7418/guizang-social-card-skill",
       "name": "guizang-social-card-skill",
       "owner": "op7418",
@@ -370,8 +445,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/op7418/guizang-social-card-skill",
       "description": "🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 8720,
-      "forks": 642,
+      "stars": 8728,
+      "forks": 644,
       "language": "HTML",
       "license": "AGPL-3.0",
       "topics": [
@@ -390,7 +465,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://github.com/op7418/guizang-social-card-skill"
     },
     {
-      "rankOrder": 6,
+      "rankOrder": 9,
       "full_name": "egoist/grace",
       "name": "grace",
       "owner": "egoist",
@@ -398,18 +473,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/egoist/grace",
       "description": "Write fast and provable code with Grace",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 103,
-      "forks": 9,
+      "stars": 112,
+      "forks": 12,
       "language": "Grace",
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-12-28",
       "homepage": "https://grace.egoist.dev"
     },
     {
-      "rankOrder": 7,
+      "rankOrder": 10,
       "full_name": "amitshekhariitbhu/llm-inference-engineering",
       "name": "llm-inference-engineering",
       "owner": "amitshekhariitbhu",
@@ -417,7 +492,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/amitshekhariitbhu/llm-inference-engineering",
       "description": "Learn LLM Inference Engineering step by step - from KV cache, PagedAttention, and continuous batching to vLLM, SGLang, and GPUs.",
       "category": "Large Language Models (LLMs)",
-      "stars": 583,
+      "stars": 584,
       "forks": 80,
       "language": "Markdown",
       "license": "Apache-2.0",
@@ -436,7 +511,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://outcomeschool.com/program/ai-and-machine-learning"
     },
     {
-      "rankOrder": 8,
+      "rankOrder": 11,
       "full_name": "context-dot-dev/tablextract",
       "name": "tablextract",
       "owner": "context-dot-dev",
@@ -444,8 +519,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/context-dot-dev/tablextract",
       "description": "Turn messy HTML and text-based PDF tables into clean JSON with a 39 KB model. Runs offline in Node.js and browsers. No API key required.",
       "category": "Productivity & Developer Tools",
-      "stars": 223,
-      "forks": 17,
+      "stars": 232,
+      "forks": 18,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -463,7 +538,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 9,
+      "rankOrder": 12,
       "full_name": "context-dot-dev/blood-browser",
       "name": "blood-browser",
       "owner": "context-dot-dev",
@@ -471,8 +546,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "category": "Web Scraping & Automation",
-      "stars": 5604,
-      "forks": 440,
+      "stars": 5975,
+      "forks": 486,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -486,12 +561,12 @@ window.AWESOME_REPOS_DATA = {
         "puppeteer"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-12-26",
       "homepage": "https://bloodbrowser.context.dev"
     },
     {
-      "rankOrder": 10,
+      "rankOrder": 13,
       "full_name": "anthropics/rattle",
       "name": "rattle",
       "owner": "anthropics",
@@ -499,8 +574,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/anthropics/rattle",
       "description": "Rattle Research preview. Not maintained and not accepting contributions. > [!WARNING] > Rattle is not security audited, so it should not be used for deployment...",
       "category": "Others",
-      "stars": 34623,
-      "forks": 3002,
+      "stars": 34761,
+      "forks": 2928,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
@@ -510,7 +585,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 11,
+      "rankOrder": 14,
       "full_name": "cloudspannerecosystem/spannercg",
       "name": "spannercg",
       "owner": "cloudspannerecosystem",
@@ -518,8 +593,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/cloudspannerecosystem/spannercg",
       "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 4478,
-      "forks": 249,
+      "stars": 4612,
+      "forks": 263,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -533,7 +608,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.cloud.google.com/spanner/docs/graph/overview"
     },
     {
-      "rankOrder": 12,
+      "rankOrder": 15,
       "full_name": "FareedKhan-dev/train-llm-from-scratch",
       "name": "train-llm-from-scratch",
       "owner": "FareedKhan-dev",
@@ -541,8 +616,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/FareedKhan-dev/train-llm-from-scratch",
       "description": "A straightforward method for training your LLM, from downloading data to generating text.",
       "category": "AI in Education & Courses",
-      "stars": 13958,
-      "forks": 1934,
+      "stars": 13966,
+      "forks": 1936,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -559,7 +634,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://fareedkhan-dev.github.io/train-llm-from-scratch/"
     },
     {
-      "rankOrder": 13,
+      "rankOrder": 16,
       "full_name": "gke-labs/env-rl",
       "name": "env-rl",
       "owner": "gke-labs",
@@ -567,18 +642,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/gke-labs/env-rl",
       "description": "",
       "category": "LLMOps & Deployment",
-      "stars": 307,
-      "forks": 42,
+      "stars": 310,
+      "forks": 45,
       "language": "Go",
       "license": "Apache-2.0",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-12-21",
       "homepage": null
     },
     {
-      "rankOrder": 14,
+      "rankOrder": 17,
       "full_name": "antirez/ds4",
       "name": "ds4",
       "owner": "antirez",
@@ -586,8 +661,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/antirez/ds4",
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "category": "Computer Vision & Image Generation",
-      "stars": 25386,
-      "forks": 2488,
+      "stars": 25398,
+      "forks": 2491,
       "language": "C",
       "license": "MIT",
       "topics": [],
@@ -597,7 +672,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 15,
+      "rankOrder": 18,
       "full_name": "jax-ml/scaling-book",
       "name": "scaling-book",
       "owner": "jax-ml",
@@ -605,7 +680,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/jax-ml/scaling-book",
       "description": "Home for \"How To Scale Your Model\", a short blog-style textbook about scaling LLMs on TPUs",
       "category": "AI in Education & Courses",
-      "stars": 1629,
+      "stars": 1640,
       "forks": 228,
       "language": "SCSS",
       "license": "MIT",
@@ -622,7 +697,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://jax-ml.github.io/scaling-book/"
     },
     {
-      "rankOrder": 16,
+      "rankOrder": 19,
       "full_name": "langbot-app/LangBot",
       "name": "LangBot",
       "owner": "langbot-app",
@@ -630,8 +705,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 28153,
-      "forks": 2649,
+      "stars": 28324,
+      "forks": 2656,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -645,12 +720,12 @@ window.AWESOME_REPOS_DATA = {
         "kook"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-12-17",
       "homepage": "https://space.langbot.app/cloud"
     },
     {
-      "rankOrder": 17,
+      "rankOrder": 20,
       "full_name": "pingdotgg/t3code",
       "name": "t3code",
       "owner": "pingdotgg",
@@ -658,8 +733,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 118669,
-      "forks": 19292,
+      "stars": 119703,
+      "forks": 19433,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -673,12 +748,12 @@ window.AWESOME_REPOS_DATA = {
         "vibe-coding"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-12-15",
       "homepage": "https://t3.codes"
     },
     {
-      "rankOrder": 18,
+      "rankOrder": 21,
       "full_name": "google-research/google-research",
       "name": "google-research",
       "owner": "google-research",
@@ -686,7 +761,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/google-research/google-research",
       "description": "Google Research",
       "category": "Machine Learning (Traditional)",
-      "stars": 39970,
+      "stars": 39976,
       "forks": 8569,
       "language": "Jupyter Notebook",
       "license": "Apache-2.0",
@@ -696,12 +771,12 @@ window.AWESOME_REPOS_DATA = {
         "research"
       ],
       "archived": false,
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-12-15",
       "homepage": "https://research.google"
     },
     {
-      "rankOrder": 19,
+      "rankOrder": 22,
       "full_name": "docnano-ai/docnano",
       "name": "docnano",
       "owner": "docnano-ai",
@@ -720,7 +795,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docnano-ai.github.io/docnano/"
     },
     {
-      "rankOrder": 20,
+      "rankOrder": 23,
       "full_name": "thesysdev/openui",
       "name": "openui",
       "owner": "thesysdev",
@@ -728,8 +803,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 28889,
-      "forks": 1864,
+      "stars": 29230,
+      "forks": 1880,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -748,7 +823,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.openui.com"
     },
     {
-      "rankOrder": 21,
+      "rankOrder": 24,
       "full_name": "LadybirdBrowser/ladybird",
       "name": "ladybird",
       "owner": "LadybirdBrowser",
@@ -756,8 +831,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "category": "Others",
-      "stars": 73158,
-      "forks": 3541,
+      "stars": 73358,
+      "forks": 3548,
       "language": "Rust",
       "license": "BSD-2-Clause",
       "topics": [
@@ -765,12 +840,12 @@ window.AWESOME_REPOS_DATA = {
         "browser-engine"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-12-11",
       "homepage": "https://ladybird.org"
     },
     {
-      "rankOrder": 22,
+      "rankOrder": 25,
       "full_name": "magnitudedev/magnitude",
       "name": "magnitude",
       "owner": "magnitudedev",
@@ -778,8 +853,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "category": "AI Automation & Workflow Tools",
-      "stars": 26283,
-      "forks": 2256,
+      "stars": 26420,
+      "forks": 2270,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
@@ -789,7 +864,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://magnitude.dev"
     },
     {
-      "rankOrder": 23,
+      "rankOrder": 26,
       "full_name": "zhouxiaoka/autoclip",
       "name": "autoclip",
       "owner": "zhouxiaoka",
@@ -797,8 +872,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "category": "Model Context Protocol (MCP)",
-      "stars": 25762,
-      "forks": 3174,
+      "stars": 25812,
+      "forks": 3185,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -817,7 +892,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://autoclip.tv/"
     },
     {
-      "rankOrder": 24,
+      "rankOrder": 27,
       "full_name": "GuyOnWifi/vllm-ladder",
       "name": "vllm-ladder",
       "owner": "GuyOnWifi",
@@ -845,7 +920,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://easonhuang.dev/blog/llm_inference_engine"
     },
     {
-      "rankOrder": 25,
+      "rankOrder": 28,
       "full_name": "StarTrail-org/PixelRAG",
       "name": "PixelRAG",
       "owner": "StarTrail-org",
@@ -853,8 +928,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/StarTrail-org/PixelRAG",
       "description": "https://arxiv.org/abs/2606.28344. The end of web parsing. The beginning of scalable pixel-native search. link: https://pixelrag.ai/",
       "category": "Knowledge Management & Graphs",
-      "stars": 11481,
-      "forks": 1048,
+      "stars": 11486,
+      "forks": 1049,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -873,7 +948,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://arxiv.org/pdf/2606.28344"
     },
     {
-      "rankOrder": 26,
+      "rankOrder": 29,
       "full_name": "microsoft/FreeHand",
       "name": "FreeHand",
       "owner": "microsoft",
@@ -881,8 +956,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/FreeHand",
       "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 15451,
-      "forks": 1332,
+      "stars": 15552,
+      "forks": 1353,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -895,12 +970,12 @@ window.AWESOME_REPOS_DATA = {
         "terminal-agent"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-12-04",
       "homepage": "https://microsoft.github.io/FreeHand/"
     },
     {
-      "rankOrder": 27,
+      "rankOrder": 30,
       "full_name": "bentoml/BentoML",
       "name": "BentoML",
       "owner": "bentoml",
@@ -909,7 +984,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more!",
       "category": "LLMOps & Deployment",
       "stars": 9001,
-      "forks": 1109,
+      "forks": 1114,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -928,7 +1003,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://bentoml.com"
     },
     {
-      "rankOrder": 28,
+      "rankOrder": 31,
       "full_name": "Jakeschincariol/instagram-agent-skill",
       "name": "instagram-agent-skill",
       "owner": "Jakeschincariol",
@@ -936,8 +1011,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
       "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 14942,
-      "forks": 2355,
+      "stars": 15030,
+      "forks": 2368,
       "language": "Python",
       "license": "MIT",
       "topics": [],
@@ -947,7 +1022,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 29,
+      "rankOrder": 32,
       "full_name": "Nutlope/hallmark",
       "name": "hallmark",
       "owner": "Nutlope",
@@ -955,8 +1030,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Nutlope/hallmark",
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 73887,
-      "forks": 4367,
+      "stars": 74060,
+      "forks": 4383,
       "language": "CSS",
       "license": "MIT",
       "topics": [],
@@ -966,7 +1041,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.usehallmark.com/"
     },
     {
-      "rankOrder": 30,
+      "rankOrder": 33,
       "full_name": "GoogleChrome/modern-web-guidance-src",
       "name": "modern-web-guidance-src",
       "owner": "GoogleChrome",
@@ -974,18 +1049,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 13160,
-      "forks": 718,
+      "stars": 13168,
+      "forks": 723,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-11-21",
       "homepage": "https://goo.gle/modern-web-guidance"
     },
     {
-      "rankOrder": 31,
+      "rankOrder": 34,
       "full_name": "openvinotoolkit/openvino",
       "name": "openvino",
       "owner": "openvinotoolkit",
@@ -993,8 +1068,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/openvinotoolkit/openvino",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "category": "Computer Vision & Image Generation",
-      "stars": 13969,
-      "forks": 3982,
+      "stars": 13974,
+      "forks": 3986,
       "language": "C++",
       "license": "Apache-2.0",
       "topics": [
@@ -1008,12 +1083,12 @@ window.AWESOME_REPOS_DATA = {
         "inference"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-11-21",
       "homepage": "https://docs.openvino.ai"
     },
     {
-      "rankOrder": 32,
+      "rankOrder": 35,
       "full_name": "jingyaogong/minimind",
       "name": "minimind",
       "owner": "jingyaogong",
@@ -1021,8 +1096,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "category": "AI in Education & Courses",
-      "stars": 78117,
-      "forks": 10047,
+      "stars": 78159,
+      "forks": 10056,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -1035,7 +1110,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://jingyaogong.github.io/minimind"
     },
     {
-      "rankOrder": 33,
+      "rankOrder": 36,
       "full_name": "obra/superpowers",
       "name": "superpowers",
       "owner": "obra",
@@ -1043,8 +1118,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 346250,
-      "forks": 30675,
+      "stars": 346633,
+      "forks": 30711,
       "language": "Shell",
       "license": "MIT",
       "topics": [
@@ -1058,12 +1133,12 @@ window.AWESOME_REPOS_DATA = {
         "superpowers"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-11-21",
       "homepage": null
     },
     {
-      "rankOrder": 34,
+      "rankOrder": 37,
       "full_name": "storybookjs/storybook",
       "name": "storybook",
       "owner": "storybookjs",
@@ -1071,8 +1146,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/storybookjs/storybook",
       "description": "Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation",
       "category": "AI Testing & Evaluation",
-      "stars": 92117,
-      "forks": 10611,
+      "stars": 92122,
+      "forks": 10620,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -1086,12 +1161,12 @@ window.AWESOME_REPOS_DATA = {
         "react-native"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-11-17",
       "homepage": "https://storybook.js.org"
     },
     {
-      "rankOrder": 35,
+      "rankOrder": 38,
       "full_name": "patchy631/time-to-first-token",
       "name": "time-to-first-token",
       "owner": "patchy631",
@@ -1099,7 +1174,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/patchy631/time-to-first-token",
       "description": "A 10-week, 30-minutes-a-day roadmap for LLM inference serving and optimization. vLLM, SGLang, quantization, speculative decoding, benchmarking.",
       "category": "MLOps & ML Infrastructure",
-      "stars": 1330,
+      "stars": 1331,
       "forks": 157,
       "language": "HTML",
       "license": "Apache-2.0",
@@ -1118,7 +1193,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 36,
+      "rankOrder": 39,
       "full_name": "postmill-ai/postmill-app",
       "name": "postmill-app",
       "owner": "postmill-ai",
@@ -1146,7 +1221,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://postmill.ai"
     },
     {
-      "rankOrder": 37,
+      "rankOrder": 40,
       "full_name": "hydra-db/selfgraph",
       "name": "selfgraph",
       "owner": "hydra-db",
@@ -1155,7 +1230,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Build and query versioned context graphs for AI agents, with any graph database. Fastest way to build ontologies.",
       "category": "Knowledge Management & Graphs",
       "stars": 393,
-      "forks": 146,
+      "forks": 150,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -1172,7 +1247,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://github.com/hydra-db/selfgraph"
     },
     {
-      "rankOrder": 38,
+      "rankOrder": 41,
       "full_name": "ZhuLinsen/daily_stock_analysis",
       "name": "daily_stock_analysis",
       "owner": "ZhuLinsen",
@@ -1180,8 +1255,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "category": "Finance & Quantitative Tools",
-      "stars": 79148,
-      "forks": 60542,
+      "stars": 79251,
+      "forks": 60583,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -1195,12 +1270,12 @@ window.AWESOME_REPOS_DATA = {
         "llm"
       ],
       "archived": false,
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-11-14",
       "homepage": "https://dsa.zhulinsen.tech"
     },
     {
-      "rankOrder": 39,
+      "rankOrder": 42,
       "full_name": "milind-soni/OpenMausBot",
       "name": "OpenMausBot",
       "owner": "milind-soni",
@@ -1208,8 +1283,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/milind-soni/OpenMausBot",
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 33717,
-      "forks": 4903,
+      "stars": 33804,
+      "forks": 4919,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -1223,40 +1298,40 @@ window.AWESOME_REPOS_DATA = {
         "grok-bot"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-11-14",
       "homepage": "https://www.mausbot.com/"
     },
     {
-      "rankOrder": 40,
+      "rankOrder": 43,
       "full_name": "ClickHouse/loom",
       "name": "loom",
       "owner": "ClickHouse",
       "avatar": "https://avatars.githubusercontent.com/u/54801242?v=4",
       "url": "https://github.com/ClickHouse/loom",
-      "description": "The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.",
+      "description": "The context plane for coding agents: shared memory, code graph and docs linked on one self-hosted ClickHouse server, for Claude Code, Codex and Cursor. Lessons follow your code and get flagged when it changes.",
       "category": "Model Context Protocol (MCP)",
-      "stars": 412,
-      "forks": 112,
+      "stars": 414,
+      "forks": 113,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
         "agent-memory",
         "agentic-memory",
-        "ai-memory",
         "claude-code",
         "claude-code-plugin",
         "clickhouse",
+        "code-graph",
         "code-intelligence",
         "code-search"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-11-14",
       "homepage": "https://loom.clickhouse.com/docs"
     },
     {
-      "rankOrder": 41,
+      "rankOrder": 44,
       "full_name": "MengTo/Skills",
       "name": "Skills",
       "owner": "MengTo",
@@ -1264,8 +1339,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 14760,
-      "forks": 1501,
+      "stars": 14868,
+      "forks": 1503,
       "language": "HTML",
       "license": "MIT",
       "topics": [],
@@ -1275,7 +1350,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://designcode.io"
     },
     {
-      "rankOrder": 42,
+      "rankOrder": 45,
       "full_name": "achimala/dream-loop",
       "name": "dream-loop",
       "owner": "achimala",
@@ -1283,8 +1358,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/achimala/dream-loop",
       "description": "Agent skill for impressive 3D visuals using Blender + image gen + subagent critic",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 2952,
-      "forks": 285,
+      "stars": 2970,
+      "forks": 286,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [],
@@ -1294,7 +1369,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 43,
+      "rankOrder": 46,
       "full_name": "vercel-labs/ui",
       "name": "ui",
       "owner": "vercel-labs",
@@ -1302,8 +1377,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/vercel-labs/ui",
       "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 9373,
-      "forks": 367,
+      "stars": 9384,
+      "forks": 368,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -1317,12 +1392,12 @@ window.AWESOME_REPOS_DATA = {
         "component"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-11-13",
       "homepage": "https://ui-sdk.dev"
     },
     {
-      "rankOrder": 44,
+      "rankOrder": 47,
       "full_name": "ComposioHQ/awesome-claude-skills",
       "name": "awesome-claude-skills",
       "owner": "ComposioHQ",
@@ -1330,8 +1405,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "category": "Awesome Lists & Aggregators",
-      "stars": 82540,
-      "forks": 10676,
+      "stars": 82598,
+      "forks": 10697,
       "language": "Python",
       "license": null,
       "topics": [
@@ -1350,7 +1425,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 45,
+      "rankOrder": 48,
       "full_name": "amosblomqvist/learnharness",
       "name": "learnharness",
       "owner": "amosblomqvist",
@@ -1358,18 +1433,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/amosblomqvist/learnharness",
       "description": "Agent harness for learning difficult things.",
       "category": "Knowledge Management & Graphs",
-      "stars": 19925,
-      "forks": 2325,
+      "stars": 20081,
+      "forks": 2340,
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-11-10",
       "homepage": "learnharness.ai"
     },
     {
-      "rankOrder": 46,
+      "rankOrder": 49,
       "full_name": "JDhruv14/line-art-animation",
       "name": "line-art-animation",
       "owner": "JDhruv14",
@@ -1377,8 +1452,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/JDhruv14/line-art-animation",
       "description": "A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.",
       "category": "Generative AI",
-      "stars": 1838,
-      "forks": 237,
+      "stars": 1868,
+      "forks": 242,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -1393,7 +1468,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 47,
+      "rankOrder": 50,
       "full_name": "cordiverse/cordis",
       "name": "cordis",
       "owner": "cordiverse",
@@ -1401,7 +1476,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/cordiverse/cordis",
       "description": "Meta-Framework of Spatiotemporal Composability",
       "category": "AI Frameworks & Toolkits",
-      "stars": 10389,
+      "stars": 10397,
       "forks": 679,
       "language": "TypeScript",
       "license": "MIT",
@@ -1412,12 +1487,12 @@ window.AWESOME_REPOS_DATA = {
         "plugin"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-11-10",
       "homepage": "https://deepseek-harness.github.io/deepseek-harness/reference/cordis-primer"
     },
     {
-      "rankOrder": 48,
+      "rankOrder": 51,
       "full_name": "janestreet/agent_skills",
       "name": "agent_skills",
       "owner": "janestreet",
@@ -1425,8 +1500,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/janestreet/agent_skills",
       "description": "Agent skills",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 22601,
-      "forks": 1605,
+      "stars": 23478,
+      "forks": 1674,
       "language": null,
       "license": "MIT",
       "topics": [],
@@ -1436,7 +1511,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 49,
+      "rankOrder": 52,
       "full_name": "VoltAgent/claude-code-skills",
       "name": "claude-code-skills",
       "owner": "VoltAgent",
@@ -1444,8 +1519,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/VoltAgent/claude-code-skills",
       "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 38730,
-      "forks": 4644,
+      "stars": 38752,
+      "forks": 4652,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -1459,12 +1534,12 @@ window.AWESOME_REPOS_DATA = {
         "codex-skills"
       ],
       "archived": false,
-      "pushed_at": "2026-12-27",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-11-10",
       "homepage": "https://getdesign.md/design-md-pro"
     },
     {
-      "rankOrder": 50,
+      "rankOrder": 53,
       "full_name": "danyuchn/asd-ste100-skill",
       "name": "asd-ste100-skill",
       "owner": "danyuchn",
@@ -1472,18 +1547,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/danyuchn/asd-ste100-skill",
       "description": "ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 7776,
-      "forks": 454,
+      "stars": 7786,
+      "forks": 457,
       "language": "Python",
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-11-07",
       "homepage": null
     },
     {
-      "rankOrder": 51,
+      "rankOrder": 54,
       "full_name": "SWE-agent/mini-swe-agent",
       "name": "mini-swe-agent",
       "owner": "SWE-agent",
@@ -1491,8 +1566,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/SWE-agent/mini-swe-agent",
       "description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 11034,
-      "forks": 1544,
+      "stars": 11061,
+      "forks": 1547,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -1509,7 +1584,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://mini-swe-agent.com"
     },
     {
-      "rankOrder": 52,
+      "rankOrder": 55,
       "full_name": "Dongbumlee/ontosmith",
       "name": "ontosmith",
       "owner": "Dongbumlee",
@@ -1517,7 +1592,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Dongbumlee/ontosmith",
       "description": "A decision-model-based ontology & knowledge-graph builder — builds governed knowledge graphs from your documents, every fact gated and traceable to its evidence.",
       "category": "Knowledge Management & Graphs",
-      "stars": 373,
+      "stars": 374,
       "forks": 38,
       "language": "Python",
       "license": "MIT",
@@ -1531,12 +1606,12 @@ window.AWESOME_REPOS_DATA = {
         "rag"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-11-06",
       "homepage": "https://dongbumlee.github.io/ontosmith/"
     },
     {
-      "rankOrder": 53,
+      "rankOrder": 56,
       "full_name": "NVIDIA/auto-ontology",
       "name": "auto-ontology",
       "owner": "NVIDIA",
@@ -1544,8 +1619,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/NVIDIA/auto-ontology",
       "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
       "category": "Knowledge Management & Graphs",
-      "stars": 21193,
-      "forks": 2056,
+      "stars": 21221,
+      "forks": 2062,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [],
@@ -1555,7 +1630,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 54,
+      "rankOrder": 57,
       "full_name": "OpenMontageInc/OpenMontage",
       "name": "OpenMontage",
       "owner": "OpenMontageInc",
@@ -1563,8 +1638,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/OpenMontageInc/OpenMontage",
       "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
       "category": "Generative AI",
-      "stars": 92119,
-      "forks": 12621,
+      "stars": 92303,
+      "forks": 12643,
       "language": "Python",
       "license": "AGPL-3.0",
       "topics": [
@@ -1583,7 +1658,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://openmontage.video/"
     },
     {
-      "rankOrder": 55,
+      "rankOrder": 58,
       "full_name": "pbakaus/impeccable",
       "name": "impeccable",
       "owner": "pbakaus",
@@ -1591,8 +1666,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 134197,
-      "forks": 8208,
+      "stars": 134748,
+      "forks": 8258,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -1603,12 +1678,12 @@ window.AWESOME_REPOS_DATA = {
         "slop"
       ],
       "archived": false,
-      "pushed_at": "2026-12-29",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-11-05",
       "homepage": "https://impeccable.style"
     },
     {
-      "rankOrder": 56,
+      "rankOrder": 59,
       "full_name": "coreyhaines31/marketingskills",
       "name": "marketingskills",
       "owner": "coreyhaines31",
@@ -1616,8 +1691,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/coreyhaines31/marketingskills",
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 70082,
-      "forks": 10497,
+      "stars": 70425,
+      "forks": 10544,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -1636,7 +1711,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://marketing-skills.com"
     },
     {
-      "rankOrder": 57,
+      "rankOrder": 60,
       "full_name": "blader/humanizer",
       "name": "humanizer",
       "owner": "blader",
@@ -1644,8 +1719,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/blader/humanizer",
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 86124,
-      "forks": 6859,
+      "stars": 86344,
+      "forks": 6879,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -1664,7 +1739,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://skills.sh/blader/humanizer"
     },
     {
-      "rankOrder": 58,
+      "rankOrder": 61,
       "full_name": "jakubkrehel/skills",
       "name": "skills",
       "owner": "jakubkrehel",
@@ -1672,8 +1747,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/jakubkrehel/skills",
       "description": "A collection of agent skills that help you build great interfaces.",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 14800,
-      "forks": 600,
+      "stars": 14834,
+      "forks": 602,
       "language": "Markdown",
       "license": "MIT",
       "topics": [],
@@ -1683,7 +1758,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://interfaces.dev/magazine/skills"
     },
     {
-      "rankOrder": 59,
+      "rankOrder": 62,
       "full_name": "AgriciDaniel/claude-seo",
       "name": "claude-seo",
       "owner": "AgriciDaniel",
@@ -1691,8 +1766,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/AgriciDaniel/claude-seo",
       "description": "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 37365,
-      "forks": 4911,
+      "stars": 37426,
+      "forks": 4922,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -1710,7 +1785,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "skool.com/ai-marketing-hub-pro"
     },
     {
-      "rankOrder": 60,
+      "rankOrder": 63,
       "full_name": "hyprwm/Hyprland",
       "name": "Hyprland",
       "owner": "hyprwm",
@@ -1718,8 +1793,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/hyprwm/Hyprland",
       "description": "Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.",
       "category": "Productivity & Developer Tools",
-      "stars": 41122,
-      "forks": 2244,
+      "stars": 41130,
+      "forks": 2247,
       "language": "C++",
       "license": "BSD-3-Clause",
       "topics": [
@@ -1734,7 +1809,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://hypr.land"
     },
     {
-      "rankOrder": 61,
+      "rankOrder": 64,
       "full_name": "deepseek-ai/dsh-superagent-prototype",
       "name": "dsh-superagent-prototype",
       "owner": "deepseek-ai",
@@ -1742,7 +1817,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
       "description": "Towards a More Autonomous Agent System",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 25888,
+      "stars": 25899,
       "forks": 3309,
       "language": "TypeScript",
       "license": "MIT",
@@ -1753,7 +1828,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 62,
+      "rankOrder": 65,
       "full_name": "thinkrail/thinkrail",
       "name": "thinkrail",
       "owner": "thinkrail",
@@ -1761,8 +1836,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/thinkrail/thinkrail",
       "description": "ThinkRail is the agentic IDE that gets better every time you use it",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 8662,
-      "forks": 573,
+      "stars": 8665,
+      "forks": 575,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -1776,12 +1851,12 @@ window.AWESOME_REPOS_DATA = {
         "pi-agent-extension"
       ],
       "archived": false,
-      "pushed_at": "2026-12-29",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-11-03",
       "homepage": "https://thinkrail.ai/"
     },
     {
-      "rankOrder": 63,
+      "rankOrder": 66,
       "full_name": "undefined-ui/second-brain-os",
       "name": "second-brain-os",
       "owner": "undefined-ui",
@@ -1789,7 +1864,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/undefined-ui/second-brain-os",
       "description": "Guides and resources for AI engineers: an agents course, five handbooks, a hands-on second-brain project and a vetted reading list.",
       "category": "Knowledge Management & Graphs",
-      "stars": 1735,
+      "stars": 1736,
       "forks": 293,
       "language": "HTML",
       "license": "MIT",
@@ -1809,7 +1884,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://secondbrainos.dev"
     },
     {
-      "rankOrder": 64,
+      "rankOrder": 67,
       "full_name": "AgriciDaniel/claude-blog",
       "name": "claude-blog",
       "owner": "AgriciDaniel",
@@ -1817,8 +1892,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/AgriciDaniel/claude-blog",
       "description": "Free, open source blog writer for Claude Code. Researches current sources, writes answer-first posts for Google and AI answers, has an independent reviewer score each one out of 100 and ships only after five delivery gates. 32 skills, 30 /blog commands, 5 agents. Active development at AI-Marketing-Hub/claude-blog; public releases ship here.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 3268,
-      "forks": 556,
+      "stars": 3271,
+      "forks": 557,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -1832,12 +1907,12 @@ window.AWESOME_REPOS_DATA = {
         "blog-writing"
       ],
       "archived": false,
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-10-29",
       "homepage": "skool.com/ai-marketing-hub-pro"
     },
     {
-      "rankOrder": 65,
+      "rankOrder": 68,
       "full_name": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official",
       "owner": "anthropics",
@@ -1845,8 +1920,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/anthropics/claude-plugins-official",
       "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 51001,
-      "forks": 5522,
+      "stars": 51045,
+      "forks": 5531,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -1860,7 +1935,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://code.claude.com/docs/en/plugins"
     },
     {
-      "rankOrder": 66,
+      "rankOrder": 69,
       "full_name": "blazickjp/arxiv-mcp-server",
       "name": "arxiv-mcp-server",
       "owner": "blazickjp",
@@ -1868,8 +1943,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/blazickjp/arxiv-mcp-server",
       "description": "A local MCP server for agent literature work. Original-LaTeX section reads, BibTeX from arXiv metadata, and topic watches. Papers stay on disk. Search is optional.",
       "category": "Model Context Protocol (MCP)",
-      "stars": 3368,
-      "forks": 288,
+      "stars": 3369,
+      "forks": 293,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -1888,7 +1963,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.pulsemcp.com/servers/blazickjp-arxiv-mcp-server"
     },
     {
-      "rankOrder": 67,
+      "rankOrder": 70,
       "full_name": "dailydotdev/daily",
       "name": "daily",
       "owner": "dailydotdev",
@@ -1896,7 +1971,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/dailydotdev/daily",
       "description": "daily.dev is the personalized developer news feed and community. Get the best tech content from all over the web in your browser new tab or on mobile. Free and open source.",
       "category": "Finance & Quantitative Tools",
-      "stars": 20206,
+      "stars": 20209,
       "forks": 582,
       "language": "TypeScript",
       "license": "AGPL-3.0",
@@ -1916,7 +1991,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://daily.dev"
     },
     {
-      "rankOrder": 68,
+      "rankOrder": 71,
       "full_name": "Infini-AI-Lab/hermit",
       "name": "hermit",
       "owner": "Infini-AI-Lab",
@@ -1935,7 +2010,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://infini-ai-lab.github.io/hermit/"
     },
     {
-      "rankOrder": 69,
+      "rankOrder": 72,
       "full_name": "macro-inc/macro",
       "name": "macro",
       "owner": "macro-inc",
@@ -1943,8 +2018,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 7287,
-      "forks": 706,
+      "stars": 7308,
+      "forks": 712,
       "language": "Rust",
       "license": "AGPL-3.0",
       "topics": [
@@ -1963,7 +2038,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://macro.com"
     },
     {
-      "rankOrder": 70,
+      "rankOrder": 73,
       "full_name": "microsoft/Agensh",
       "name": "Agensh",
       "owner": "microsoft",
@@ -1971,8 +2046,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/Agensh",
       "description": "Multiagent Intelligence at Scale",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 2272,
-      "forks": 291,
+      "stars": 2287,
+      "forks": 293,
       "language": "Python",
       "license": "MIT",
       "topics": [],
@@ -1982,7 +2057,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://aka.ms/Agensh"
     },
     {
-      "rankOrder": 71,
+      "rankOrder": 74,
       "full_name": "anthropics/sandbox-runtime",
       "name": "sandbox-runtime",
       "owner": "anthropics",
@@ -1990,8 +2065,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/anthropics/sandbox-runtime",
       "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
       "category": "LLMOps & Deployment",
-      "stars": 8814,
-      "forks": 786,
+      "stars": 8835,
+      "forks": 787,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [],
@@ -2001,7 +2076,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 72,
+      "rankOrder": 75,
       "full_name": "ai-openshell/openshell",
       "name": "openshell",
       "owner": "ai-openshell",
@@ -2009,18 +2084,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ai-openshell/openshell",
       "description": "OpenShell is the safe, private runtime for autonomous AI agents.",
       "category": "LLMOps & Deployment",
-      "stars": 22889,
-      "forks": 2222,
+      "stars": 22911,
+      "forks": 2225,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-10-24",
       "homepage": "https://docs.nvidia.com/openshell/latest/"
     },
     {
-      "rankOrder": 73,
+      "rankOrder": 76,
       "full_name": "career-ops-hq/career-ops",
       "name": "career-ops",
       "owner": "career-ops-hq",
@@ -2028,8 +2103,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
       "category": "AI in Education & Courses",
-      "stars": 91830,
-      "forks": 16539,
+      "stars": 92051,
+      "forks": 16580,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -2043,12 +2118,12 @@ window.AWESOME_REPOS_DATA = {
         "claude-plugin"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-10-23",
       "homepage": "https://career-ops.org"
     },
     {
-      "rankOrder": 74,
+      "rankOrder": 77,
       "full_name": "stablyai/orca",
       "name": "orca",
       "owner": "stablyai",
@@ -2056,8 +2131,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 226617,
-      "forks": 14801,
+      "stars": 228600,
+      "forks": 14962,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -2071,12 +2146,12 @@ window.AWESOME_REPOS_DATA = {
         "ghostty"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-10-23",
       "homepage": "https://orca.dev"
     },
     {
-      "rankOrder": 75,
+      "rankOrder": 78,
       "full_name": "google/elephant-goldfish-model",
       "name": "elephant-goldfish-model",
       "owner": "google",
@@ -2084,8 +2159,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/google/elephant-goldfish-model",
       "description": "Open-source plugin for designing and reviewing software with agents",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 28753,
-      "forks": 2164,
+      "stars": 28803,
+      "forks": 2169,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -2104,7 +2179,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://egm.dev"
     },
     {
-      "rankOrder": 76,
+      "rankOrder": 79,
       "full_name": "alexgaoth/awesome-reverse-engineered",
       "name": "awesome-reverse-engineered",
       "owner": "alexgaoth",
@@ -2112,7 +2187,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/alexgaoth/awesome-reverse-engineered",
       "description": "Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, refreshed nightly.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 2038,
+      "stars": 2043,
       "forks": 314,
       "language": "Python",
       "license": "MIT",
@@ -2127,12 +2202,12 @@ window.AWESOME_REPOS_DATA = {
         "game-decompilation"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-10-22",
       "homepage": "https://awesome.alexgaoth.com"
     },
     {
-      "rankOrder": 77,
+      "rankOrder": 80,
       "full_name": "shiyu-coder/Kronos",
       "name": "Kronos",
       "owner": "shiyu-coder",
@@ -2140,8 +2215,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/shiyu-coder/Kronos",
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "category": "Large Language Models (LLMs)",
-      "stars": 50819,
-      "forks": 8343,
+      "stars": 50834,
+      "forks": 8342,
       "language": "Python",
       "license": "MIT",
       "topics": [],
@@ -2151,7 +2226,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 78,
+      "rankOrder": 81,
       "full_name": "withmarbleapp/os-taxonomy",
       "name": "os-taxonomy",
       "owner": "withmarbleapp",
@@ -2159,7 +2234,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/withmarbleapp/os-taxonomy",
       "description": "An open, structured skill taxonomy of primary/elementary education decomposed into fine-grained learning goals.",
       "category": "AI in Education & Courses",
-      "stars": 7929,
+      "stars": 7931,
       "forks": 1292,
       "language": "HTML",
       "license": "ODbL-1.0",
@@ -2170,7 +2245,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 79,
+      "rankOrder": 82,
       "full_name": "ruvnet/ruflo",
       "name": "ruflo",
       "owner": "ruvnet",
@@ -2178,8 +2253,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ruvnet/ruflo",
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 85764,
-      "forks": 10080,
+      "stars": 85873,
+      "forks": 10090,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -2193,12 +2268,12 @@ window.AWESOME_REPOS_DATA = {
         "claude-code"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-10-20",
       "homepage": "https://cognitum.one/ruPro"
     },
     {
-      "rankOrder": 80,
+      "rankOrder": 83,
       "full_name": "google-research/harness2",
       "name": "harness2",
       "owner": "google-research",
@@ -2206,8 +2281,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/google-research/harness2",
       "description": "Recursive Agent Harnessing for an Open World — research and tooling for agent harnesses.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 34285,
-      "forks": 3356,
+      "stars": 34422,
+      "forks": 3363,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [],
@@ -2217,7 +2292,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 81,
+      "rankOrder": 84,
       "full_name": "storytold/artcraft",
       "name": "artcraft",
       "owner": "storytold",
@@ -2225,8 +2300,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/storytold/artcraft",
       "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
       "category": "Generative AI",
-      "stars": 44680,
-      "forks": 6720,
+      "stars": 44741,
+      "forks": 6721,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -2242,7 +2317,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://getartcraft.com"
     },
     {
-      "rankOrder": 82,
+      "rankOrder": 85,
       "full_name": "cathrynlavery/diagram-design",
       "name": "diagram-design",
       "owner": "cathrynlavery",
@@ -2250,8 +2325,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 84909,
-      "forks": 5736,
+      "stars": 85025,
+      "forks": 5750,
       "language": "HTML",
       "license": "MIT",
       "topics": [
@@ -2265,12 +2340,12 @@ window.AWESOME_REPOS_DATA = {
         "svg"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-10-16",
       "homepage": "https://diagramdesign.dev"
     },
     {
-      "rankOrder": 83,
+      "rankOrder": 86,
       "full_name": "typesense/typesense",
       "name": "typesense",
       "owner": "typesense",
@@ -2278,7 +2353,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/typesense/typesense",
       "description": "Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences",
       "category": "Search & Indexing Tools",
-      "stars": 27310,
+      "stars": 27312,
       "forks": 1063,
       "language": "C++",
       "license": "GPL-3.0",
@@ -2298,7 +2373,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://typesense.org"
     },
     {
-      "rankOrder": 84,
+      "rankOrder": 87,
       "full_name": "Nutlope/gloss",
       "name": "gloss",
       "owner": "Nutlope",
@@ -2307,7 +2382,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "A reader that writes answers in the margin. Select any line, ask, and an open model on Together AI answers beside it.",
       "category": "Large Language Models (LLMs)",
       "stars": 345,
-      "forks": 69,
+      "forks": 68,
       "language": "TypeScript",
       "license": null,
       "topics": [],
@@ -2317,7 +2392,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://gloss-lovat.vercel.app"
     },
     {
-      "rankOrder": 85,
+      "rankOrder": 88,
       "full_name": "NationalSecurityAgency/ghidra",
       "name": "ghidra",
       "owner": "NationalSecurityAgency",
@@ -2325,8 +2400,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/NationalSecurityAgency/ghidra",
       "description": "Ghidra is a software reverse engineering (SRE) framework",
       "category": "System & Software Design",
-      "stars": 104446,
-      "forks": 12036,
+      "stars": 104566,
+      "forks": 12043,
       "language": "Java",
       "license": "Apache-2.0",
       "topics": [
@@ -2335,12 +2410,12 @@ window.AWESOME_REPOS_DATA = {
         "software-analysis"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-10-14",
       "homepage": null
     },
     {
-      "rankOrder": 86,
+      "rankOrder": 89,
       "full_name": "Twigpine/zero",
       "name": "zero",
       "owner": "Twigpine",
@@ -2348,8 +2423,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Twigpine/zero",
       "description": "The coding agent that answers to you, your model, your machine, your rules.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 1801,
-      "forks": 221,
+      "stars": 1800,
+      "forks": 219,
       "language": "Go",
       "license": "MIT",
       "topics": [
@@ -2363,12 +2438,12 @@ window.AWESOME_REPOS_DATA = {
         "gemini"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-10-14",
       "homepage": "https://zero.twigpine.com"
     },
     {
-      "rankOrder": 87,
+      "rankOrder": 90,
       "full_name": "trymirai/uzu",
       "name": "uzu",
       "owner": "trymirai",
@@ -2376,8 +2451,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/trymirai/uzu",
       "description": "A high-performance inference engine for AI models",
       "category": "Speech & Audio (TTS, ASR, Music)",
-      "stars": 3715,
-      "forks": 269,
+      "stars": 3714,
+      "forks": 270,
       "language": "Rust",
       "license": "MIT",
       "topics": [
@@ -2395,7 +2470,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://trymirai.com"
     },
     {
-      "rankOrder": 88,
+      "rankOrder": 91,
       "full_name": "nashsu/llm_wiki",
       "name": "llm_wiki",
       "owner": "nashsu",
@@ -2403,8 +2478,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/nashsu/llm_wiki",
       "description": "LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. Instead of traditional RAG (retrieve-and-answer from scratch every time), the LLM incrementally builds and maintains a persistent wiki from your sources。",
       "category": "Knowledge Management & Graphs",
-      "stars": 22555,
-      "forks": 2547,
+      "stars": 22567,
+      "forks": 2545,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "topics": [],
@@ -2414,7 +2489,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 89,
+      "rankOrder": 92,
       "full_name": "mattpocock/skills",
       "name": "skills",
       "owner": "mattpocock",
@@ -2422,8 +2497,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 362662,
-      "forks": 30666,
+      "stars": 363773,
+      "forks": 30763,
       "language": "Shell",
       "license": "MIT",
       "topics": [],
@@ -2433,7 +2508,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://aihero.dev/skills"
     },
     {
-      "rankOrder": 90,
+      "rankOrder": 93,
       "full_name": "superdesigndev/treg",
       "name": "treg",
       "owner": "superdesigndev",
@@ -2441,8 +2516,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/superdesigndev/treg",
       "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 11778,
-      "forks": 1421,
+      "stars": 11801,
+      "forks": 1432,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -2456,12 +2531,12 @@ window.AWESOME_REPOS_DATA = {
         "proxy"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-10-09",
       "homepage": "https://treg.to"
     },
     {
-      "rankOrder": 91,
+      "rankOrder": 94,
       "full_name": "velocitybolt/open-extract",
       "name": "open-extract",
       "owner": "velocitybolt",
@@ -2489,7 +2564,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 92,
+      "rankOrder": 95,
       "full_name": "huginn/huginn",
       "name": "huginn",
       "owner": "huginn",
@@ -2497,8 +2572,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/huginn/huginn",
       "description": "Create agents that monitor and act on your behalf.  Your agents are standing by!",
       "category": "Web Scraping & Automation",
-      "stars": 50953,
-      "forks": 4419,
+      "stars": 50964,
+      "forks": 4422,
       "language": "Ruby",
       "license": "MIT",
       "topics": [
@@ -2512,12 +2587,12 @@ window.AWESOME_REPOS_DATA = {
         "rss"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-10-07",
       "homepage": null
     },
     {
-      "rankOrder": 93,
+      "rankOrder": 96,
       "full_name": "morluto/rea",
       "name": "rea",
       "owner": "morluto",
@@ -2525,8 +2600,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 517466,
-      "forks": 122294,
+      "stars": 518551,
+      "forks": 122431,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -2545,7 +2620,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://rea.tools"
     },
     {
-      "rankOrder": 94,
+      "rankOrder": 97,
       "full_name": "overmind-core/overmind",
       "name": "overmind",
       "owner": "overmind-core",
@@ -2553,7 +2628,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/overmind-core/overmind",
       "description": "The platform for continuously improving AI agents.",
       "category": "AI Testing & Evaluation",
-      "stars": 832,
+      "stars": 833,
       "forks": 91,
       "language": "Python",
       "license": "AGPL-3.0",
@@ -2573,7 +2648,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://overmindlab.ai"
     },
     {
-      "rankOrder": 95,
+      "rankOrder": 98,
       "full_name": "tinyhumansai/openhuman",
       "name": "openhuman",
       "owner": "tinyhumansai",
@@ -2581,8 +2656,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/tinyhumansai/openhuman",
       "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 43395,
-      "forks": 4249,
+      "stars": 43404,
+      "forks": 4252,
       "language": "Rust",
       "license": "GPL-3.0",
       "topics": [
@@ -2601,7 +2676,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://tinyhumans.ai/openhuman"
     },
     {
-      "rankOrder": 96,
+      "rankOrder": 99,
       "full_name": "addyosmani/agent-skills",
       "name": "agent-skills",
       "owner": "addyosmani",
@@ -2609,8 +2684,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/addyosmani/agent-skills",
       "description": "Production-grade engineering skills for AI coding agents.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 127617,
-      "forks": 13287,
+      "stars": 127736,
+      "forks": 13310,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -2627,7 +2702,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://skills.addy.ie"
     },
     {
-      "rankOrder": 97,
+      "rankOrder": 100,
       "full_name": "e2e-inc/e2e",
       "name": "e2e",
       "owner": "e2e-inc",
@@ -2635,7 +2710,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/e2e-inc/e2e",
       "description": "e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.",
       "category": "AI Testing & Evaluation",
-      "stars": 15477,
+      "stars": 15502,
       "forks": 919,
       "language": "TypeScript",
       "license": "Apache-2.0",
@@ -2650,12 +2725,12 @@ window.AWESOME_REPOS_DATA = {
         "mobile-testing"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-10-05",
       "homepage": "https://e2e.com"
     },
     {
-      "rankOrder": 98,
+      "rankOrder": 101,
       "full_name": "omnigent-ai/omnigent",
       "name": "omnigent",
       "owner": "omnigent-ai",
@@ -2663,8 +2738,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/omnigent-ai/omnigent",
       "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 11993,
-      "forks": 2069,
+      "stars": 12003,
+      "forks": 2071,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -2678,12 +2753,12 @@ window.AWESOME_REPOS_DATA = {
         "claude-code"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-10-05",
       "homepage": "https://omnigent.ai"
     },
     {
-      "rankOrder": 99,
+      "rankOrder": 102,
       "full_name": "whirlchat/whirl",
       "name": "whirl",
       "owner": "whirlchat",
@@ -2711,7 +2786,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://whirl.chat"
     },
     {
-      "rankOrder": 100,
+      "rankOrder": 103,
       "full_name": "datalab-to/lift",
       "name": "lift",
       "owner": "datalab-to",
@@ -2736,7 +2811,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.datalab.to"
     },
     {
-      "rankOrder": 101,
+      "rankOrder": 104,
       "full_name": "extend-hq/jevbox",
       "name": "jevbox",
       "owner": "extend-hq",
@@ -2755,7 +2830,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "jevbox.extend.ai"
     },
     {
-      "rankOrder": 102,
+      "rankOrder": 105,
       "full_name": "mvschwarz/openrig",
       "name": "openrig",
       "owner": "mvschwarz",
@@ -2763,8 +2838,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/mvschwarz/openrig",
       "description": "Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 9217,
-      "forks": 831,
+      "stars": 9224,
+      "forks": 833,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -2778,12 +2853,12 @@ window.AWESOME_REPOS_DATA = {
         "multi-agent"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-10-02",
       "homepage": "https://openrig.dev"
     },
     {
-      "rankOrder": 103,
+      "rankOrder": 106,
       "full_name": "DietrichGebert/ponytail",
       "name": "ponytail",
       "owner": "DietrichGebert",
@@ -2791,8 +2866,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 222791,
-      "forks": 13284,
+      "stars": 223330,
+      "forks": 13343,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -2811,7 +2886,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://ponytail.dev"
     },
     {
-      "rankOrder": 104,
+      "rankOrder": 107,
       "full_name": "heygen-com/hyperframes",
       "name": "hyperframes",
       "owner": "heygen-com",
@@ -2819,8 +2894,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "category": "Generative AI",
-      "stars": 117192,
-      "forks": 11421,
+      "stars": 117715,
+      "forks": 11530,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -2834,12 +2909,12 @@ window.AWESOME_REPOS_DATA = {
         "ffmpeg"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-10-01",
       "homepage": "https://hyperframes.studio"
     },
     {
-      "rankOrder": 105,
+      "rankOrder": 108,
       "full_name": "composio-community/open-dot",
       "name": "open-dot",
       "owner": "composio-community",
@@ -2858,7 +2933,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 106,
+      "rankOrder": 109,
       "full_name": "mksglu/context-mode",
       "name": "context-mode",
       "owner": "mksglu",
@@ -2866,8 +2941,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 45378,
-      "forks": 2983,
+      "stars": 45481,
+      "forks": 2990,
       "language": "JavaScript",
       "license": "NOASSERTION",
       "topics": [
@@ -2881,12 +2956,12 @@ window.AWESOME_REPOS_DATA = {
         "codex-cli"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-09-30",
       "homepage": "https://contextmode.ai/engine"
     },
     {
-      "rankOrder": 107,
+      "rankOrder": 110,
       "full_name": "debpalash/VoiceStudio",
       "name": "VoiceStudio",
       "owner": "debpalash",
@@ -2894,8 +2969,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/debpalash/VoiceStudio",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "category": "Speech & Audio (TTS, ASR, Music)",
-      "stars": 138461,
-      "forks": 15536,
+      "stars": 138940,
+      "forks": 15591,
       "language": "Python",
       "license": "AGPL-3.0",
       "topics": [
@@ -2914,7 +2989,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://voicestudio.sh"
     },
     {
-      "rankOrder": 108,
+      "rankOrder": 111,
       "full_name": "AnotiaWang/awesome-decision-models",
       "name": "awesome-decision-models",
       "owner": "AnotiaWang",
@@ -2922,7 +2997,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/AnotiaWang/awesome-decision-models",
       "description": "A curated list of decision models (System One / typed decision models): hosted APIs, open-weight models, runtimes, SDKs, applications, benchmarks, and papers.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 800,
+      "stars": 801,
       "forks": 161,
       "language": "Python",
       "license": "CC0-1.0",
@@ -2942,7 +3017,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://anotiawang.github.io/awesome-decision-models/"
     },
     {
-      "rankOrder": 109,
+      "rankOrder": 112,
       "full_name": "taeold/djev-run",
       "name": "djev-run",
       "owner": "taeold",
@@ -2961,7 +3036,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 110,
+      "rankOrder": 113,
       "full_name": "block/buzz",
       "name": "buzz",
       "owner": "block",
@@ -2969,18 +3044,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/block/buzz",
       "description": "A hive mind communication platform",
       "category": "Conversational AI & Chatbots",
-      "stars": 38294,
-      "forks": 4982,
+      "stars": 38305,
+      "forks": 4984,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-09-23",
       "homepage": null
     },
     {
-      "rankOrder": 111,
+      "rankOrder": 114,
       "full_name": "HarnessRouter/harnessrouter",
       "name": "harnessrouter",
       "owner": "HarnessRouter",
@@ -2988,8 +3063,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/HarnessRouter/harnessrouter",
       "description": "HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 4859,
-      "forks": 561,
+      "stars": 4890,
+      "forks": 566,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -3003,12 +3078,12 @@ window.AWESOME_REPOS_DATA = {
         "deepseek-harness"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-09-21",
       "homepage": "https://harnessrouter.ai/"
     },
     {
-      "rankOrder": 112,
+      "rankOrder": 115,
       "full_name": "browser-use/jev-ultrafast",
       "name": "jev-ultrafast",
       "owner": "browser-use",
@@ -3016,8 +3091,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/browser-use/jev-ultrafast",
       "description": "Fastest and cheapest web agent",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 25164,
-      "forks": 1925,
+      "stars": 25169,
+      "forks": 1924,
       "language": "Python",
       "license": "MIT",
       "topics": [],
@@ -3027,7 +3102,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://browser-use.com"
     },
     {
-      "rankOrder": 113,
+      "rankOrder": 116,
       "full_name": "Tencent/BrowserSkill",
       "name": "BrowserSkill",
       "owner": "Tencent",
@@ -3035,8 +3110,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Tencent/BrowserSkill",
       "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 11293,
-      "forks": 852,
+      "stars": 11306,
+      "forks": 856,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -3050,7 +3125,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 114,
+      "rankOrder": 117,
       "full_name": "coder/coder",
       "name": "coder",
       "owner": "coder",
@@ -3058,8 +3133,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/coder/coder",
       "description": "Secure environments for developers and their agents",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 17738,
-      "forks": 1745,
+      "stars": 17739,
+      "forks": 1748,
       "language": "Go",
       "license": "AGPL-3.0",
       "topics": [
@@ -3073,12 +3148,12 @@ window.AWESOME_REPOS_DATA = {
         "remote-development"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-09-18",
       "homepage": "https://coder.com"
     },
     {
-      "rankOrder": 115,
+      "rankOrder": 118,
       "full_name": "microsoft/graphrag",
       "name": "graphrag",
       "owner": "microsoft",
@@ -3086,7 +3161,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/graphrag",
       "description": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
       "category": "Knowledge Management & Graphs",
-      "stars": 37582,
+      "stars": 37587,
       "forks": 4006,
       "language": "Python",
       "license": "MIT",
@@ -3105,7 +3180,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://microsoft.github.io/graphrag/"
     },
     {
-      "rankOrder": 116,
+      "rankOrder": 119,
       "full_name": "rahulnyk/knowledge_graph",
       "name": "knowledge_graph",
       "owner": "rahulnyk",
@@ -3113,8 +3188,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/rahulnyk/knowledge_graph",
       "description": "Convert any text to a graph of knowledge. This can be used for Graph Augmented Generation or Knowledge Graph based QnA",
       "category": "Knowledge Management & Graphs",
-      "stars": 4192,
-      "forks": 642,
+      "stars": 4193,
+      "forks": 641,
       "language": "Jupyter Notebook",
       "license": "MIT",
       "topics": [],
@@ -3124,7 +3199,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 117,
+      "rankOrder": 120,
       "full_name": "yifanfeng97/Hyper-Extract",
       "name": "Hyper-Extract",
       "owner": "yifanfeng97",
@@ -3133,7 +3208,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Hypergraph is more powerful. Transform unstructured text into structured knowledge with LLMs. Graphs, hypergraphs, and spatio-temporal extractions — with one command.",
       "category": "Retrieval-Augmented Generation (RAG)",
       "stars": 4386,
-      "forks": 522,
+      "forks": 521,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -3152,7 +3227,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://yifanfeng97.github.io/Hyper-Extract/"
     },
     {
-      "rankOrder": 118,
+      "rankOrder": 121,
       "full_name": "microsoft/AutoSaddler",
       "name": "AutoSaddler",
       "owner": "microsoft",
@@ -3160,8 +3235,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/AutoSaddler",
       "description": "Automatic harness optimization for LLM agents from execution traces, with durable updates to prompts, tools, and middleware. Includes ActiveSaddler (curriculum learning) and ParetoSaddler (quality-cost optimization).",
       "category": "AI Testing & Evaluation",
-      "stars": 272,
-      "forks": 28,
+      "stars": 289,
+      "forks": 29,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -3175,12 +3250,12 @@ window.AWESOME_REPOS_DATA = {
         "openclaw"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-08-28",
       "homepage": null
     },
     {
-      "rankOrder": 119,
+      "rankOrder": 122,
       "full_name": "fayazara/headlesstools",
       "name": "headlesstools",
       "owner": "fayazara",
@@ -3199,7 +3274,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 120,
+      "rankOrder": 123,
       "full_name": "tobi/walgit",
       "name": "walgit",
       "owner": "tobi",
@@ -3207,7 +3282,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/tobi/walgit",
       "description": "A lightweight single-binary git server backed directly by an object store with no database.",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 2763,
+      "stars": 2764,
       "forks": 188,
       "language": "Rust",
       "license": "MIT",
@@ -3218,7 +3293,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 121,
+      "rankOrder": 124,
       "full_name": "joelhooks/pdf-brain",
       "name": "pdf-brain",
       "owner": "joelhooks",
@@ -3237,7 +3312,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 122,
+      "rankOrder": 125,
       "full_name": "CopilotKit/OpenBot",
       "name": "OpenBot",
       "owner": "CopilotKit",
@@ -3245,8 +3320,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/CopilotKit/OpenBot",
       "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 17178,
-      "forks": 2204,
+      "stars": 17203,
+      "forks": 2209,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -3259,12 +3334,12 @@ window.AWESOME_REPOS_DATA = {
         "mcp"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-08-20",
       "homepage": "https://open.bot"
     },
     {
-      "rankOrder": 123,
+      "rankOrder": 126,
       "full_name": "walkinglabs/learn-harness-engineering",
       "name": "learn-harness-engineering",
       "owner": "walkinglabs",
@@ -3272,8 +3347,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/walkinglabs/learn-harness-engineering",
       "description": "Harness engineering beginner tutorial, from 0 to 1",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 27697,
-      "forks": 3193,
+      "stars": 27712,
+      "forks": 3194,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -3292,7 +3367,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://walkinglabs.github.io/learn-harness-engineering/"
     },
     {
-      "rankOrder": 124,
+      "rankOrder": 127,
       "full_name": "NVIDIA-NeMo/Switchyard",
       "name": "Switchyard",
       "owner": "NVIDIA-NeMo",
@@ -3300,8 +3375,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/NVIDIA-NeMo/Switchyard",
       "description": "Switchyard lets LLM applications route traffic across models and providers while preserving native OpenAI and Anthropic API compatibility - enabling flexible model selection, benchmarking, and cost/performance optimization.",
       "category": "LLMOps & Deployment",
-      "stars": 3962,
-      "forks": 419,
+      "stars": 3970,
+      "forks": 420,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
@@ -3311,7 +3386,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 125,
+      "rankOrder": 128,
       "full_name": "0xMassi/webclaw",
       "name": "webclaw",
       "owner": "0xMassi",
@@ -3319,8 +3394,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/0xMassi/webclaw",
       "description": "Fast, local-first web content extraction for LLMs. Scrape, crawl, extract structured data — all from Rust. CLI, REST API, and MCP server.",
       "category": "Model Context Protocol (MCP)",
-      "stars": 2542,
-      "forks": 249,
+      "stars": 2547,
+      "forks": 250,
       "language": "Rust",
       "license": "AGPL-3.0",
       "topics": [
@@ -3339,7 +3414,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://webclaw.io"
     },
     {
-      "rankOrder": 126,
+      "rankOrder": 129,
       "full_name": "Graphify-Labs/graphify",
       "name": "graphify",
       "owner": "Graphify-Labs",
@@ -3347,8 +3422,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "category": "Knowledge Management & Graphs",
-      "stars": 167251,
-      "forks": 16150,
+      "stars": 167650,
+      "forks": 16180,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -3367,7 +3442,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "graphify.com"
     },
     {
-      "rankOrder": 127,
+      "rankOrder": 130,
       "full_name": "cosmicstack-labs/mercury-agent",
       "name": "mercury-agent",
       "owner": "cosmicstack-labs",
@@ -3375,8 +3450,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/cosmicstack-labs/mercury-agent",
       "description": "Soul-driven AI agent with permission-hardened tools, token budgets, and multi-channel access. Runs 24/7 from CLI, Telegram or More.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 4403,
-      "forks": 462,
+      "stars": 4410,
+      "forks": 463,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -3385,12 +3460,12 @@ window.AWESOME_REPOS_DATA = {
         "llm"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-08-16",
       "homepage": "https://mercuryagent.sh/"
     },
     {
-      "rankOrder": 128,
+      "rankOrder": 131,
       "full_name": "deepseek-ai/deepseek-harness",
       "name": "deepseek-harness",
       "owner": "deepseek-ai",
@@ -3398,8 +3473,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/deepseek-ai/deepseek-harness",
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 303084,
-      "forks": 38205,
+      "stars": 303458,
+      "forks": 38255,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -3414,7 +3489,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://deepseek.com/harness"
     },
     {
-      "rankOrder": 129,
+      "rankOrder": 132,
       "full_name": "Oqura-ai/deepdoc",
       "name": "deepdoc",
       "owner": "Oqura-ai",
@@ -3423,7 +3498,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Deep research tool for local knowledge base.",
       "category": "AI Agents & Multi-Agent Systems",
       "stars": 323,
-      "forks": 46,
+      "forks": 45,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -3442,7 +3517,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 130,
+      "rankOrder": 133,
       "full_name": "itechmeat/open-second-brain",
       "name": "open-second-brain",
       "owner": "itechmeat",
@@ -3465,12 +3540,12 @@ window.AWESOME_REPOS_DATA = {
         "grok"
       ],
       "archived": false,
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-08-13",
       "homepage": "https://dark-factory.techmeat.dev"
     },
     {
-      "rankOrder": 131,
+      "rankOrder": 134,
       "full_name": "semantica-agi/semantica",
       "name": "semantica",
       "owner": "semantica-agi",
@@ -3478,8 +3553,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/semantica-agi/semantica",
       "description": "Graph-Native Semantic Layer for Trustworthy Enterprise AI",
       "category": "Knowledge Management & Graphs",
-      "stars": 15218,
-      "forks": 1834,
+      "stars": 15226,
+      "forks": 1833,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -3498,7 +3573,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://getsemantica.ai"
     },
     {
-      "rankOrder": 132,
+      "rankOrder": 135,
       "full_name": "shannhk/llm-wikid",
       "name": "llm-wikid",
       "owner": "shannhk",
@@ -3517,7 +3592,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 133,
+      "rankOrder": 136,
       "full_name": "loopx-project/loopx",
       "name": "loopx",
       "owner": "loopx-project",
@@ -3525,8 +3600,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/loopx-project/loopx",
       "description": "The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Claude Code, and custom runtimes—from local SQLite to team scale.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 6918,
-      "forks": 660,
+      "stars": 6921,
+      "forks": 661,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -3540,12 +3615,12 @@ window.AWESOME_REPOS_DATA = {
         "claude-code"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-08-11",
       "homepage": "https://loopx-project.github.io/loopx/"
     },
     {
-      "rankOrder": 134,
+      "rankOrder": 137,
       "full_name": "can1357/oh-my-pi",
       "name": "oh-my-pi",
       "owner": "can1357",
@@ -3553,8 +3628,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/can1357/oh-my-pi",
       "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 42274,
-      "forks": 5122,
+      "stars": 42331,
+      "forks": 5138,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -3573,7 +3648,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://omp.sh"
     },
     {
-      "rankOrder": 135,
+      "rankOrder": 138,
       "full_name": "firecrawl/pdf-inspector",
       "name": "pdf-inspector",
       "owner": "firecrawl",
@@ -3581,8 +3656,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/firecrawl/pdf-inspector",
       "description": "Fast Rust library for PDF inspection, classification, and text extraction. Intelligently detects scanned vs text-based PDFs to enable smart routing decisions.",
       "category": "Computer Vision & Image Generation",
-      "stars": 20533,
-      "forks": 1450,
+      "stars": 20541,
+      "forks": 1452,
       "language": "Rust",
       "license": "MIT",
       "topics": [
@@ -3596,12 +3671,12 @@ window.AWESOME_REPOS_DATA = {
         "python"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-08-08",
       "homepage": "https://firecrawl.github.io/pdf-inspector/"
     },
     {
-      "rankOrder": 136,
+      "rankOrder": 139,
       "full_name": "TauricResearch/TradingAgents",
       "name": "TradingAgents",
       "owner": "TauricResearch",
@@ -3609,8 +3684,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/TauricResearch/TradingAgents",
       "description": "TradingAgents: Towards Agentic Finance Research",
       "category": "Finance & Quantitative Tools",
-      "stars": 128031,
-      "forks": 24336,
+      "stars": 128127,
+      "forks": 24352,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -3627,7 +3702,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://tauric.ai"
     },
     {
-      "rankOrder": 137,
+      "rankOrder": 140,
       "full_name": "mattpocock/sandcastle",
       "name": "sandcastle",
       "owner": "mattpocock",
@@ -3635,8 +3710,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/mattpocock/sandcastle",
       "description": "Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 9697,
-      "forks": 1038,
+      "stars": 9709,
+      "forks": 1039,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [],
@@ -3646,7 +3721,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 138,
+      "rankOrder": 141,
       "full_name": "withastro/flue",
       "name": "flue",
       "owner": "withastro",
@@ -3654,18 +3729,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/withastro/flue",
       "description": "The sandbox agent framework.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 8758,
+      "stars": 8761,
       "forks": 536,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-08-05",
       "homepage": "https://www.flueframework.com"
     },
     {
-      "rankOrder": 139,
+      "rankOrder": 142,
       "full_name": "google/skills",
       "name": "skills",
       "owner": "google",
@@ -3673,8 +3748,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/google/skills",
       "description": "Agent Skills for Google products and technologies",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 28020,
-      "forks": 2326,
+      "stars": 28042,
+      "forks": 2328,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -3688,7 +3763,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 140,
+      "rankOrder": 143,
       "full_name": "langchain-ai/agentevals",
       "name": "agentevals",
       "owner": "langchain-ai",
@@ -3696,8 +3771,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/langchain-ai/agentevals",
       "description": "Readymade evaluators for agent trajectories",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 782,
-      "forks": 81,
+      "stars": 783,
+      "forks": 82,
       "language": "Python",
       "license": "MIT",
       "topics": [],
@@ -3707,7 +3782,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 141,
+      "rankOrder": 144,
       "full_name": "microsoft/skill-recorder",
       "name": "skill-recorder",
       "owner": "microsoft",
@@ -3715,7 +3790,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/skill-recorder",
       "description": "Desktop app that records your on-screen work session and uses the GitHub Copilot SDK to reconstruct it as an intent + ordered steps, then builds a reusable Skill or Automation for Microsoft Autopilots like Scout, Microsoft Copilot Cowork, or Copilot Studio.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 6066,
+      "stars": 6071,
       "forks": 681,
       "language": "TypeScript",
       "license": "MIT",
@@ -3735,7 +3810,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 142,
+      "rankOrder": 145,
       "full_name": "yc-software/qm",
       "name": "qm",
       "owner": "yc-software",
@@ -3743,8 +3818,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/yc-software/qm",
       "description": "Multiplayer agent harness for teams",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 16750,
-      "forks": 2082,
+      "stars": 16756,
+      "forks": 2085,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -3754,12 +3829,12 @@ window.AWESOME_REPOS_DATA = {
         "qm"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-08-01",
       "homepage": "https://labs.ycombinator.com/qm"
     },
     {
-      "rankOrder": 143,
+      "rankOrder": 146,
       "full_name": "QoderAI/better-harness",
       "name": "better-harness",
       "owner": "QoderAI",
@@ -3767,7 +3842,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/QoderAI/better-harness",
       "description": "An open-source Harness Engineering platform for coding agents—define harnesses as code, run controlled experiments, inspect evidence, and compare outcomes. Turn task evidence into actionable team and organization insights.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 2517,
+      "stars": 2518,
       "forks": 217,
       "language": "JavaScript",
       "license": "MIT",
@@ -3787,7 +3862,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://qoderai.github.io/better-harness/"
     },
     {
-      "rankOrder": 144,
+      "rankOrder": 147,
       "full_name": "nvk/llm-wiki",
       "name": "llm-wiki",
       "owner": "nvk",
@@ -3795,7 +3870,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/nvk/llm-wiki",
       "description": "LLM-compiled knowledge bases for any AI agent. Parallel multi-agent research, thesis-driven investigation, source ingestion, wiki compilation, querying, and artifact generation.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 1667,
+      "stars": 1670,
       "forks": 152,
       "language": "Python",
       "license": "MIT",
@@ -3815,7 +3890,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://llm-wiki.net/"
     },
     {
-      "rankOrder": 145,
+      "rankOrder": 148,
       "full_name": "opengeos/GeoLibre",
       "name": "GeoLibre",
       "owner": "opengeos",
@@ -3823,8 +3898,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/opengeos/GeoLibre",
       "description": "A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.",
       "category": "Data Engineering & Pipelines",
-      "stars": 9492,
-      "forks": 1113,
+      "stars": 9497,
+      "forks": 1115,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -3838,12 +3913,12 @@ window.AWESOME_REPOS_DATA = {
         "maplibre"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-07-28",
       "homepage": "https://geolibre.app"
     },
     {
-      "rankOrder": 146,
+      "rankOrder": 149,
       "full_name": "dair-ai/dair-academy-plugins",
       "name": "dair-academy-plugins",
       "owner": "dair-ai",
@@ -3851,7 +3926,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/dair-ai/dair-academy-plugins",
       "description": "DAIR.AI Academy Plugins",
       "category": "AI in Education & Courses",
-      "stars": 624,
+      "stars": 625,
       "forks": 61,
       "language": "HTML",
       "license": "MIT",
@@ -3862,7 +3937,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 147,
+      "rankOrder": 150,
       "full_name": "andrewyng/openworker",
       "name": "openworker",
       "owner": "andrewyng",
@@ -3870,8 +3945,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/andrewyng/openworker",
       "description": "Open-source autonomous digital worker and agent execution environment.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 24308,
-      "forks": 3423,
+      "stars": 24323,
+      "forks": 3429,
       "language": "Rust",
       "license": "MIT",
       "topics": [],
@@ -3881,7 +3956,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "http://openworker.com"
     },
     {
-      "rankOrder": 148,
+      "rankOrder": 151,
       "full_name": "cloudflare/nimbus",
       "name": "nimbus",
       "owner": "cloudflare",
@@ -3889,18 +3964,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/cloudflare/nimbus",
       "description": "Docs for humans and agents, built on Astro",
       "category": "Productivity & Developer Tools",
-      "stars": 1816,
+      "stars": 1817,
       "forks": 75,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-07-23",
       "homepage": null
     },
     {
-      "rankOrder": 149,
+      "rankOrder": 152,
       "full_name": "microsoft/Mage",
       "name": "Mage",
       "owner": "microsoft",
@@ -3928,7 +4003,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 150,
+      "rankOrder": 153,
       "full_name": "dottxt-ai/outlines",
       "name": "outlines",
       "owner": "dottxt-ai",
@@ -3956,7 +4031,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://dottxt-ai.github.io/outlines/"
     },
     {
-      "rankOrder": 151,
+      "rankOrder": 154,
       "full_name": "thesysdev/appless",
       "name": "appless",
       "owner": "thesysdev",
@@ -3979,7 +4054,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 152,
+      "rankOrder": 155,
       "full_name": "earendil-works/pi",
       "name": "pi",
       "owner": "earendil-works",
@@ -3987,8 +4062,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/earendil-works/pi",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 130769,
-      "forks": 17054,
+      "stars": 130948,
+      "forks": 17083,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [],
@@ -3998,7 +4073,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 153,
+      "rankOrder": 156,
       "full_name": "Darwin-Agent/HarnessX",
       "name": "HarnessX",
       "owner": "Darwin-Agent",
@@ -4017,7 +4092,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 154,
+      "rankOrder": 157,
       "full_name": "ahwurm/localharness",
       "name": "localharness",
       "owner": "ahwurm",
@@ -4025,7 +4100,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ahwurm/localharness",
       "description": "An open-source, coding agent harness designed specifically for local LLMs. Designed as everything a user needs to jumpstart their own harness (detailed event steams, logs, and performance data)  or quickly replace closed source one (featuring out of the box plugins for web search, image gen, memory, auto research and more in dev).",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 97,
+      "stars": 99,
       "forks": 14,
       "language": "Python",
       "license": "MIT",
@@ -4040,12 +4115,12 @@ window.AWESOME_REPOS_DATA = {
         "llama-cpp"
       ],
       "archived": false,
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-07-18",
       "homepage": "https://localharness.dev"
     },
     {
-      "rankOrder": 155,
+      "rankOrder": 158,
       "full_name": "Panniantong/Agent-Reach",
       "name": "Agent-Reach",
       "owner": "Panniantong",
@@ -4053,8 +4128,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "category": "Web Scraping & Automation",
-      "stars": 131380,
-      "forks": 11780,
+      "stars": 131847,
+      "forks": 11837,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -4073,7 +4148,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://agent-reach.ai"
     },
     {
-      "rankOrder": 156,
+      "rankOrder": 159,
       "full_name": "meta/astryx",
       "name": "astryx",
       "owner": "meta",
@@ -4081,18 +4156,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 38361,
-      "forks": 2929,
+      "stars": 38423,
+      "forks": 2943,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-07-13",
       "homepage": "http://astryx.atmeta.com"
     },
     {
-      "rankOrder": 157,
+      "rankOrder": 160,
       "full_name": "kunchenguid/no-mistakes",
       "name": "no-mistakes",
       "owner": "kunchenguid",
@@ -4100,18 +4175,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/kunchenguid/no-mistakes",
       "description": "git push no-mistakes",
       "category": "LLMOps & Deployment",
-      "stars": 9477,
-      "forks": 903,
+      "stars": 9480,
+      "forks": 907,
       "language": "Go",
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-07-11",
       "homepage": "https://kunchenguid.github.io/no-mistakes/"
     },
     {
-      "rankOrder": 158,
+      "rankOrder": 161,
       "full_name": "alibaba/page-agent",
       "name": "page-agent",
       "owner": "alibaba",
@@ -4119,8 +4194,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/alibaba/page-agent",
       "description": "JavaScript in-page GUI agent. Control web interfaces with natural language.",
       "category": "Web Scraping & Automation",
-      "stars": 29866,
-      "forks": 2639,
+      "stars": 29899,
+      "forks": 2641,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -4139,7 +4214,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://alibaba.github.io/page-agent/"
     },
     {
-      "rankOrder": 159,
+      "rankOrder": 162,
       "full_name": "microsoft/ResearchStudio",
       "name": "ResearchStudio",
       "owner": "microsoft",
@@ -4147,7 +4222,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/ResearchStudio",
       "description": "ResearchStudio: Our AI co-author, from research problem to final publication.",
       "category": "Generative AI",
-      "stars": 4122,
+      "stars": 4127,
       "forks": 244,
       "language": "Python",
       "license": "MIT",
@@ -4166,7 +4241,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://aka.ms/ResearchStudio"
     },
     {
-      "rankOrder": 160,
+      "rankOrder": 163,
       "full_name": "shepherd-agents/shepherd",
       "name": "shepherd",
       "owner": "shepherd-agents",
@@ -4174,8 +4249,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/shepherd-agents/shepherd",
       "description": "A runtime substrate that turns an agent's execution into a reversible, Git-like trace, so meta-agents can observe, fork, replay, and revert any run. Couples agent and environments in a copy-on-write fork ~5x faster than docker commit, with ~95% KV-cache reuse on replay. Framework built for meta-agents to supervise, optimize, and train other agents",
       "category": "AI Automation & Workflow Tools",
-      "stars": 2711,
-      "forks": 232,
+      "stars": 2710,
+      "forks": 233,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -4192,7 +4267,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://shepherd-agents.ai/"
     },
     {
-      "rankOrder": 161,
+      "rankOrder": 164,
       "full_name": "SuperagenticAI/metaharness",
       "name": "metaharness",
       "owner": "SuperagenticAI",
@@ -4200,7 +4275,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/SuperagenticAI/metaharness",
       "description": "Meta Harness Implementation",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 187,
+      "stars": 188,
       "forks": 21,
       "language": "Python",
       "license": "NOASSERTION",
@@ -4215,7 +4290,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://superagenticai.github.io/metaharness/"
     },
     {
-      "rankOrder": 162,
+      "rankOrder": 165,
       "full_name": "liketrek/TREK",
       "name": "TREK",
       "owner": "liketrek",
@@ -4223,8 +4298,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/liketrek/TREK",
       "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.",
       "category": "Model Context Protocol (MCP)",
-      "stars": 16691,
-      "forks": 1440,
+      "stars": 16704,
+      "forks": 1441,
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "topics": [
@@ -4243,7 +4318,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://demo.liketrek.com"
     },
     {
-      "rankOrder": 163,
+      "rankOrder": 166,
       "full_name": "lucasastorian/llmwiki",
       "name": "llmwiki",
       "owner": "lucasastorian",
@@ -4252,7 +4327,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Open Source Implementation of Karpathy's LLM Wiki. Upload documents, connect your Claude account via MCP, and have it write your wiki !",
       "category": "Knowledge Management & Graphs",
       "stars": 1858,
-      "forks": 257,
+      "forks": 256,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -4271,7 +4346,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://llmwiki.app"
     },
     {
-      "rankOrder": 164,
+      "rankOrder": 167,
       "full_name": "benchflow-ai/awesome-evals",
       "name": "awesome-evals",
       "owner": "benchflow-ai",
@@ -4279,8 +4354,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/benchflow-ai/awesome-evals",
       "description": "A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 1565,
-      "forks": 248,
+      "stars": 1567,
+      "forks": 250,
       "language": null,
       "license": "NOASSERTION",
       "topics": [
@@ -4299,7 +4374,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 165,
+      "rankOrder": 168,
       "full_name": "baidu/Unlimited-OCR",
       "name": "Unlimited-OCR",
       "owner": "baidu",
@@ -4307,7 +4382,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/baidu/Unlimited-OCR",
       "description": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
       "category": "Computer Vision & Image Generation",
-      "stars": 33947,
+      "stars": 33956,
       "forks": 3682,
       "language": "Python",
       "license": "MIT",
@@ -4318,7 +4393,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 166,
+      "rankOrder": 169,
       "full_name": "penpot/penpot",
       "name": "penpot",
       "owner": "penpot",
@@ -4326,8 +4401,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/penpot/penpot",
       "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 63972,
-      "forks": 4629,
+      "stars": 64008,
+      "forks": 4636,
       "language": "Clojure",
       "license": "MPL-2.0",
       "topics": [
@@ -4340,12 +4415,12 @@ window.AWESOME_REPOS_DATA = {
         "ux-experience"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-06-21",
       "homepage": "https://penpot.app"
     },
     {
-      "rankOrder": 167,
+      "rankOrder": 170,
       "full_name": "chatwoot/chatwoot",
       "name": "chatwoot",
       "owner": "chatwoot",
@@ -4353,8 +4428,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/chatwoot/chatwoot",
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 42133,
-      "forks": 10286,
+      "stars": 42161,
+      "forks": 10298,
       "language": "Ruby",
       "license": "NOASSERTION",
       "topics": [
@@ -4368,12 +4443,12 @@ window.AWESOME_REPOS_DATA = {
         "docker-image"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-06-20",
       "homepage": "https://www.chatwoot.com/help-center"
     },
     {
-      "rankOrder": 168,
+      "rankOrder": 171,
       "full_name": "GoogleCloudPlatform/knowledge-catalog",
       "name": "knowledge-catalog",
       "owner": "GoogleCloudPlatform",
@@ -4381,8 +4456,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/GoogleCloudPlatform/knowledge-catalog",
       "description": "Google Cloud Knowledge Catalog Tools and Samples",
       "category": "Knowledge Management & Graphs",
-      "stars": 9847,
-      "forks": 829,
+      "stars": 9849,
+      "forks": 830,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [],
@@ -4392,7 +4467,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://cloud.google.com/products/knowledge-catalog?e=48754805"
     },
     {
-      "rankOrder": 169,
+      "rankOrder": 172,
       "full_name": "headroomlabs-ai/headroom",
       "name": "headroom",
       "owner": "headroomlabs-ai",
@@ -4400,8 +4475,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/headroomlabs-ai/headroom",
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 82832,
-      "forks": 6597,
+      "stars": 82871,
+      "forks": 6605,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -4415,12 +4490,12 @@ window.AWESOME_REPOS_DATA = {
         "cursor"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-06-19",
       "homepage": "https://docs.headroomlabs.ai/docs"
     },
     {
-      "rankOrder": 170,
+      "rankOrder": 173,
       "full_name": "rohitg00/ai-engineering-from-scratch",
       "name": "ai-engineering-from-scratch",
       "owner": "rohitg00",
@@ -4428,8 +4503,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
       "category": "AI in Education & Courses",
-      "stars": 84731,
-      "forks": 15331,
+      "stars": 84803,
+      "forks": 15343,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -4443,12 +4518,12 @@ window.AWESOME_REPOS_DATA = {
         "deep-learning"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-06-19",
       "homepage": "https://aiengineeringfromscratch.com"
     },
     {
-      "rankOrder": 171,
+      "rankOrder": 174,
       "full_name": "mvanhorn/last30days-skill",
       "name": "last30days-skill",
       "owner": "mvanhorn",
@@ -4456,8 +4531,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 89063,
-      "forks": 7930,
+      "stars": 89209,
+      "forks": 7962,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -4471,12 +4546,12 @@ window.AWESOME_REPOS_DATA = {
         "codex"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-06-19",
       "homepage": null
     },
     {
-      "rankOrder": 172,
+      "rankOrder": 175,
       "full_name": "KnowifyLab/Understand-Anything",
       "name": "Understand-Anything",
       "owner": "KnowifyLab",
@@ -4484,8 +4559,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/KnowifyLab/Understand-Anything",
       "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
       "category": "Knowledge Management & Graphs",
-      "stars": 98461,
-      "forks": 8349,
+      "stars": 98583,
+      "forks": 8359,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -4504,7 +4579,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://understand-anything.com/"
     },
     {
-      "rankOrder": 173,
+      "rankOrder": 176,
       "full_name": "Leonxlnx/taste-skill",
       "name": "taste-skill",
       "owner": "Leonxlnx",
@@ -4512,8 +4587,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Leonxlnx/taste-skill",
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 135581,
-      "forks": 9226,
+      "stars": 135983,
+      "forks": 9254,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -4532,7 +4607,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://tasteskill.dev"
     },
     {
-      "rankOrder": 174,
+      "rankOrder": 177,
       "full_name": "cpaczek/skylight",
       "name": "skylight",
       "owner": "cpaczek",
@@ -4540,7 +4615,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/cpaczek/skylight",
       "description": "Project the aircraft passing overhead onto your ceiling in real time, from an RTL-SDR — with a live sky layer (sun, moon, stars, ISS) and where each plane is headed.",
       "category": "IoT & Edge AI",
-      "stars": 3522,
+      "stars": 3523,
       "forks": 435,
       "language": "TypeScript",
       "license": "MIT",
@@ -4560,7 +4635,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 175,
+      "rankOrder": 178,
       "full_name": "systemdesign42/system-design-academy",
       "name": "system-design-academy",
       "owner": "systemdesign42",
@@ -4568,8 +4643,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/systemdesign42/system-design-academy",
       "description": "If you want to become good at AI engineering & system design, join this newsletter 👇",
       "category": "AI in Education & Courses",
-      "stars": 30167,
-      "forks": 3953,
+      "stars": 30174,
+      "forks": 3951,
       "language": null,
       "license": "NOASSERTION",
       "topics": [
@@ -4588,7 +4663,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://newsletter.systemdesign.one/join"
     },
     {
-      "rankOrder": 176,
+      "rankOrder": 179,
       "full_name": "nesquena/hermes-webui",
       "name": "hermes-webui",
       "owner": "nesquena",
@@ -4597,7 +4672,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!",
       "category": "AI Agents & Multi-Agent Systems",
       "stars": 19947,
-      "forks": 2905,
+      "forks": 2904,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -4613,7 +4688,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://get-hermes.ai/setup"
     },
     {
-      "rankOrder": 177,
+      "rankOrder": 180,
       "full_name": "agent-substrate/substrate",
       "name": "substrate",
       "owner": "agent-substrate",
@@ -4621,8 +4696,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/agent-substrate/substrate",
       "description": "Agent Substrate: the core system",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 9441,
-      "forks": 1097,
+      "stars": 9459,
+      "forks": 1098,
       "language": "Go",
       "license": "Apache-2.0",
       "topics": [
@@ -4636,7 +4711,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://ate.dev/"
     },
     {
-      "rankOrder": 178,
+      "rankOrder": 181,
       "full_name": "google/ax",
       "name": "ax",
       "owner": "google",
@@ -4644,8 +4719,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/google/ax",
       "description": "Agent Executor (AX) is Google's open agentic orchestration runtime",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 15450,
-      "forks": 873,
+      "stars": 15449,
+      "forks": 872,
       "language": "Go",
       "license": "Apache-2.0",
       "topics": [],
@@ -4655,7 +4730,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://agentexecutor.io"
     },
     {
-      "rankOrder": 179,
+      "rankOrder": 182,
       "full_name": "CloakHQ/CloakBrowser",
       "name": "CloakBrowser",
       "owner": "CloakHQ",
@@ -4663,8 +4738,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/CloakHQ/CloakBrowser",
       "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
       "category": "Web Scraping & Automation",
-      "stars": 36488,
-      "forks": 3115,
+      "stars": 36524,
+      "forks": 3119,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -4678,12 +4753,12 @@ window.AWESOME_REPOS_DATA = {
         "cloudflare"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-05-28",
       "homepage": "https://cloakbrowser.dev/"
     },
     {
-      "rankOrder": 180,
+      "rankOrder": 183,
       "full_name": "ai-infra-curriculum/ai-infra-engineer-learning",
       "name": "ai-infra-engineer-learning",
       "owner": "ai-infra-curriculum",
@@ -4691,8 +4766,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ai-infra-curriculum/ai-infra-engineer-learning",
       "description": "AI Infrastructure Engineer Learning Track - Production ML infrastructure curriculum (2-4 years experience)",
       "category": "MLOps & ML Infrastructure",
-      "stars": 1994,
-      "forks": 335,
+      "stars": 1999,
+      "forks": 337,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -4711,7 +4786,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 181,
+      "rankOrder": 184,
       "full_name": "microsoft/CUAWright",
       "name": "CUAWright",
       "owner": "microsoft",
@@ -4719,7 +4794,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/CUAWright",
       "description": "A simple SWE-style browser+desktop agent framework that achieves SOTA results on long-horizon CUA tasks",
       "category": "Web Scraping & Automation",
-      "stars": 6137,
+      "stars": 6138,
       "forks": 398,
       "language": "Python",
       "license": "MIT",
@@ -4730,7 +4805,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 182,
+      "rankOrder": 185,
       "full_name": "vercel-labs/agent-browser",
       "name": "agent-browser",
       "owner": "vercel-labs",
@@ -4738,8 +4813,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/vercel-labs/agent-browser",
       "description": "Browser automation CLI for AI agents",
       "category": "Web Scraping & Automation",
-      "stars": 57114,
-      "forks": 3951,
+      "stars": 57172,
+      "forks": 3964,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
@@ -4749,7 +4824,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://agent-browser.dev"
     },
     {
-      "rankOrder": 183,
+      "rankOrder": 186,
       "full_name": "xai-org/x-algorithm",
       "name": "x-algorithm",
       "owner": "xai-org",
@@ -4757,7 +4832,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/xai-org/x-algorithm",
       "description": "Algorithm powering the For You feed on X",
       "category": "Machine Learning (Traditional)",
-      "stars": 35062,
+      "stars": 35067,
       "forks": 5605,
       "language": "Rust",
       "license": "Apache-2.0",
@@ -4768,7 +4843,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 184,
+      "rankOrder": 187,
       "full_name": "google/magika",
       "name": "magika",
       "owner": "google",
@@ -4776,7 +4851,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/google/magika",
       "description": "Fast and accurate AI powered file content types detection",
       "category": "Machine Learning (Traditional)",
-      "stars": 19162,
+      "stars": 19163,
       "forks": 1222,
       "language": "Rust",
       "license": "Apache-2.0",
@@ -4795,7 +4870,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://securityresearch.google/magika/"
     },
     {
-      "rankOrder": 185,
+      "rankOrder": 188,
       "full_name": "chauncygu/collection-claude-code-source-code",
       "name": "collection-claude-code-source-code",
       "owner": "chauncygu",
@@ -4804,7 +4879,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "🔥 A collection of the Claude Code open source",
       "category": "AI Agents & Multi-Agent Systems",
       "stars": 2891,
-      "forks": 2441,
+      "forks": 2442,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [],
@@ -4814,7 +4889,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 186,
+      "rankOrder": 189,
       "full_name": "soongenwong/claudecode",
       "name": "claudecode",
       "owner": "soongenwong",
@@ -4822,7 +4897,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/soongenwong/claudecode",
       "description": "Open Source ClaudeCode Leaked. Same functionalities as Claude Code by Anthropic. Written in Rust, Ready to use immediately for free.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 1233,
+      "stars": 1234,
       "forks": 422,
       "language": "Rust",
       "license": null,
@@ -4842,7 +4917,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://github.com/soongenwong/claudecode"
     },
     {
-      "rankOrder": 187,
+      "rankOrder": 190,
       "full_name": "chenglou/pretext",
       "name": "pretext",
       "owner": "chenglou",
@@ -4850,8 +4925,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/chenglou/pretext",
       "description": "Fast, accurate & comprehensive text measurement & layout",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 51258,
-      "forks": 2750,
+      "stars": 51255,
+      "forks": 2748,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "topics": [
@@ -4870,7 +4945,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://chenglou.me/pretext/"
     },
     {
-      "rankOrder": 188,
+      "rankOrder": 191,
       "full_name": "Leanmcp/gateway-skills",
       "name": "gateway-skills",
       "owner": "Leanmcp",
@@ -4878,7 +4953,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Leanmcp/gateway-skills",
       "description": "See your claude code logs in clear details in your dashboard",
       "category": "LLMOps & Deployment",
-      "stars": 2129,
+      "stars": 2130,
       "forks": 2057,
       "language": "Python",
       "license": "MIT",
@@ -4889,7 +4964,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://leanmcp.com/ai-gateway/"
     },
     {
-      "rankOrder": 189,
+      "rankOrder": 192,
       "full_name": "nirholas/fresh-start",
       "name": "fresh-start",
       "owner": "nirholas",
@@ -4897,7 +4972,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/nirholas/fresh-start",
       "description": "Record of the former nirholas/claude-code mirror: the DMCA, the leak timeline and the x402 correction. No Anthropic code",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 6211,
+      "stars": 6209,
       "forks": 23,
       "language": null,
       "license": "NOASSERTION",
@@ -4917,7 +4992,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://github.com/nirholas/fresh-start/blob/main/HISTORY.md"
     },
     {
-      "rankOrder": 190,
+      "rankOrder": 193,
       "full_name": "slavingia/skills",
       "name": "skills",
       "owner": "slavingia",
@@ -4925,7 +5000,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/slavingia/skills",
       "description": "Based on The Minimalist Entrepreneur by Sahil Lavingia",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 11391,
+      "stars": 11392,
       "forks": 1135,
       "language": null,
       "license": null,
@@ -4936,7 +5011,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://minimalistentrepreneur.com"
     },
     {
-      "rankOrder": 191,
+      "rankOrder": 194,
       "full_name": "bytedance/deer-flow",
       "name": "deer-flow",
       "owner": "bytedance",
@@ -4944,8 +5019,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 87907,
-      "forks": 12598,
+      "stars": 88391,
+      "forks": 12662,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -4959,12 +5034,12 @@ window.AWESOME_REPOS_DATA = {
         "harness"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-03-30",
       "homepage": "https://deerflow.tech"
     },
     {
-      "rankOrder": 192,
+      "rankOrder": 195,
       "full_name": "Crosstalk-Solutions/project-nomad",
       "name": "project-nomad",
       "owner": "Crosstalk-Solutions",
@@ -4972,8 +5047,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Crosstalk-Solutions/project-nomad",
       "description": "Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own with no internet required.",
       "category": "System & Software Design",
-      "stars": 46431,
-      "forks": 4812,
+      "stars": 46468,
+      "forks": 4813,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [],
@@ -4983,7 +5058,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.projectnomad.us"
     },
     {
-      "rankOrder": 193,
+      "rankOrder": 196,
       "full_name": "NousResearch/hermes-agent",
       "name": "hermes-agent",
       "owner": "NousResearch",
@@ -4991,8 +5066,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 278350,
-      "forks": 63963,
+      "stars": 278613,
+      "forks": 64059,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -5006,12 +5081,12 @@ window.AWESOME_REPOS_DATA = {
         "codex"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-03-30",
       "homepage": "https://hermesagent.com"
     },
     {
-      "rankOrder": 194,
+      "rankOrder": 197,
       "full_name": "andrewyng/context-hub",
       "name": "context-hub",
       "owner": "andrewyng",
@@ -5019,8 +5094,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/andrewyng/context-hub",
       "description": "Curated, versioned documentation and context hub to prevent coding agents from hallucinating APIs.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 14005,
-      "forks": 1205,
+      "stars": 14007,
+      "forks": 1203,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [],
@@ -5030,7 +5105,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 195,
+      "rankOrder": 198,
       "full_name": "runesleo/quietharness",
       "name": "quietharness",
       "owner": "runesleo",
@@ -5058,7 +5133,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://leolabs.me"
     },
     {
-      "rankOrder": 196,
+      "rankOrder": 199,
       "full_name": "shanraisshan/claude-code-best-practice",
       "name": "claude-code-best-practice",
       "owner": "shanraisshan",
@@ -5066,8 +5141,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 77155,
-      "forks": 7408,
+      "stars": 77418,
+      "forks": 7428,
       "language": "HTML",
       "license": "MIT",
       "topics": [
@@ -5081,12 +5156,12 @@ window.AWESOME_REPOS_DATA = {
         "best-practices"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-03-13",
       "homepage": "https://linkedin.com/in/shanraisshan"
     },
     {
-      "rankOrder": 197,
+      "rankOrder": 200,
       "full_name": "MicrosoftDocs/Agent-Skills",
       "name": "Agent-Skills",
       "owner": "MicrosoftDocs",
@@ -5114,7 +5189,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://learn.microsoft.com/"
     },
     {
-      "rankOrder": 198,
+      "rankOrder": 201,
       "full_name": "msitarzewski/agency-agents",
       "name": "agency-agents",
       "owner": "msitarzewski",
@@ -5122,8 +5197,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/msitarzewski/agency-agents",
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 179203,
-      "forks": 29276,
+      "stars": 179332,
+      "forks": 29301,
       "language": "Shell",
       "license": "MIT",
       "topics": [],
@@ -5133,7 +5208,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 199,
+      "rankOrder": 202,
       "full_name": "paperclipai/paperclip",
       "name": "paperclip",
       "owner": "paperclipai",
@@ -5141,8 +5216,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/paperclipai/paperclip",
       "description": "The open-source app everyone uses to manage agents at work",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 125769,
-      "forks": 20923,
+      "stars": 125994,
+      "forks": 20953,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -5156,12 +5231,12 @@ window.AWESOME_REPOS_DATA = {
         "ai-tools"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-03-05",
       "homepage": "https://paperclip.ing"
     },
     {
-      "rankOrder": 200,
+      "rankOrder": 203,
       "full_name": "koala73/worldmonitor",
       "name": "worldmonitor",
       "owner": "koala73",
@@ -5169,8 +5244,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "category": "Model Context Protocol (MCP)",
-      "stars": 96597,
-      "forks": 14796,
+      "stars": 96679,
+      "forks": 14819,
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "topics": [
@@ -5184,12 +5259,12 @@ window.AWESOME_REPOS_DATA = {
         "monitoring"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-03-03",
       "homepage": "https://www.worldmonitor.app"
     },
     {
-      "rankOrder": 201,
+      "rankOrder": 204,
       "full_name": "hesamsheikh/awesome-openclaw-usecases",
       "name": "awesome-openclaw-usecases",
       "owner": "hesamsheikh",
@@ -5197,8 +5272,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases",
       "description": "A community collection of OpenClaw use cases for making life easier.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 31603,
-      "forks": 2691,
+      "stars": 31606,
+      "forks": 2690,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -5217,7 +5292,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 202,
+      "rankOrder": 205,
       "full_name": "AgentWorkforce/relay",
       "name": "relay",
       "owner": "AgentWorkforce",
@@ -5225,8 +5300,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/AgentWorkforce/relay",
       "description": "Infrastructure for coding agents",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 1232,
-      "forks": 130,
+      "stars": 1233,
+      "forks": 131,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -5240,12 +5315,12 @@ window.AWESOME_REPOS_DATA = {
         "orchestration"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-03-02",
       "homepage": "https://agentrelay.com"
     },
     {
-      "rankOrder": 203,
+      "rankOrder": 206,
       "full_name": "ruvnet/RuView",
       "name": "RuView",
       "owner": "ruvnet",
@@ -5253,8 +5328,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ruvnet/RuView",
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "category": "IoT & Edge AI",
-      "stars": 110915,
-      "forks": 14269,
+      "stars": 111013,
+      "forks": 14274,
       "language": "Rust",
       "license": "MIT",
       "topics": [
@@ -5268,12 +5343,12 @@ window.AWESOME_REPOS_DATA = {
         "mcp"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-03-01",
       "homepage": "https://cognitum.one"
     },
     {
-      "rankOrder": 204,
+      "rankOrder": 207,
       "full_name": "huggingface/skills",
       "name": "skills",
       "owner": "huggingface",
@@ -5281,7 +5356,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/huggingface/skills",
       "description": "Give your agents the power of the Hugging Face ecosystem",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 11596,
+      "stars": 11603,
       "forks": 846,
       "language": "Python",
       "license": "Apache-2.0",
@@ -5292,7 +5367,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://huggingface.co"
     },
     {
-      "rankOrder": 205,
+      "rankOrder": 208,
       "full_name": "nanocoai/nanoclaw",
       "name": "nanoclaw",
       "owner": "nanocoai",
@@ -5300,8 +5375,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/nanocoai/nanoclaw",
       "description": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 31377,
-      "forks": 12520,
+      "stars": 31386,
+      "forks": 12518,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -5315,12 +5390,12 @@ window.AWESOME_REPOS_DATA = {
         "openclaw"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-02-15",
       "homepage": "https://nanoclaw.dev"
     },
     {
-      "rankOrder": 206,
+      "rankOrder": 209,
       "full_name": "openclaw/clawhub",
       "name": "clawhub",
       "owner": "openclaw",
@@ -5328,7 +5403,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/openclaw/clawhub",
       "description": "Skill + Plugin Registry for OpenClaw",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 9609,
+      "stars": 9607,
       "forks": 1503,
       "language": "TypeScript",
       "license": "MIT",
@@ -5337,12 +5412,12 @@ window.AWESOME_REPOS_DATA = {
         "skill"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-02-15",
       "homepage": "https://clawhub.ai"
     },
     {
-      "rankOrder": 207,
+      "rankOrder": 210,
       "full_name": "TinyAGI/tinyagi",
       "name": "tinyagi",
       "owner": "TinyAGI",
@@ -5350,7 +5425,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/TinyAGI/tinyagi",
       "description": "TinyAGI is the agent teams orchestrator for One Person Company. (fka TinyClaw)",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 3638,
+      "stars": 3639,
       "forks": 502,
       "language": "TypeScript",
       "license": "MIT",
@@ -5361,7 +5436,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://office.tinyagicompany.com/"
     },
     {
-      "rankOrder": 208,
+      "rankOrder": 211,
       "full_name": "sipeed/picoclaw",
       "name": "picoclaw",
       "owner": "sipeed",
@@ -5369,18 +5444,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/sipeed/picoclaw",
       "description": "Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creativity",
       "category": "AI in Education & Courses",
-      "stars": 30241,
-      "forks": 4312,
+      "stars": 30242,
+      "forks": 4313,
       "language": "Go",
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-11-26",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-02-15",
       "homepage": "https://picoclaw.io"
     },
     {
-      "rankOrder": 209,
+      "rankOrder": 212,
       "full_name": "HKUDS/TokenWise",
       "name": "TokenWise",
       "owner": "HKUDS",
@@ -5389,7 +5464,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "TokenWise: Self-Evolving Context with Up to 50% Token Savings",
       "category": "Prompt Engineering",
       "stars": 2312,
-      "forks": 272,
+      "forks": 271,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -5406,7 +5481,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 210,
+      "rankOrder": 213,
       "full_name": "llmgenai/LLMInterviewQuestions",
       "name": "LLMInterviewQuestions",
       "owner": "llmgenai",
@@ -5425,7 +5500,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 211,
+      "rankOrder": 214,
       "full_name": "tobi/qmd",
       "name": "qmd",
       "owner": "tobi",
@@ -5433,8 +5508,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/tobi/qmd",
       "description": "mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local",
       "category": "Search & Indexing Tools",
-      "stars": 32441,
-      "forks": 2059,
+      "stars": 32461,
+      "forks": 2062,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [],
@@ -5444,7 +5519,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 212,
+      "rankOrder": 215,
       "full_name": "iOfficeAI/AionUi",
       "name": "AionUi",
       "owner": "iOfficeAI",
@@ -5452,8 +5527,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/iOfficeAI/AionUi",
       "description": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it!",
       "category": "Conversational AI & Chatbots",
-      "stars": 35095,
-      "forks": 3681,
+      "stars": 35103,
+      "forks": 3682,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -5472,7 +5547,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.aionui.com"
     },
     {
-      "rankOrder": 213,
+      "rankOrder": 216,
       "full_name": "am-will/codex-skills",
       "name": "codex-skills",
       "owner": "am-will",
@@ -5491,7 +5566,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 214,
+      "rankOrder": 217,
       "full_name": "VoltAgent/awesome-openclaw-skills",
       "name": "awesome-openclaw-skills",
       "owner": "VoltAgent",
@@ -5499,8 +5574,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/VoltAgent/awesome-openclaw-skills",
       "description": "A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. 🦞",
       "category": "Awesome Lists & Aggregators",
-      "stars": 54534,
-      "forks": 5121,
+      "stars": 54555,
+      "forks": 5124,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -5514,12 +5589,12 @@ window.AWESOME_REPOS_DATA = {
         "clawdhub"
       ],
       "archived": false,
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-02-04",
       "homepage": "https://clawskills.sh/"
     },
     {
-      "rankOrder": 215,
+      "rankOrder": 218,
       "full_name": "different-ai/openwork",
       "name": "openwork",
       "owner": "different-ai",
@@ -5527,8 +5602,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/different-ai/openwork",
       "description": "The open-source alternative to Anthropic Work Suite (Claude Cowork, Duet, Claude Tag)",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 24940,
-      "forks": 2570,
+      "stars": 24952,
+      "forks": 2574,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "topics": [
@@ -5542,12 +5617,12 @@ window.AWESOME_REPOS_DATA = {
         "mcp"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-02-04",
       "homepage": "https://openworklabs.com"
     },
     {
-      "rankOrder": 216,
+      "rankOrder": 219,
       "full_name": "assafelovic/skyll",
       "name": "skyll",
       "owner": "assafelovic",
@@ -5555,7 +5630,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/assafelovic/skyll",
       "description": "A tool for autonomous agents like OpenClaw to discover and learn skills autonomously",
       "category": "Model Context Protocol (MCP)",
-      "stars": 253,
+      "stars": 254,
       "forks": 37,
       "language": "Python",
       "license": "Apache-2.0",
@@ -5570,7 +5645,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://skyll.app"
     },
     {
-      "rankOrder": 217,
+      "rankOrder": 220,
       "full_name": "VectifyAI/PageIndex",
       "name": "PageIndex",
       "owner": "VectifyAI",
@@ -5578,7 +5653,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/VectifyAI/PageIndex",
       "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 41446,
+      "stars": 41447,
       "forks": 3568,
       "language": "Python",
       "license": "MIT",
@@ -5593,12 +5668,12 @@ window.AWESOME_REPOS_DATA = {
         "rag"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-02-02",
       "homepage": "https://pageindex.ai"
     },
     {
-      "rankOrder": 218,
+      "rankOrder": 221,
       "full_name": "cloudflare/moltworker",
       "name": "moltworker",
       "owner": "cloudflare",
@@ -5607,7 +5682,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Run OpenClaw, (formerly Moltbot, formerly Clawdbot) on Cloudflare Workers",
       "category": "AI Agents & Multi-Agent Systems",
       "stars": 9934,
-      "forks": 1681,
+      "forks": 1680,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -5620,7 +5695,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://blog.cloudflare.com/moltworker-self-hosted-ai-agent/"
     },
     {
-      "rankOrder": 219,
+      "rankOrder": 222,
       "full_name": "nhevers/MoltBrain",
       "name": "MoltBrain",
       "owner": "nhevers",
@@ -5648,7 +5723,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 220,
+      "rankOrder": 223,
       "full_name": "gsd-build/get-shit-done",
       "name": "get-shit-done",
       "owner": "gsd-build",
@@ -5656,8 +5731,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/gsd-build/get-shit-done",
       "description": "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.",
       "category": "Prompt Engineering",
-      "stars": 63979,
-      "forks": 5440,
+      "stars": 63978,
+      "forks": 5438,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -5672,7 +5747,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 221,
+      "rankOrder": 224,
       "full_name": "lotus-data/lotus",
       "name": "lotus",
       "owner": "lotus-data",
@@ -5680,7 +5755,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/lotus-data/lotus",
       "description": "Optimized Agentic and LLM Bulk Processing Over Your Data",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 1762,
+      "stars": 1764,
       "forks": 160,
       "language": "Python",
       "license": "Apache-2.0",
@@ -5700,7 +5775,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://lotus-data.github.io"
     },
     {
-      "rankOrder": 222,
+      "rankOrder": 225,
       "full_name": "openclaw/openclaw",
       "name": "openclaw",
       "owner": "openclaw",
@@ -5708,8 +5783,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 397163,
-      "forks": 83330,
+      "stars": 397223,
+      "forks": 83351,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -5722,12 +5797,12 @@ window.AWESOME_REPOS_DATA = {
         "personal"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-01-26",
       "homepage": "https://openclaw.ai"
     },
     {
-      "rankOrder": 223,
+      "rankOrder": 226,
       "full_name": "composio-community/open-claude-cowork",
       "name": "open-claude-cowork",
       "owner": "composio-community",
@@ -5735,8 +5810,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/composio-community/open-claude-cowork",
       "description": "Open Source version of Claude Cowork with 500+ SaaS app integrations",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 4329,
-      "forks": 702,
+      "stars": 4331,
+      "forks": 701,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -5755,7 +5830,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 224,
+      "rankOrder": 227,
       "full_name": "microsoft/playwright-mcp",
       "name": "playwright-mcp",
       "owner": "microsoft",
@@ -5763,8 +5838,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/playwright-mcp",
       "description": "Playwright MCP server",
       "category": "Model Context Protocol (MCP)",
-      "stars": 41700,
-      "forks": 3718,
+      "stars": 41725,
+      "forks": 3727,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -5777,7 +5852,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.npmjs.com/package/@playwright/mcp"
     },
     {
-      "rankOrder": 225,
+      "rankOrder": 228,
       "full_name": "dstark5/Openlib",
       "name": "Openlib",
       "owner": "dstark5",
@@ -5785,8 +5860,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/dstark5/Openlib",
       "description": "An Open source app to download and read books from shadow library (Anna’s Archive)",
       "category": "AI in Education & Courses",
-      "stars": 2575,
-      "forks": 139,
+      "stars": 2576,
+      "forks": 140,
       "language": "Dart",
       "license": "GPL-3.0",
       "topics": [
@@ -5805,7 +5880,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 226,
+      "rankOrder": 229,
       "full_name": "accomplish-ai/coworker",
       "name": "coworker",
       "owner": "accomplish-ai",
@@ -5813,7 +5888,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/accomplish-ai/coworker",
       "description": "Open-source autonomous coworker agent project.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 10744,
+      "stars": 10742,
       "forks": 1255,
       "language": null,
       "license": null,
@@ -5824,7 +5899,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 227,
+      "rankOrder": 230,
       "full_name": "1rgs/nanocode",
       "name": "nanocode",
       "owner": "1rgs",
@@ -5833,7 +5908,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Minimal Claude Code alternative. Single Python file, zero dependencies, ~250 lines.",
       "category": "AI Agents & Multi-Agent Systems",
       "stars": 2870,
-      "forks": 289,
+      "forks": 290,
       "language": "Python",
       "license": null,
       "topics": [],
@@ -5843,7 +5918,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 228,
+      "rankOrder": 231,
       "full_name": "Universal-Commerce-Protocol/ucp",
       "name": "ucp",
       "owner": "Universal-Commerce-Protocol",
@@ -5851,8 +5926,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Universal-Commerce-Protocol/ucp",
       "description": "Specification and documentation for the Universal Commerce Protocol (UCP)",
       "category": "System & Software Design",
-      "stars": 3579,
-      "forks": 523,
+      "stars": 3583,
+      "forks": 524,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [],
@@ -5862,7 +5937,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://ucp.dev"
     },
     {
-      "rankOrder": 229,
+      "rankOrder": 232,
       "full_name": "virattt/dexter",
       "name": "dexter",
       "owner": "virattt",
@@ -5870,8 +5945,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/virattt/dexter",
       "description": "An autonomous agent for deep financial research",
       "category": "Finance & Quantitative Tools",
-      "stars": 28118,
-      "forks": 3467,
+      "stars": 28122,
+      "forks": 3466,
       "language": "TypeScript",
       "license": null,
       "topics": [],
@@ -5881,7 +5956,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 230,
+      "rankOrder": 233,
       "full_name": "snarktank/ralph",
       "name": "ralph",
       "owner": "snarktank",
@@ -5889,8 +5964,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/snarktank/ralph",
       "description": "Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 22537,
-      "forks": 2128,
+      "stars": 22536,
+      "forks": 2129,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [],
@@ -5900,7 +5975,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://x.com/ryancarson/status/2008548371712135632"
     },
     {
-      "rankOrder": 231,
+      "rankOrder": 234,
       "full_name": "PacktPublishing/The-Kaggle-Book-2nd-Edition",
       "name": "The-Kaggle-Book-2nd-Edition",
       "owner": "PacktPublishing",
@@ -5919,7 +5994,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 232,
+      "rankOrder": 235,
       "full_name": "rscheiwe/open-skills",
       "name": "open-skills",
       "owner": "rscheiwe",
@@ -5944,7 +6019,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://github.com/rscheiwe/open-skills"
     },
     {
-      "rankOrder": 233,
+      "rankOrder": 236,
       "full_name": "harvard-edge/cs249r_book",
       "name": "cs249r_book",
       "owner": "harvard-edge",
@@ -5952,8 +6027,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/harvard-edge/cs249r_book",
       "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
       "category": "Robotics & Embodied AI",
-      "stars": 30848,
-      "forks": 3748,
+      "stars": 30862,
+      "forks": 3750,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -5967,12 +6042,12 @@ window.AWESOME_REPOS_DATA = {
         "edge-machine-learning"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2026-01-05",
       "homepage": "https://mlsysbook.ai"
     },
     {
-      "rankOrder": 234,
+      "rankOrder": 237,
       "full_name": "HKUDS/DeepCode",
       "name": "DeepCode",
       "owner": "HKUDS",
@@ -5980,8 +6055,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/HKUDS/DeepCode",
       "description": "\"DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)\"",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 16962,
-      "forks": 2223,
+      "stars": 16964,
+      "forks": 2225,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -5990,12 +6065,12 @@ window.AWESOME_REPOS_DATA = {
         "llm-agent"
       ],
       "archived": false,
-      "pushed_at": "2026-12-29",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-01-05",
       "homepage": "http://arxiv.org/abs/2512.07921"
     },
     {
-      "rankOrder": 235,
+      "rankOrder": 238,
       "full_name": "anukchat/postbot",
       "name": "postbot",
       "owner": "anukchat",
@@ -6014,7 +6089,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://riteup.mlguide.in"
     },
     {
-      "rankOrder": 236,
+      "rankOrder": 239,
       "full_name": "HKUDS/DeepTutor",
       "name": "DeepTutor",
       "owner": "HKUDS",
@@ -6022,8 +6097,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/HKUDS/DeepTutor",
       "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 70084,
-      "forks": 8511,
+      "stars": 70185,
+      "forks": 8525,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -6037,12 +6112,12 @@ window.AWESOME_REPOS_DATA = {
         "multi-agent-systems"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2026-01-04",
       "homepage": "http://arxiv.org/abs/2604.26962"
     },
     {
-      "rankOrder": 237,
+      "rankOrder": 240,
       "full_name": "danielmiessler/LifeOS",
       "name": "LifeOS",
       "owner": "danielmiessler",
@@ -6050,8 +6125,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/danielmiessler/LifeOS",
       "description": "⛰️ LifeOS — The AI-powered Life Operating System that helps you hill climb to wherever you're going.",
       "category": "Productivity & Developer Tools",
-      "stars": 21172,
-      "forks": 2630,
+      "stars": 21186,
+      "forks": 2632,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -6070,7 +6145,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://ourlifeos.ai"
     },
     {
-      "rankOrder": 238,
+      "rankOrder": 241,
       "full_name": "antvis/Infographic",
       "name": "Infographic",
       "owner": "antvis",
@@ -6078,8 +6153,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/antvis/Infographic",
       "description": "🦋 An Infographic Generation and Rendering Framework, bring words to life with AI!",
       "category": "Large Language Models (LLMs)",
-      "stars": 7310,
-      "forks": 587,
+      "stars": 7330,
+      "forks": 588,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -6095,7 +6170,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://infographic.antv.vision"
     },
     {
-      "rankOrder": 239,
+      "rankOrder": 242,
       "full_name": "heilcheng/awesome-agent-skills",
       "name": "awesome-agent-skills",
       "owner": "heilcheng",
@@ -6103,8 +6178,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/heilcheng/awesome-agent-skills",
       "description": "Tutorials, Guides and Agent Skills Directories",
       "category": "Awesome Lists & Aggregators",
-      "stars": 6546,
-      "forks": 1049,
+      "stars": 6549,
+      "forks": 1056,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -6123,7 +6198,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "http://agent-skill.co"
     },
     {
-      "rankOrder": 240,
+      "rankOrder": 243,
       "full_name": "FoundationAgents/OpenManus",
       "name": "OpenManus",
       "owner": "FoundationAgents",
@@ -6131,8 +6206,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/FoundationAgents/OpenManus",
       "description": "No fortress, purely open ground.  OpenManus is Coming.",
       "category": "Machine Learning (Traditional)",
-      "stars": 59122,
-      "forks": 10233,
+      "stars": 59124,
+      "forks": 10232,
       "language": "Python",
       "license": "MIT",
       "topics": [],
@@ -6142,7 +6217,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://openmanus.github.io/"
     },
     {
-      "rankOrder": 241,
+      "rankOrder": 244,
       "full_name": "raphaelmansuy/adk_training",
       "name": "adk_training",
       "owner": "raphaelmansuy",
@@ -6168,7 +6243,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://raphaelmansuy.github.io/adk_training/"
     },
     {
-      "rankOrder": 242,
+      "rankOrder": 245,
       "full_name": "anthropics/claude-quickstarts",
       "name": "claude-quickstarts",
       "owner": "anthropics",
@@ -6176,8 +6251,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/anthropics/claude-quickstarts",
       "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
       "category": "AI in Education & Courses",
-      "stars": 22902,
-      "forks": 3681,
+      "stars": 22909,
+      "forks": 3682,
       "language": "Python",
       "license": "MIT",
       "topics": [],
@@ -6187,7 +6262,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 243,
+      "rankOrder": 246,
       "full_name": "ulab-uiuc/LLMRouter",
       "name": "LLMRouter",
       "owner": "ulab-uiuc",
@@ -6195,7 +6270,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ulab-uiuc/LLMRouter",
       "description": "LLMRouter: An Open-Source Library for LLM Routing",
       "category": "LLMOps & Deployment",
-      "stars": 3148,
+      "stars": 3151,
       "forks": 328,
       "language": "Python",
       "license": "MIT",
@@ -6206,7 +6281,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://ulab-uiuc.github.io/LLMRouter/"
     },
     {
-      "rankOrder": 244,
+      "rankOrder": 247,
       "full_name": "anthropics/skills",
       "name": "skills",
       "owner": "anthropics",
@@ -6214,8 +6289,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 213836,
-      "forks": 24949,
+      "stars": 214089,
+      "forks": 24989,
       "language": "Python",
       "license": null,
       "topics": [
@@ -6227,7 +6302,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 245,
+      "rankOrder": 248,
       "full_name": "ZJU-LLMs/Foundations-of-LLMs",
       "name": "Foundations-of-LLMs",
       "owner": "ZJU-LLMs",
@@ -6246,7 +6321,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.agent-kernel.tech/"
     },
     {
-      "rankOrder": 246,
+      "rankOrder": 249,
       "full_name": "thedotmack/claude-mem",
       "name": "claude-mem",
       "owner": "thedotmack",
@@ -6254,8 +6329,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/thedotmack/claude-mem",
       "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 124697,
-      "forks": 11072,
+      "stars": 124806,
+      "forks": 11086,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -6269,12 +6344,12 @@ window.AWESOME_REPOS_DATA = {
         "claude-agent-sdk"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-12-22",
       "homepage": "https://claude-mem.ai"
     },
     {
-      "rankOrder": 247,
+      "rankOrder": 250,
       "full_name": "facebookresearch/sam3",
       "name": "sam3",
       "owner": "facebookresearch",
@@ -6282,8 +6357,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/facebookresearch/sam3",
       "description": "The repository provides code for running inference and finetuning with the Meta Segment Anything Model 3 (SAM 3), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "category": "Computer Vision & Image Generation",
-      "stars": 12650,
-      "forks": 1927,
+      "stars": 12655,
+      "forks": 1930,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [],
@@ -6293,7 +6368,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://ai.meta.com/sam3/"
     },
     {
-      "rankOrder": 248,
+      "rankOrder": 251,
       "full_name": "Tencent/WeKnora",
       "name": "WeKnora",
       "owner": "Tencent",
@@ -6301,8 +6376,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Tencent/WeKnora",
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "category": "Knowledge Management & Graphs",
-      "stars": 40317,
-      "forks": 5823,
+      "stars": 40563,
+      "forks": 5862,
       "language": "Go",
       "license": "NOASSERTION",
       "topics": [
@@ -6321,7 +6396,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://weknora.weixin.qq.com"
     },
     {
-      "rankOrder": 249,
+      "rankOrder": 252,
       "full_name": "sansan0/TrendRadar",
       "name": "TrendRadar",
       "owner": "sansan0",
@@ -6329,8 +6404,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/sansan0/TrendRadar",
       "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
       "category": "Model Context Protocol (MCP)",
-      "stars": 65019,
-      "forks": 25028,
+      "stars": 65188,
+      "forks": 25057,
       "language": "TypeScript",
       "license": "GPL-3.0",
       "topics": [
@@ -6349,7 +6424,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://trendradar.sandev.cc/"
     },
     {
-      "rankOrder": 250,
+      "rankOrder": 253,
       "full_name": "muratcankoylan/Agent-Skills-for-Context-Engineering",
       "name": "Agent-Skills-for-Context-Engineering",
       "owner": "muratcankoylan",
@@ -6357,8 +6432,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
       "description": "A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management.",
       "category": "Prompt Engineering",
-      "stars": 18597,
-      "forks": 1538,
+      "stars": 18599,
+      "forks": 1540,
       "language": "Python",
       "license": "MIT",
       "topics": [],
@@ -6368,7 +6443,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 251,
+      "rankOrder": 254,
       "full_name": "eliasjudin/oai-skills",
       "name": "oai-skills",
       "owner": "eliasjudin",
@@ -6387,7 +6462,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 252,
+      "rankOrder": 255,
       "full_name": "CaviraOSS/PageLM",
       "name": "PageLM",
       "owner": "CaviraOSS",
@@ -6395,7 +6470,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/CaviraOSS/PageLM",
       "description": "PageLM is a community driven version of NotebookLM & a education platform that transforms study materials into interactive resources like quizzes, flashcards, notes, and podcasts.",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 2099,
+      "stars": 2102,
       "forks": 319,
       "language": "TypeScript",
       "license": "NOASSERTION",
@@ -6415,7 +6490,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 253,
+      "rankOrder": 256,
       "full_name": "alibaba/ROCK",
       "name": "ROCK",
       "owner": "alibaba",
@@ -6429,12 +6504,12 @@ window.AWESOME_REPOS_DATA = {
       "license": "Apache-2.0",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-11-16",
       "homepage": "https://alibaba.github.io/ROCK/"
     },
     {
-      "rankOrder": 254,
+      "rankOrder": 257,
       "full_name": "microsoft/agent-lightning",
       "name": "agent-lightning",
       "owner": "microsoft",
@@ -6442,8 +6517,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/agent-lightning",
       "description": "The absolute trainer to light up AI agents.",
       "category": "MLOps & ML Infrastructure",
-      "stars": 19389,
-      "forks": 1779,
+      "stars": 19390,
+      "forks": 1777,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -6459,7 +6534,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://microsoft.github.io/agent-lightning/"
     },
     {
-      "rankOrder": 255,
+      "rankOrder": 258,
       "full_name": "usestrix/strix",
       "name": "strix",
       "owner": "usestrix",
@@ -6467,8 +6542,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/usestrix/strix",
       "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
       "category": "AI Testing & Evaluation",
-      "stars": 83533,
-      "forks": 9929,
+      "stars": 83701,
+      "forks": 9965,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -6482,12 +6557,12 @@ window.AWESOME_REPOS_DATA = {
         "code-quality"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-11-15",
       "homepage": "https://strix.ai"
     },
     {
-      "rankOrder": 256,
+      "rankOrder": 259,
       "full_name": "anomalyco/opentui",
       "name": "opentui",
       "owner": "anomalyco",
@@ -6495,8 +6570,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/anomalyco/opentui",
       "description": "OpenTUI is a library to build terminal user interfaces (TUI)",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 14328,
-      "forks": 877,
+      "stars": 14351,
+      "forks": 881,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -6515,7 +6590,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://opentui.com/"
     },
     {
-      "rankOrder": 257,
+      "rankOrder": 260,
       "full_name": "ComposioHQ/composio",
       "name": "composio",
       "owner": "ComposioHQ",
@@ -6523,8 +6598,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ComposioHQ/composio",
       "description": "The integration layer for AI agents, with 2,500+ toolkits, managed authentication, tool search, and sandboxed execution.",
       "category": "LLMOps & Deployment",
-      "stars": 31829,
-      "forks": 5068,
+      "stars": 31844,
+      "forks": 5067,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -6538,12 +6613,12 @@ window.AWESOME_REPOS_DATA = {
         "developer-tools"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-11-12",
       "homepage": "https://docs.composio.dev"
     },
     {
-      "rankOrder": 258,
+      "rankOrder": 261,
       "full_name": "kvcache-ai/ktransformers",
       "name": "ktransformers",
       "owner": "kvcache-ai",
@@ -6551,18 +6626,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/kvcache-ai/ktransformers",
       "description": "A Flexible Framework for Experiencing Heterogeneous LLM Inference/Fine-tune Optimizations",
       "category": "Large Language Models (LLMs)",
-      "stars": 19832,
-      "forks": 1639,
+      "stars": 19835,
+      "forks": 1641,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-11-12",
       "homepage": "https://kvcache-ai.github.io/ktransformers/"
     },
     {
-      "rankOrder": 259,
+      "rankOrder": 262,
       "full_name": "JinjieNi/MegaDLMs",
       "name": "MegaDLMs",
       "owner": "JinjieNi",
@@ -6584,7 +6659,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://x.com/NiJinjie/status/1972278010775851175"
     },
     {
-      "rankOrder": 260,
+      "rankOrder": 263,
       "full_name": "gepa-ai/gepa",
       "name": "gepa",
       "owner": "gepa-ai",
@@ -6592,8 +6667,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/gepa-ai/gepa",
       "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
       "category": "Prompt Engineering",
-      "stars": 8062,
-      "forks": 690,
+      "stars": 8074,
+      "forks": 692,
       "language": "Jupyter Notebook",
       "license": "MIT",
       "topics": [
@@ -6612,7 +6687,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://gepa-ai.github.io/gepa/"
     },
     {
-      "rankOrder": 261,
+      "rankOrder": 264,
       "full_name": "GAIR-NLP/Context-Engineering-2.0",
       "name": "Context-Engineering-2.0",
       "owner": "GAIR-NLP",
@@ -6631,7 +6706,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 262,
+      "rankOrder": 265,
       "full_name": "airweave-ai/airweave",
       "name": "airweave",
       "owner": "airweave-ai",
@@ -6640,7 +6715,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Open-source context retrieval layer for AI agents",
       "category": "Retrieval-Augmented Generation (RAG)",
       "stars": 6539,
-      "forks": 815,
+      "forks": 814,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -6659,7 +6734,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://airweave.ai"
     },
     {
-      "rankOrder": 263,
+      "rankOrder": 266,
       "full_name": "mudler/LocalAI",
       "name": "LocalAI",
       "owner": "mudler",
@@ -6667,8 +6742,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/mudler/LocalAI",
       "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
       "category": "Speech & Audio (TTS, ASR, Music)",
-      "stars": 51246,
-      "forks": 4761,
+      "stars": 51255,
+      "forks": 4767,
       "language": "Go",
       "license": "MIT",
       "topics": [
@@ -6682,12 +6757,12 @@ window.AWESOME_REPOS_DATA = {
         "libp2p"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-11-07",
       "homepage": "https://localai.io"
     },
     {
-      "rankOrder": 264,
+      "rankOrder": 267,
       "full_name": "qeeqbox/social-analyzer",
       "name": "social-analyzer",
       "owner": "qeeqbox",
@@ -6695,7 +6770,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/qeeqbox/social-analyzer",
       "description": "API, CLI, and Web App for analyzing and finding a person's profile in 1000 social media \\ websites",
       "category": "AI Testing & Evaluation",
-      "stars": 24787,
+      "stars": 24790,
       "forks": 2386,
       "language": "JavaScript",
       "license": "AGPL-3.0",
@@ -6715,7 +6790,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 265,
+      "rankOrder": 268,
       "full_name": "pytorch/tutorials",
       "name": "tutorials",
       "owner": "pytorch",
@@ -6724,7 +6799,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "PyTorch tutorials.",
       "category": "AI in Education & Courses",
       "stars": 9493,
-      "forks": 4469,
+      "forks": 4468,
       "language": "Python",
       "license": "BSD-3-Clause",
       "topics": [],
@@ -6734,7 +6809,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://pytorch.org/tutorials/"
     },
     {
-      "rankOrder": 266,
+      "rankOrder": 269,
       "full_name": "datalab-to/chandra",
       "name": "chandra",
       "owner": "datalab-to",
@@ -6742,7 +6817,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/datalab-to/chandra",
       "description": "OCR model that handles complex tables, forms, handwriting with full layout.",
       "category": "Computer Vision & Image Generation",
-      "stars": 12909,
+      "stars": 12911,
       "forks": 1278,
       "language": "Python",
       "license": "Apache-2.0",
@@ -6762,7 +6837,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.datalab.to"
     },
     {
-      "rankOrder": 267,
+      "rankOrder": 270,
       "full_name": "karpathy/micrograd",
       "name": "micrograd",
       "owner": "karpathy",
@@ -6770,8 +6845,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/karpathy/micrograd",
       "description": "A tiny scalar-valued autograd engine and a neural net library on top of it with PyTorch-like API",
       "category": "Machine Learning (Traditional)",
-      "stars": 19629,
-      "forks": 3128,
+      "stars": 19645,
+      "forks": 3134,
       "language": "Jupyter Notebook",
       "license": "MIT",
       "topics": [],
@@ -6781,7 +6856,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 268,
+      "rankOrder": 271,
       "full_name": "SalesforceAIResearch/enterprise-deep-research",
       "name": "enterprise-deep-research",
       "owner": "SalesforceAIResearch",
@@ -6790,7 +6865,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Salesforce Enterprise Deep Research",
       "category": "AI Agents & Multi-Agent Systems",
       "stars": 1228,
-      "forks": 193,
+      "forks": 192,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -6809,7 +6884,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 269,
+      "rankOrder": 272,
       "full_name": "shcherbak-ai/contextgem",
       "name": "contextgem",
       "owner": "shcherbak-ai",
@@ -6818,7 +6893,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Extract structured data and insights from documents using LLMs and decision models",
       "category": "Data Engineering & Pipelines",
       "stars": 2111,
-      "forks": 191,
+      "forks": 190,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -6837,7 +6912,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://contextgem.shcherbak.ai/"
     },
     {
-      "rankOrder": 270,
+      "rankOrder": 273,
       "full_name": "vespa-engine/vespa",
       "name": "vespa",
       "owner": "vespa-engine",
@@ -6860,12 +6935,12 @@ window.AWESOME_REPOS_DATA = {
         "server"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-10-15",
       "homepage": "https://vespa.ai"
     },
     {
-      "rankOrder": 271,
+      "rankOrder": 274,
       "full_name": "karpathy/nanochat",
       "name": "nanochat",
       "owner": "karpathy",
@@ -6873,8 +6948,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/karpathy/nanochat",
       "description": "The best ChatGPT that $100 can buy.",
       "category": "Natural Language Processing (NLP)",
-      "stars": 61693,
-      "forks": 8677,
+      "stars": 61716,
+      "forks": 8678,
       "language": "Python",
       "license": "MIT",
       "topics": [],
@@ -6884,7 +6959,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 272,
+      "rankOrder": 275,
       "full_name": "wesammustafa/Claude-Code-Quest",
       "name": "Claude-Code-Quest",
       "owner": "wesammustafa",
@@ -6893,7 +6968,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Claude Code guide in three levels, Beginner to Advanced: hands-on lessons with checked exercises, every volatile fact cited to its source. Independent community guide.",
       "category": "AI in Education & Courses",
       "stars": 3793,
-      "forks": 423,
+      "forks": 422,
       "language": "JavaScript",
       "license": "NOASSERTION",
       "topics": [
@@ -6912,7 +6987,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://github.com/wesammustafa/Claude-Code-Quest/blob/main/docs/beginner/README.md"
     },
     {
-      "rankOrder": 273,
+      "rankOrder": 276,
       "full_name": "stanford-mast/blast",
       "name": "blast",
       "owner": "stanford-mast",
@@ -6935,7 +7010,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "http://blastproject.org/"
     },
     {
-      "rankOrder": 274,
+      "rankOrder": 277,
       "full_name": "simonw/claude-skills",
       "name": "claude-skills",
       "owner": "simonw",
@@ -6954,7 +7029,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 275,
+      "rankOrder": 278,
       "full_name": "landing-ai/ade-python",
       "name": "ade-python",
       "owner": "landing-ai",
@@ -6963,7 +7038,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Python library for Agentic Document Extraction (ADE).",
       "category": "AI Agents & Multi-Agent Systems",
       "stars": 1048,
-      "forks": 167,
+      "forks": 166,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [],
@@ -6973,7 +7048,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://ade.landing.ai"
     },
     {
-      "rankOrder": 276,
+      "rankOrder": 279,
       "full_name": "niri-wm/niri",
       "name": "niri",
       "owner": "niri-wm",
@@ -6981,8 +7056,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/niri-wm/niri",
       "description": "A scrollable-tiling Wayland compositor.",
       "category": "Productivity & Developer Tools",
-      "stars": 29866,
-      "forks": 1417,
+      "stars": 29907,
+      "forks": 1420,
       "language": "Rust",
       "license": "GPL-3.0",
       "topics": [
@@ -6993,12 +7068,12 @@ window.AWESOME_REPOS_DATA = {
         "wayland-compositor"
       ],
       "archived": false,
-      "pushed_at": "2026-12-29",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-10-05",
       "homepage": "https://niri-wm.github.io/niri/"
     },
     {
-      "rankOrder": 277,
+      "rankOrder": 280,
       "full_name": "ChromeDevTools/chrome-devtools-mcp",
       "name": "chrome-devtools-mcp",
       "owner": "ChromeDevTools",
@@ -7006,8 +7081,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "category": "Model Context Protocol (MCP)",
-      "stars": 65039,
-      "forks": 4626,
+      "stars": 65073,
+      "forks": 4631,
       "language": "TypeScript",
       "license": "BSD-3-Clause",
       "topics": [
@@ -7026,7 +7101,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://developer.chrome.com/docs/devtools/agents"
     },
     {
-      "rankOrder": 278,
+      "rankOrder": 281,
       "full_name": "Eventual-Inc/Daft",
       "name": "Daft",
       "owner": "Eventual-Inc",
@@ -7034,8 +7109,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Eventual-Inc/Daft",
       "description": "High-performance data engine for AI and multimodal workloads. Process images, audio, video, and structured data at any scale",
       "category": "Data Engineering & Pipelines",
-      "stars": 5918,
-      "forks": 624,
+      "stars": 5919,
+      "forks": 623,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -7049,12 +7124,12 @@ window.AWESOME_REPOS_DATA = {
         "distributed-computing"
       ],
       "archived": false,
-      "pushed_at": "2026-12-09",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-09-13",
       "homepage": "https://daft.ai"
     },
     {
-      "rankOrder": 279,
+      "rankOrder": 282,
       "full_name": "emcie-co/parlant",
       "name": "parlant",
       "owner": "emcie-co",
@@ -7063,7 +7138,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Parlant lets you build and operate reliable CX and support agents from your own AI coding agents.",
       "category": "AI Agents & Multi-Agent Systems",
       "stars": 18429,
-      "forks": 1565,
+      "forks": 1564,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -7081,7 +7156,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.parlant.io"
     },
     {
-      "rankOrder": 280,
+      "rankOrder": 283,
       "full_name": "github/spec-kit",
       "name": "spec-kit",
       "owner": "github",
@@ -7089,8 +7164,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/github/spec-kit",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 157694,
-      "forks": 14135,
+      "stars": 157800,
+      "forks": 14139,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -7108,7 +7183,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://github.github.com/spec-kit/"
     },
     {
-      "rankOrder": 281,
+      "rankOrder": 284,
       "full_name": "dotgeminidev/.gemini",
       "name": ".gemini",
       "owner": "dotgeminidev",
@@ -7127,7 +7202,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 282,
+      "rankOrder": 285,
       "full_name": "dusty-nv/jetson-inference",
       "name": "jetson-inference",
       "owner": "dusty-nv",
@@ -7135,8 +7210,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/dusty-nv/jetson-inference",
       "description": "Hello AI World guide to deploying deep-learning inference networks and deep vision primitives with TensorRT and NVIDIA Jetson.",
       "category": "Robotics & Embodied AI",
-      "stars": 9048,
-      "forks": 3113,
+      "stars": 9049,
+      "forks": 3114,
       "language": "C++",
       "license": "MIT",
       "topics": [
@@ -7155,7 +7230,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://developer.nvidia.com/embedded/twodaystoademo"
     },
     {
-      "rankOrder": 283,
+      "rankOrder": 286,
       "full_name": "ogx-ai/ogx",
       "name": "ogx",
       "owner": "ogx-ai",
@@ -7163,18 +7238,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ogx-ai/ogx",
       "description": "Open GenAI Stack",
       "category": "Generative AI",
-      "stars": 8486,
+      "stars": 8484,
       "forks": 1438,
       "language": "Python",
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-09-04",
       "homepage": "https://ogx-ai.github.io/"
     },
     {
-      "rankOrder": 284,
+      "rankOrder": 287,
       "full_name": "ashishpatel26/500-AI-Agents-Projects",
       "name": "500-AI-Agents-Projects",
       "owner": "ashishpatel26",
@@ -7182,8 +7257,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
       "description": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 41574,
-      "forks": 7432,
+      "stars": 41589,
+      "forks": 7431,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -7191,12 +7266,12 @@ window.AWESOME_REPOS_DATA = {
         "genai"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-09-01",
       "homepage": "https://ashishpatel26.github.io/500-AI-Agents-Projects/"
     },
     {
-      "rankOrder": 285,
+      "rankOrder": 288,
       "full_name": "anthropics/claude-agent-sdk-python",
       "name": "claude-agent-sdk-python",
       "owner": "anthropics",
@@ -7204,18 +7279,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/anthropics/claude-agent-sdk-python",
       "description": "Official Python SDK for building and orchestrating agents with Claude.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 8926,
-      "forks": 1605,
+      "stars": 8931,
+      "forks": 1612,
       "language": "Python",
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-08-20",
       "homepage": null
     },
     {
-      "rankOrder": 286,
+      "rankOrder": 289,
       "full_name": "ScrapeGraphAI/scrapecraft",
       "name": "scrapecraft",
       "owner": "ScrapeGraphAI",
@@ -7243,7 +7318,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 287,
+      "rankOrder": 290,
       "full_name": "MagnIeeT/leadGenerationAgentADK",
       "name": "leadGenerationAgentADK",
       "owner": "MagnIeeT",
@@ -7262,7 +7337,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 288,
+      "rankOrder": 291,
       "full_name": "OpenPipe/ART",
       "name": "ART",
       "owner": "OpenPipe",
@@ -7270,7 +7345,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/OpenPipe/ART",
       "description": "Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO. Give your agents on-the-job training. Reinforcement learning for Qwen3.6, GPT-OSS, Llama, and more!",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 10983,
+      "stars": 10986,
       "forks": 1039,
       "language": "Python",
       "license": "Apache-2.0",
@@ -7290,7 +7365,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://art.openpipe.ai"
     },
     {
-      "rankOrder": 289,
+      "rankOrder": 292,
       "full_name": "anomalyco/opencode",
       "name": "opencode",
       "owner": "anomalyco",
@@ -7298,18 +7373,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/anomalyco/opencode",
       "description": "The open source coding agent.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 238082,
-      "forks": 33041,
+      "stars": 238398,
+      "forks": 33099,
       "language": "Rust",
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-08-15",
       "homepage": "https://opencode.ai"
     },
     {
-      "rankOrder": 290,
+      "rankOrder": 293,
       "full_name": "build-with-groq/groq-code-cli",
       "name": "groq-code-cli",
       "owner": "build-with-groq",
@@ -7330,7 +7405,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 291,
+      "rankOrder": 294,
       "full_name": "langchain-ai/deep-agents-ui",
       "name": "deep-agents-ui",
       "owner": "langchain-ai",
@@ -7339,7 +7414,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Custom UI for Deep Agents",
       "category": "AI in Education & Courses",
       "stars": 1700,
-      "forks": 346,
+      "forks": 345,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [],
@@ -7349,7 +7424,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 292,
+      "rankOrder": 295,
       "full_name": "QwenLM/qwen-code",
       "name": "qwen-code",
       "owner": "QwenLM",
@@ -7357,8 +7432,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/QwenLM/qwen-code",
       "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 31722,
-      "forks": 3698,
+      "stars": 31745,
+      "forks": 3704,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -7372,40 +7447,40 @@ window.AWESOME_REPOS_DATA = {
         "llm"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-08-10",
       "homepage": "https://qwenlm.github.io/qwen-code-docs/en/users/overview"
     },
     {
-      "rankOrder": 293,
+      "rankOrder": 296,
       "full_name": "NevaMind-AI/memU",
       "name": "memU",
       "owner": "NevaMind-AI",
       "avatar": "https://avatars.githubusercontent.com/u/217726889?v=4",
       "url": "https://github.com/NevaMind-AI/memU",
-      "description": "Personal memory across agents",
+      "description": "Open-source personal memory for AI agents. One long-term memory shared by Claude Code, Codex, Cursor, OpenClaw and more.",
       "category": "Knowledge Management & Graphs",
-      "stars": 14699,
+      "stars": 14701,
       "forks": 1114,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
         "agent-memory",
+        "ai-agents",
+        "ai-memory",
         "claude-skills",
         "harness",
+        "long-term-memory",
         "loop-engineering",
-        "mcp",
-        "memory",
-        "openclaw",
-        "openclaw-skills"
+        "mcp"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-08-09",
       "homepage": "https://docs.memu.pro"
     },
     {
-      "rankOrder": 294,
+      "rankOrder": 297,
       "full_name": "julep-ai/julep",
       "name": "julep",
       "owner": "julep-ai",
@@ -7414,7 +7489,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Julep — durable, composable AI agents. Flows that crash and resume, retry safely, and explain every step.",
       "category": "Productivity & Developer Tools",
       "stars": 6575,
-      "forks": 961,
+      "forks": 962,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -7433,7 +7508,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.julep.ai"
     },
     {
-      "rankOrder": 295,
+      "rankOrder": 298,
       "full_name": "imanoop7/Ollama-OCR",
       "name": "Ollama-OCR",
       "owner": "imanoop7",
@@ -7441,7 +7516,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/imanoop7/Ollama-OCR",
       "description": "Optical Character Recognition (OCR) pipeline powered by local vision models via Ollama.",
       "category": "Computer Vision & Image Generation",
-      "stars": 2787,
+      "stars": 2786,
       "forks": 327,
       "language": "Jupyter Notebook",
       "license": "MIT",
@@ -7452,7 +7527,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 296,
+      "rankOrder": 299,
       "full_name": "adamcohenhillel/ADeus",
       "name": "ADeus",
       "owner": "adamcohenhillel",
@@ -7460,7 +7535,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/adamcohenhillel/ADeus",
       "description": "An open source AI wearable device that captures what you say and hear in the real world and then transcribes and stores it on your own server. You can then chat with Adeus using the app, and it will have all the right context about what you want to talk about - a truly personalized, personal AI.",
       "category": "IoT & Edge AI",
-      "stars": 3439,
+      "stars": 3440,
       "forks": 329,
       "language": "TypeScript",
       "license": "NOASSERTION",
@@ -7478,7 +7553,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.adeus.ai/"
     },
     {
-      "rankOrder": 297,
+      "rankOrder": 300,
       "full_name": "dyad-sh/dyad",
       "name": "dyad",
       "owner": "dyad-sh",
@@ -7486,8 +7561,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/dyad-sh/dyad",
       "description": "Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it!",
       "category": "Large Language Models (LLMs)",
-      "stars": 22756,
-      "forks": 2898,
+      "stars": 22762,
+      "forks": 2900,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "topics": [
@@ -7506,7 +7581,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://dyad.sh"
     },
     {
-      "rankOrder": 298,
+      "rankOrder": 301,
       "full_name": "vijaythecoder/awesome-claude-agents",
       "name": "awesome-claude-agents",
       "owner": "vijaythecoder",
@@ -7525,7 +7600,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://x.com/vijaytupakula"
     },
     {
-      "rankOrder": 299,
+      "rankOrder": 302,
       "full_name": "sapientinc/HRM",
       "name": "HRM",
       "owner": "sapientinc",
@@ -7533,8 +7608,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/sapientinc/HRM",
       "description": "Hierarchical Reasoning Model Official Release",
       "category": "Large Language Models (LLMs)",
-      "stars": 12675,
-      "forks": 1799,
+      "stars": 12674,
+      "forks": 1800,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -7549,7 +7624,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://sapient.inc"
     },
     {
-      "rankOrder": 300,
+      "rankOrder": 303,
       "full_name": "google/langextract",
       "name": "langextract",
       "owner": "google",
@@ -7557,8 +7632,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/google/langextract",
       "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
       "category": "Natural Language Processing (NLP)",
-      "stars": 40155,
-      "forks": 2854,
+      "stars": 40165,
+      "forks": 2859,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -7577,7 +7652,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://pypi.org/project/langextract/"
     },
     {
-      "rankOrder": 301,
+      "rankOrder": 304,
       "full_name": "langchain-ai/deepagents",
       "name": "deepagents",
       "owner": "langchain-ai",
@@ -7585,8 +7660,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/langchain-ai/deepagents",
       "description": "The batteries-included agent harness.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 32325,
-      "forks": 4608,
+      "stars": 32338,
+      "forks": 4609,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -7600,12 +7675,12 @@ window.AWESOME_REPOS_DATA = {
         "typescript"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-07-31",
       "homepage": "https://docs.langchain.com/deepagents"
     },
     {
-      "rankOrder": 302,
+      "rankOrder": 305,
       "full_name": "QwenLM/Qwen3-Coder",
       "name": "Qwen3-Coder",
       "owner": "QwenLM",
@@ -7613,8 +7688,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/QwenLM/Qwen3-Coder",
       "description": "Qwen3-Coder is the code version of Qwen3, the large language model series developed by Qwen team.",
       "category": "Large Language Models (LLMs)",
-      "stars": 16902,
-      "forks": 1282,
+      "stars": 16905,
+      "forks": 1283,
       "language": "Python",
       "license": null,
       "topics": [],
@@ -7624,7 +7699,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 303,
+      "rankOrder": 306,
       "full_name": "SillyTavern/SillyTavern",
       "name": "SillyTavern",
       "owner": "SillyTavern",
@@ -7632,8 +7707,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/SillyTavern/SillyTavern",
       "description": "LLM Frontend for Power Users.",
       "category": "Large Language Models (LLMs)",
-      "stars": 37276,
-      "forks": 6957,
+      "stars": 37303,
+      "forks": 6960,
       "language": "JavaScript",
       "license": "AGPL-3.0",
       "topics": [
@@ -7647,7 +7722,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://sillytavern.app"
     },
     {
-      "rankOrder": 304,
+      "rankOrder": 307,
       "full_name": "lfnovo/open-notebook",
       "name": "open-notebook",
       "owner": "lfnovo",
@@ -7655,8 +7730,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/lfnovo/open-notebook",
       "description": "An Open Source implementation of Notebook LM with more flexibility and features",
       "category": "Knowledge Management & Graphs",
-      "stars": 43455,
-      "forks": 5033,
+      "stars": 43486,
+      "forks": 5035,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -7673,7 +7748,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.open-notebook.ai"
     },
     {
-      "rankOrder": 305,
+      "rankOrder": 308,
       "full_name": "contains-studio/agents",
       "name": "agents",
       "owner": "contains-studio",
@@ -7682,7 +7757,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "sharing current agents in use",
       "category": "AI Agents & Multi-Agent Systems",
       "stars": 12430,
-      "forks": 2464,
+      "forks": 2462,
       "language": null,
       "license": null,
       "topics": [],
@@ -7692,7 +7767,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 306,
+      "rankOrder": 309,
       "full_name": "Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies",
       "name": "A-Curated-List-of-ML-System-Design-Case-Studies",
       "owner": "Engineer1999",
@@ -7700,8 +7775,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies",
       "description": "This repository contains a curated collection of 300+ case studies from over 80 companies, detailing practical applications and insights into machine learning (ML) system design. The contents are organized to help you easily find relevant case studies based on industry or specific ML use cases.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 11181,
-      "forks": 1679,
+      "stars": 11185,
+      "forks": 1680,
       "language": null,
       "license": null,
       "topics": [],
@@ -7711,7 +7786,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 307,
+      "rankOrder": 310,
       "full_name": "kn1026/cc",
       "name": "cc",
       "owner": "kn1026",
@@ -7730,7 +7805,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 308,
+      "rankOrder": 311,
       "full_name": "MarkPDFdown/markpdfdown",
       "name": "markpdfdown",
       "owner": "MarkPDFdown",
@@ -7738,8 +7813,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/MarkPDFdown/markpdfdown",
       "description": "A high-quality PDF to Markdown tool based on large language model visual recognition. 一款基于大模型视觉识别的高质量PDF转Markdown工具",
       "category": "Large Language Models (LLMs)",
-      "stars": 2336,
-      "forks": 189,
+      "stars": 2338,
+      "forks": 188,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -7757,7 +7832,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 309,
+      "rankOrder": 312,
       "full_name": "zilliztech/deep-searcher",
       "name": "deep-searcher",
       "owner": "zilliztech",
@@ -7765,8 +7840,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/zilliztech/deep-searcher",
       "description": "Open Source Deep Research Alternative to Reason and Search on Private Data. Written in Python.",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 8427,
-      "forks": 828,
+      "stars": 8428,
+      "forks": 827,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -7785,7 +7860,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://zilliztech.github.io/deep-searcher/"
     },
     {
-      "rankOrder": 310,
+      "rankOrder": 313,
       "full_name": "MoonshotAI/Kimi-K2",
       "name": "Kimi-K2",
       "owner": "MoonshotAI",
@@ -7793,8 +7868,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/MoonshotAI/Kimi-K2",
       "description": "Kimi K2 is the large language model series developed by Moonshot AI team",
       "category": "Large Language Models (LLMs)",
-      "stars": 11125,
-      "forks": 903,
+      "stars": 11126,
+      "forks": 902,
       "language": null,
       "license": "NOASSERTION",
       "topics": [],
@@ -7804,7 +7879,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 311,
+      "rankOrder": 314,
       "full_name": "superagent-ai/grok-cli",
       "name": "grok-cli",
       "owner": "superagent-ai",
@@ -7812,8 +7887,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/superagent-ai/grok-cli",
       "description": "An open-source coding agent for the Grok API",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 3529,
-      "forks": 428,
+      "stars": 3531,
+      "forks": 427,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -7831,7 +7906,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 312,
+      "rankOrder": 315,
       "full_name": "mishushakov/llm-scraper",
       "name": "llm-scraper",
       "owner": "mishushakov",
@@ -7839,8 +7914,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/mishushakov/llm-scraper",
       "description": "Turn any webpage into structured data using LLMs",
       "category": "Web Scraping & Automation",
-      "stars": 6983,
-      "forks": 450,
+      "stars": 6984,
+      "forks": 449,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -7859,7 +7934,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 313,
+      "rankOrder": 316,
       "full_name": "tremorlabs/tremor",
       "name": "tremor",
       "owner": "tremorlabs",
@@ -7867,8 +7942,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/tremorlabs/tremor",
       "description": "Copy & Paste React components to build modern web applications.",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 3810,
-      "forks": 204,
+      "stars": 3811,
+      "forks": 205,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -7886,7 +7961,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://tremor.so"
     },
     {
-      "rankOrder": 314,
+      "rankOrder": 317,
       "full_name": "Kilo-Org/kilocode",
       "name": "kilocode",
       "owner": "Kilo-Org",
@@ -7894,8 +7969,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Kilo-Org/kilocode",
       "description": "Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.",
       "category": "Productivity & Developer Tools",
-      "stars": 28446,
-      "forks": 3524,
+      "stars": 28458,
+      "forks": 3526,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -7909,12 +7984,12 @@ window.AWESOME_REPOS_DATA = {
         "gemini"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-07-19",
       "homepage": "https://kilo.ai/"
     },
     {
-      "rankOrder": 315,
+      "rankOrder": 318,
       "full_name": "MemTensor/MemOS",
       "name": "MemOS",
       "owner": "MemTensor",
@@ -7922,7 +7997,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/MemTensor/MemOS",
       "description": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 12736,
+      "stars": 12739,
       "forks": 1159,
       "language": "TypeScript",
       "license": "Apache-2.0",
@@ -7942,7 +8017,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://memos.openmem.net"
     },
     {
-      "rankOrder": 316,
+      "rankOrder": 319,
       "full_name": "mudler/LocalRecall",
       "name": "LocalRecall",
       "owner": "mudler",
@@ -7951,7 +8026,7 @@ window.AWESOME_REPOS_DATA = {
       "description": ":brain: 100% Local Memory layer and Knowledge base for agents with WebUI",
       "category": "Knowledge Management & Graphs",
       "stars": 996,
-      "forks": 131,
+      "forks": 130,
       "language": "Go",
       "license": "MIT",
       "topics": [],
@@ -7961,7 +8036,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 317,
+      "rankOrder": 320,
       "full_name": "jasontang-ai/Context-Engineering",
       "name": "Context-Engineering",
       "owner": "jasontang-ai",
@@ -7980,7 +8055,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://deepwiki.com/davidkimai/Context-Engineering"
     },
     {
-      "rankOrder": 318,
+      "rankOrder": 321,
       "full_name": "musistudio/claude-code-router",
       "name": "claude-code-router",
       "owner": "musistudio",
@@ -7988,8 +8063,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/musistudio/claude-code-router",
       "description": "One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay fully in control.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 38770,
-      "forks": 3296,
+      "stars": 38783,
+      "forks": 3295,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [],
@@ -7999,7 +8074,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://ccrdesk.top/"
     },
     {
-      "rankOrder": 319,
+      "rankOrder": 322,
       "full_name": "anthropics/claude-code",
       "name": "claude-code",
       "owner": "anthropics",
@@ -8007,18 +8082,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/anthropics/claude-code",
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 161040,
-      "forks": 24928,
+      "stars": 161147,
+      "forks": 24944,
       "language": "TypeScript",
       "license": null,
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-07-15",
       "homepage": "https://code.claude.com/docs/en/overview"
     },
     {
-      "rankOrder": 320,
+      "rankOrder": 323,
       "full_name": "humanlayer/12-factor-agents",
       "name": "12-factor-agents",
       "owner": "humanlayer",
@@ -8026,8 +8101,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/humanlayer/12-factor-agents",
       "description": "What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 27857,
-      "forks": 2096,
+      "stars": 27868,
+      "forks": 2097,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "topics": [
@@ -8046,7 +8121,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 321,
+      "rankOrder": 324,
       "full_name": "googleapis/mcp-toolbox",
       "name": "mcp-toolbox",
       "owner": "googleapis",
@@ -8054,8 +8129,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/googleapis/mcp-toolbox",
       "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
       "category": "Model Context Protocol (MCP)",
-      "stars": 17394,
-      "forks": 1884,
+      "stars": 17406,
+      "forks": 1885,
       "language": "Go",
       "license": "Apache-2.0",
       "topics": [
@@ -8074,7 +8149,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://mcp-toolbox.dev/documentation/introduction/"
     },
     {
-      "rankOrder": 322,
+      "rankOrder": 325,
       "full_name": "Doriandarko/claude-engineer",
       "name": "claude-engineer",
       "owner": "Doriandarko",
@@ -8082,7 +8157,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Doriandarko/claude-engineer",
       "description": "Claude Engineer is an interactive command-line interface (CLI) that leverages the power of Anthropic's Claude-3.5-Sonnet model to assist with software development tasks.This framework enables Claude to generate and manage its own tools, continuously expanding its capabilities through conversation. Available both as a CLI and a modern web interface",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 11229,
+      "stars": 11230,
       "forks": 1151,
       "language": "Python",
       "license": null,
@@ -8093,7 +8168,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 323,
+      "rankOrder": 326,
       "full_name": "markqvist/Reticulum",
       "name": "Reticulum",
       "owner": "markqvist",
@@ -8101,7 +8176,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/markqvist/Reticulum",
       "description": "The cryptography-based networking stack for building unstoppable networks with LoRa, Packet Radio, WiFi and everything in between.",
       "category": "Large Language Models (LLMs)",
-      "stars": 7982,
+      "stars": 7992,
       "forks": 601,
       "language": "Python",
       "license": "NOASSERTION",
@@ -8121,7 +8196,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://reticulum.network"
     },
     {
-      "rankOrder": 324,
+      "rankOrder": 327,
       "full_name": "LibreChat-AI/LibreChat",
       "name": "LibreChat",
       "owner": "LibreChat-AI",
@@ -8129,8 +8204,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/LibreChat-AI/LibreChat",
       "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
       "category": "Model Context Protocol (MCP)",
-      "stars": 48779,
-      "forks": 10054,
+      "stars": 48806,
+      "forks": 10056,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -8144,12 +8219,12 @@ window.AWESOME_REPOS_DATA = {
         "gemini"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-07-11",
       "homepage": "https://librechat.ai/"
     },
     {
-      "rankOrder": 325,
+      "rankOrder": 328,
       "full_name": "composio-temp/grok-cli",
       "name": "grok-cli",
       "owner": "composio-temp",
@@ -8168,7 +8243,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 326,
+      "rankOrder": 329,
       "full_name": "RapidAI/RapidOCR",
       "name": "RapidOCR",
       "owner": "RapidAI",
@@ -8176,7 +8251,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/RapidAI/RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "category": "Computer Vision & Image Generation",
-      "stars": 8965,
+      "stars": 8972,
       "forks": 822,
       "language": "Python",
       "license": "Apache-2.0",
@@ -8191,12 +8266,12 @@ window.AWESOME_REPOS_DATA = {
         "onnxruntime"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-07-10",
       "homepage": "https://rapidai.github.io/RapidOCRDocs"
     },
     {
-      "rankOrder": 327,
+      "rankOrder": 330,
       "full_name": "metorial/metorial",
       "name": "metorial",
       "owner": "metorial",
@@ -8204,8 +8279,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/metorial/metorial",
       "description": "Connect any AI model to 1200+ integrations (MCP, CLI, API)",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 3400,
-      "forks": 382,
+      "stars": 3401,
+      "forks": 381,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "topics": [
@@ -8219,12 +8294,12 @@ window.AWESOME_REPOS_DATA = {
         "security"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-07-09",
       "homepage": "https://metorial.com"
     },
     {
-      "rankOrder": 328,
+      "rankOrder": 331,
       "full_name": "philfung/awesome-reliable-robotics",
       "name": "awesome-reliable-robotics",
       "owner": "philfung",
@@ -8252,7 +8327,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 329,
+      "rankOrder": 332,
       "full_name": "The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
       "name": "PocketFlow-Tutorial-Codebase-Knowledge",
       "owner": "The-Pocket",
@@ -8260,8 +8335,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
       "description": "Pocket Flow: Codebase to Tutorial",
       "category": "AI in Education & Courses",
-      "stars": 12840,
-      "forks": 1439,
+      "stars": 12843,
+      "forks": 1438,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -8280,7 +8355,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://code2tutorial.com/ "
     },
     {
-      "rankOrder": 330,
+      "rankOrder": 333,
       "full_name": "cactus-compute/jacobi",
       "name": "jacobi",
       "owner": "cactus-compute",
@@ -8308,7 +8383,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://cactus-compute.github.io/jacobi/"
     },
     {
-      "rankOrder": 331,
+      "rankOrder": 334,
       "full_name": "upstash/context7",
       "name": "context7",
       "owner": "upstash",
@@ -8316,8 +8391,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/upstash/context7",
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
       "category": "Model Context Protocol (MCP)",
-      "stars": 67186,
-      "forks": 3448,
+      "stars": 67222,
+      "forks": 3455,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -8327,12 +8402,12 @@ window.AWESOME_REPOS_DATA = {
         "vibe-coding"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-07-05",
       "homepage": "https://context7.com"
     },
     {
-      "rankOrder": 332,
+      "rankOrder": 335,
       "full_name": "hangwin/mcp-chrome",
       "name": "mcp-chrome",
       "owner": "hangwin",
@@ -8340,7 +8415,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/hangwin/mcp-chrome",
       "description": "Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.",
       "category": "Model Context Protocol (MCP)",
-      "stars": 12595,
+      "stars": 12597,
       "forks": 1152,
       "language": "TypeScript",
       "license": "MIT",
@@ -8351,7 +8426,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 333,
+      "rankOrder": 336,
       "full_name": "google-deepmind/deepmind-research",
       "name": "deepmind-research",
       "owner": "google-deepmind",
@@ -8370,7 +8445,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 334,
+      "rankOrder": 337,
       "full_name": "run-llama/llamacloud-mcp",
       "name": "llamacloud-mcp",
       "owner": "run-llama",
@@ -8389,7 +8464,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 335,
+      "rankOrder": 338,
       "full_name": "Eigenwise/atomic-agents",
       "name": "atomic-agents",
       "owner": "Eigenwise",
@@ -8397,7 +8472,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Eigenwise/atomic-agents",
       "description": "Building AI agents, atomically",
       "category": "Large Language Models (LLMs)",
-      "stars": 6380,
+      "stars": 6385,
       "forks": 597,
       "language": "Python",
       "license": "MIT",
@@ -8412,12 +8487,12 @@ window.AWESOME_REPOS_DATA = {
         "llms"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-07-02",
       "homepage": "https://eigenwise.github.io/atomic-agents/"
     },
     {
-      "rankOrder": 336,
+      "rankOrder": 339,
       "full_name": "google-ai-edge/gallery",
       "name": "gallery",
       "owner": "google-ai-edge",
@@ -8425,8 +8500,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/google-ai-edge/gallery",
       "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
       "category": "Generative AI",
-      "stars": 25957,
-      "forks": 2952,
+      "stars": 25973,
+      "forks": 2953,
       "language": "Kotlin",
       "license": "Apache-2.0",
       "topics": [],
@@ -8436,7 +8511,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 337,
+      "rankOrder": 340,
       "full_name": "gensyn-ai/rl-swarm",
       "name": "rl-swarm",
       "owner": "gensyn-ai",
@@ -8455,7 +8530,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.gensyn.ai"
     },
     {
-      "rankOrder": 338,
+      "rankOrder": 341,
       "full_name": "Portkey-AI/gateway",
       "name": "gateway",
       "owner": "Portkey-AI",
@@ -8463,7 +8538,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Portkey-AI/gateway",
       "description": "A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API.",
       "category": "LLMOps & Deployment",
-      "stars": 13581,
+      "stars": 13582,
       "forks": 1463,
       "language": "TypeScript",
       "license": "MIT",
@@ -8483,7 +8558,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://portkey.ai/features/ai-gateway"
     },
     {
-      "rankOrder": 339,
+      "rankOrder": 342,
       "full_name": "nextcloud/server",
       "name": "server",
       "owner": "nextcloud",
@@ -8491,8 +8566,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/nextcloud/server",
       "description": "☁️ Nextcloud server, a safe home for all your data",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 38116,
-      "forks": 5551,
+      "stars": 38127,
+      "forks": 5560,
       "language": "PHP",
       "license": "AGPL-3.0",
       "topics": [
@@ -8506,12 +8581,12 @@ window.AWESOME_REPOS_DATA = {
         "file-sharing"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-07-01",
       "homepage": "https://nextcloud.com"
     },
     {
-      "rankOrder": 340,
+      "rankOrder": 343,
       "full_name": "crewAIInc/awesome-crewai",
       "name": "awesome-crewai",
       "owner": "crewAIInc",
@@ -8530,7 +8605,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 341,
+      "rankOrder": 344,
       "full_name": "crewAIInc/crewAI-examples",
       "name": "crewAI-examples",
       "owner": "crewAIInc",
@@ -8538,8 +8613,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/crewAIInc/crewAI-examples",
       "description": "A collection of examples that show how to use CrewAI framework to automate workflows.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 6173,
-      "forks": 2224,
+      "stars": 6172,
+      "forks": 2225,
       "language": "Jupyter Notebook",
       "license": null,
       "topics": [
@@ -8552,7 +8627,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 342,
+      "rankOrder": 345,
       "full_name": "crewAIInc/crewAI-tools",
       "name": "crewAI-tools",
       "owner": "crewAIInc",
@@ -8576,7 +8651,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 343,
+      "rankOrder": 346,
       "full_name": "robert-mcdermott/ai-knowledge-graph",
       "name": "ai-knowledge-graph",
       "owner": "robert-mcdermott",
@@ -8585,7 +8660,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "AI Powered Knowledge Graph Generator",
       "category": "Knowledge Management & Graphs",
       "stars": 3160,
-      "forks": 422,
+      "forks": 421,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -8603,7 +8678,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://robert-mcdermott.medium.com/from-unstructured-text-to-interactive-knowledge-graphs-using-llms-dd02a1f71cd6"
     },
     {
-      "rankOrder": 344,
+      "rankOrder": 347,
       "full_name": "qodo-ai/agents",
       "name": "agents",
       "owner": "qodo-ai",
@@ -8622,7 +8697,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.qodo.ai/qodo-documentation/qodo-command/features/creating-and-managing-agents"
     },
     {
-      "rankOrder": 345,
+      "rankOrder": 348,
       "full_name": "wenet-e2e/wenet",
       "name": "wenet",
       "owner": "wenet-e2e",
@@ -8630,8 +8705,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/wenet-e2e/wenet",
       "description": "Production First and Production Ready End-to-End Speech Recognition Toolkit",
       "category": "Speech & Audio (TTS, ASR, Music)",
-      "stars": 5267,
-      "forks": 1216,
+      "stars": 5269,
+      "forks": 1217,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -8650,7 +8725,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://wenet-e2e.github.io/wenet/"
     },
     {
-      "rankOrder": 346,
+      "rankOrder": 349,
       "full_name": "GeeeekExplorer/nano-vllm",
       "name": "nano-vllm",
       "owner": "GeeeekExplorer",
@@ -8658,8 +8733,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/GeeeekExplorer/nano-vllm",
       "description": "Nano vLLM",
       "category": "Large Language Models (LLMs)",
-      "stars": 17046,
-      "forks": 2998,
+      "stars": 17057,
+      "forks": 3000,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -8676,7 +8751,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 347,
+      "rankOrder": 350,
       "full_name": "bytedance/Dolphin",
       "name": "Dolphin",
       "owner": "bytedance",
@@ -8704,7 +8779,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 348,
+      "rankOrder": 351,
       "full_name": "getomni-ai/zerox",
       "name": "zerox",
       "owner": "getomni-ai",
@@ -8712,8 +8787,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/getomni-ai/zerox",
       "description": "OCR & Document Extraction using vision models",
       "category": "Computer Vision & Image Generation",
-      "stars": 12250,
-      "forks": 843,
+      "stars": 12248,
+      "forks": 841,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -8726,7 +8801,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://getomni.ai/ocr-demo"
     },
     {
-      "rankOrder": 349,
+      "rankOrder": 352,
       "full_name": "NirDiamant/agents-towards-production",
       "name": "agents-towards-production",
       "owner": "NirDiamant",
@@ -8734,8 +8809,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/NirDiamant/agents-towards-production",
       "description": "End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 22208,
-      "forks": 2914,
+      "stars": 22215,
+      "forks": 2913,
       "language": "Jupyter Notebook",
       "license": "NOASSERTION",
       "topics": [
@@ -8754,7 +8829,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://diamant-ai.com"
     },
     {
-      "rankOrder": 350,
+      "rankOrder": 353,
       "full_name": "agent0ai/agent-zero",
       "name": "agent-zero",
       "owner": "agent0ai",
@@ -8762,7 +8837,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/agent0ai/agent-zero",
       "description": "Agent Zero AI framework",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 20256,
+      "stars": 20257,
       "forks": 3946,
       "language": "Python",
       "license": "NOASSERTION",
@@ -8775,12 +8850,12 @@ window.AWESOME_REPOS_DATA = {
         "zero"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-06-21",
       "homepage": "https://agent-zero.ai"
     },
     {
-      "rankOrder": 351,
+      "rankOrder": 354,
       "full_name": "automatisch/automatisch",
       "name": "automatisch",
       "owner": "automatisch",
@@ -8788,8 +8863,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/automatisch/automatisch",
       "description": "The open source Zapier alternative. Build workflow automation without spending time and money.",
       "category": "AI Automation & Workflow Tools",
-      "stars": 14070,
-      "forks": 1069,
+      "stars": 14069,
+      "forks": 1071,
       "language": "JavaScript",
       "license": "NOASSERTION",
       "topics": [
@@ -8807,7 +8882,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://automatisch.io"
     },
     {
-      "rankOrder": 352,
+      "rankOrder": 355,
       "full_name": "tensorzero/tensorzero",
       "name": "tensorzero",
       "owner": "tensorzero",
@@ -8816,7 +8891,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "TensorZero is an open-source LLMOps platform that unifies an LLM gateway, observability, evaluation, optimization, and experimentation.",
       "category": "LLMOps & Deployment",
       "stars": 11704,
-      "forks": 971,
+      "forks": 973,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -8835,7 +8910,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://tensorzero.com"
     },
     {
-      "rankOrder": 353,
+      "rankOrder": 356,
       "full_name": "ucbepic/docetl",
       "name": "docetl",
       "owner": "ucbepic",
@@ -8843,8 +8918,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ucbepic/docetl",
       "description": "A system for agentic LLM-powered data processing and ETL",
       "category": "Data Engineering & Pipelines",
-      "stars": 4362,
-      "forks": 505,
+      "stars": 4364,
+      "forks": 506,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -8863,7 +8938,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docetl.org"
     },
     {
-      "rankOrder": 354,
+      "rankOrder": 357,
       "full_name": "openai/openai-testing-agent-demo",
       "name": "openai-testing-agent-demo",
       "owner": "openai",
@@ -8882,7 +8957,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 355,
+      "rankOrder": 358,
       "full_name": "latitude-dev/latitude-llm",
       "name": "latitude-llm",
       "owner": "latitude-dev",
@@ -8910,7 +8985,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://latitude.so"
     },
     {
-      "rankOrder": 356,
+      "rankOrder": 359,
       "full_name": "Intelligent-Internet/ii-agent",
       "name": "ii-agent",
       "owner": "Intelligent-Internet",
@@ -8919,7 +8994,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "II-Agent: a new open-source framework to build and deploy intelligent agents",
       "category": "AI Agents & Multi-Agent Systems",
       "stars": 3408,
-      "forks": 522,
+      "forks": 521,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -8937,7 +9012,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://ii.inc/web/blog/post/ii-agent"
     },
     {
-      "rankOrder": 357,
+      "rankOrder": 360,
       "full_name": "PaddlePaddle/PaddleOCR",
       "name": "PaddleOCR",
       "owner": "PaddlePaddle",
@@ -8945,8 +9020,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/PaddlePaddle/PaddleOCR",
       "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
       "category": "Computer Vision & Image Generation",
-      "stars": 95221,
-      "forks": 11865,
+      "stars": 95256,
+      "forks": 11876,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -8965,7 +9040,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.paddleocr.com"
     },
     {
-      "rankOrder": 358,
+      "rankOrder": 361,
       "full_name": "HKUDS/AutoAgent",
       "name": "AutoAgent",
       "owner": "HKUDS",
@@ -8973,8 +9048,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/HKUDS/AutoAgent",
       "description": "\"AutoAgent: Fully-Automated and Zero-Code LLM Agent Framework\"",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 9852,
-      "forks": 1358,
+      "stars": 9854,
+      "forks": 1360,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -8987,7 +9062,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://arxiv.org/abs/2502.05957"
     },
     {
-      "rankOrder": 359,
+      "rankOrder": 362,
       "full_name": "unslothai/notebooks",
       "name": "notebooks",
       "owner": "unslothai",
@@ -8995,7 +9070,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/unslothai/notebooks",
       "description": "250+ Fine-tuning & RL Notebooks for text, vision, audio, embedding, TTS models.",
       "category": "AI in Education & Courses",
-      "stars": 5976,
+      "stars": 5975,
       "forks": 1015,
       "language": "Jupyter Notebook",
       "license": "LGPL-3.0",
@@ -9003,12 +9078,12 @@ window.AWESOME_REPOS_DATA = {
         "unsloth"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-06-04",
       "homepage": "https://unsloth.ai/docs"
     },
     {
-      "rankOrder": 360,
+      "rankOrder": 363,
       "full_name": "google-gemini/gemini-fullstack-langgraph-quickstart",
       "name": "gemini-fullstack-langgraph-quickstart",
       "owner": "google-gemini",
@@ -9016,8 +9091,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart",
       "description": "Get started with building Fullstack Agents using Gemini 2.5 and LangGraph",
       "category": "LLMOps & Deployment",
-      "stars": 18453,
-      "forks": 3056,
+      "stars": 18455,
+      "forks": 3059,
       "language": "Jupyter Notebook",
       "license": "Apache-2.0",
       "topics": [
@@ -9030,7 +9105,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://ai.google.dev/gemini-api/docs/google-search"
     },
     {
-      "rankOrder": 361,
+      "rankOrder": 364,
       "full_name": "a2aproject/A2A",
       "name": "A2A",
       "owner": "a2aproject",
@@ -9038,8 +9113,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/a2aproject/A2A",
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "category": "Model Context Protocol (MCP)",
-      "stars": 27139,
-      "forks": 2801,
+      "stars": 27144,
+      "forks": 2805,
       "language": "Shell",
       "license": "Apache-2.0",
       "topics": [
@@ -9052,12 +9127,12 @@ window.AWESOME_REPOS_DATA = {
         "linux-foundation"
       ],
       "archived": false,
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-06-01",
       "homepage": "https://a2a-protocol.org/"
     },
     {
-      "rankOrder": 362,
+      "rankOrder": 365,
       "full_name": "mem0ai/mem0-mcp",
       "name": "mem0-mcp",
       "owner": "mem0ai",
@@ -9076,7 +9151,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 363,
+      "rankOrder": 366,
       "full_name": "onlook-dev/onlook",
       "name": "onlook",
       "owner": "onlook-dev",
@@ -9084,8 +9159,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/onlook-dev/onlook",
       "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 28831,
-      "forks": 2283,
+      "stars": 28848,
+      "forks": 2284,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -9104,7 +9179,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://onlook.com"
     },
     {
-      "rankOrder": 364,
+      "rankOrder": 367,
       "full_name": "fastapi/fastapi",
       "name": "fastapi",
       "owner": "fastapi",
@@ -9112,8 +9187,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/fastapi/fastapi",
       "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
       "category": "AI Frameworks & Toolkits",
-      "stars": 105963,
-      "forks": 10388,
+      "stars": 106018,
+      "forks": 10389,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -9127,12 +9202,12 @@ window.AWESOME_REPOS_DATA = {
         "pydantic"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-06-01",
       "homepage": "https://fastapi.tiangolo.com/"
     },
     {
-      "rankOrder": 365,
+      "rankOrder": 368,
       "full_name": "Paper2Poster/Paper2Poster",
       "name": "Paper2Poster",
       "owner": "Paper2Poster",
@@ -9140,7 +9215,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Paper2Poster/Paper2Poster",
       "description": "[NeurIPS 2025] Open-source Multi-agent Poster Generation from Papers",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 4125,
+      "stars": 4127,
       "forks": 292,
       "language": "Python",
       "license": "MIT",
@@ -9158,7 +9233,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://paper2poster.github.io/"
     },
     {
-      "rankOrder": 366,
+      "rankOrder": 369,
       "full_name": "going-doer/Paper2Code",
       "name": "Paper2Code",
       "owner": "going-doer",
@@ -9166,8 +9241,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/going-doer/Paper2Code",
       "description": "Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning",
       "category": "AI Automation & Workflow Tools",
-      "stars": 5069,
-      "forks": 693,
+      "stars": 5071,
+      "forks": 694,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [],
@@ -9177,7 +9252,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 367,
+      "rankOrder": 370,
       "full_name": "microsoft/ai-agents-for-beginners",
       "name": "ai-agents-for-beginners",
       "owner": "microsoft",
@@ -9185,8 +9260,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/ai-agents-for-beginners",
       "description": "18 Lessons to Get Started Building AI Agents",
       "category": "AI in Education & Courses",
-      "stars": 84506,
-      "forks": 27724,
+      "stars": 84565,
+      "forks": 27751,
       "language": "Jupyter Notebook",
       "license": "MIT",
       "topics": [
@@ -9200,12 +9275,12 @@ window.AWESOME_REPOS_DATA = {
         "foundry-local"
       ],
       "archived": false,
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-05-31",
       "homepage": "https://aka.ms/ai-agents-beginners"
     },
     {
-      "rankOrder": 368,
+      "rankOrder": 371,
       "full_name": "google/adk-recipes",
       "name": "adk-recipes",
       "owner": "google",
@@ -9213,8 +9288,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/google/adk-recipes",
       "description": "A collection of agent recipes, reference patterns, and vertical plugins built with Agent Development Kit (ADK)",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 10854,
-      "forks": 3017,
+      "stars": 10857,
+      "forks": 3020,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -9228,7 +9303,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://adk.dev"
     },
     {
-      "rankOrder": 369,
+      "rankOrder": 372,
       "full_name": "langchain-ai/langgraph",
       "name": "langgraph",
       "owner": "langchain-ai",
@@ -9236,8 +9311,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/langchain-ai/langgraph",
       "description": "Build resilient agents.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 47050,
-      "forks": 8221,
+      "stars": 47074,
+      "forks": 8224,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -9251,12 +9326,12 @@ window.AWESOME_REPOS_DATA = {
         "gemini"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-05-31",
       "homepage": "https://docs.langchain.com/oss/python/langgraph/"
     },
     {
-      "rankOrder": 370,
+      "rankOrder": 373,
       "full_name": "Zie619/n8n-workflows",
       "name": "n8n-workflows",
       "owner": "Zie619",
@@ -9264,8 +9339,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Zie619/n8n-workflows",
       "description": "all of the workflows of n8n i could find (also from the site itself)",
       "category": "AI Automation & Workflow Tools",
-      "stars": 57733,
-      "forks": 7769,
+      "stars": 57743,
+      "forks": 7766,
       "language": "Python",
       "license": "MIT",
       "topics": [],
@@ -9275,7 +9350,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 371,
+      "rankOrder": 374,
       "full_name": "microsoft/qlib",
       "name": "qlib",
       "owner": "microsoft",
@@ -9283,8 +9358,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/qlib",
       "description": "Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://github.com/microsoft/RD-Agent to automate R&D process.",
       "category": "Finance & Quantitative Tools",
-      "stars": 51761,
-      "forks": 8188,
+      "stars": 51800,
+      "forks": 8191,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -9303,7 +9378,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://qlib.readthedocs.io/en/latest/"
     },
     {
-      "rankOrder": 372,
+      "rankOrder": 375,
       "full_name": "ML-GSAI/LLaDA",
       "name": "LLaDA",
       "owner": "ML-GSAI",
@@ -9312,7 +9387,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Official PyTorch implementation for \"Large Language Diffusion Models\"",
       "category": "Large Language Models (LLMs)",
       "stars": 4033,
-      "forks": 292,
+      "forks": 291,
       "language": "Python",
       "license": null,
       "topics": [],
@@ -9322,7 +9397,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 373,
+      "rankOrder": 376,
       "full_name": "UKGovernmentBEIS/inspect_ai",
       "name": "inspect_ai",
       "owner": "UKGovernmentBEIS",
@@ -9330,18 +9405,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
       "description": "Inspect: A framework for large language model evaluations",
       "category": "AI Testing & Evaluation",
-      "stars": 3723,
-      "forks": 1231,
+      "stars": 3734,
+      "forks": 1236,
       "language": "Python",
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-05-30",
       "homepage": "https://inspect.aisi.org.uk/"
     },
     {
-      "rankOrder": 374,
+      "rankOrder": 377,
       "full_name": "vlm-run/vlmrun-hub",
       "name": "vlmrun-hub",
       "owner": "vlm-run",
@@ -9369,7 +9444,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.vlm.run/hub"
     },
     {
-      "rankOrder": 375,
+      "rankOrder": 378,
       "full_name": "algorithmicsuperintelligence/openevolve",
       "name": "openevolve",
       "owner": "algorithmicsuperintelligence",
@@ -9377,8 +9452,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/algorithmicsuperintelligence/openevolve",
       "description": "Open-source implementation of AlphaEvolve: an evolutionary coding agent that uses LLMs to discover and optimize algorithms for any problem you can score",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 8166,
-      "forks": 1297,
+      "stars": 8173,
+      "forks": 1300,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -9392,12 +9467,12 @@ window.AWESOME_REPOS_DATA = {
         "evolutionary-algorithms"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-05-28",
       "homepage": "https://pypi.org/project/openevolve/"
     },
     {
-      "rankOrder": 376,
+      "rankOrder": 379,
       "full_name": "Fosowl/agenticSeek",
       "name": "agenticSeek",
       "owner": "Fosowl",
@@ -9405,7 +9480,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Fosowl/agenticSeek",
       "description": "Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 27784,
+      "stars": 27782,
       "forks": 3144,
       "language": "Python",
       "license": "GPL-3.0",
@@ -9425,7 +9500,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "http://agenticseek.tech"
     },
     {
-      "rankOrder": 377,
+      "rankOrder": 380,
       "full_name": "karpathy/nanoGPT",
       "name": "nanoGPT",
       "owner": "karpathy",
@@ -9433,7 +9508,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/karpathy/nanoGPT",
       "description": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
       "category": "Large Language Models (LLMs)",
-      "stars": 66041,
+      "stars": 66057,
       "forks": 11332,
       "language": "Python",
       "license": "MIT",
@@ -9444,7 +9519,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 378,
+      "rankOrder": 381,
       "full_name": "landing-ai/ade-cli",
       "name": "ade-cli",
       "owner": "landing-ai",
@@ -9452,7 +9527,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/landing-ai/ade-cli",
       "description": "The official CLI for Agentic Document Extraction (ADE) by LandingAI — parse documents and extract schema-shaped data from your terminal",
       "category": "Computer Vision & Image Generation",
-      "stars": 2515,
+      "stars": 2517,
       "forks": 261,
       "language": "Python",
       "license": "Apache-2.0",
@@ -9470,7 +9545,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.landing.ai/ade/ade-overview"
     },
     {
-      "rankOrder": 379,
+      "rankOrder": 382,
       "full_name": "nlweb-ai/NLWeb",
       "name": "NLWeb",
       "owner": "nlweb-ai",
@@ -9478,7 +9553,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/nlweb-ai/NLWeb",
       "description": "Main reference implementation for NLWeb, implemented in Python.",
       "category": "Model Context Protocol (MCP)",
-      "stars": 6263,
+      "stars": 6261,
       "forks": 691,
       "language": "Python",
       "license": "MIT",
@@ -9489,7 +9564,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 380,
+      "rankOrder": 383,
       "full_name": "hdresearch/mcp-python",
       "name": "mcp-python",
       "owner": "hdresearch",
@@ -9508,7 +9583,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 381,
+      "rankOrder": 384,
       "full_name": "modelcontextprotocol/registry",
       "name": "registry",
       "owner": "modelcontextprotocol",
@@ -9516,8 +9591,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/modelcontextprotocol/registry",
       "description": "A community driven registry service for Model Context Protocol (MCP) servers.",
       "category": "Model Context Protocol (MCP)",
-      "stars": 7618,
-      "forks": 1093,
+      "stars": 7620,
+      "forks": 1095,
       "language": "Go",
       "license": "NOASSERTION",
       "topics": [
@@ -9525,12 +9600,12 @@ window.AWESOME_REPOS_DATA = {
         "mcp-servers"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-05-21",
       "homepage": "https://github.com/modelcontextprotocol/registry/tree/main/docs"
     },
     {
-      "rankOrder": 382,
+      "rankOrder": 385,
       "full_name": "microsoft/vscode",
       "name": "vscode",
       "owner": "microsoft",
@@ -9538,8 +9613,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/vscode",
       "description": "Visual Studio Code",
       "category": "Productivity & Developer Tools",
-      "stars": 194886,
-      "forks": 43550,
+      "stars": 194955,
+      "forks": 43570,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -9550,12 +9625,12 @@ window.AWESOME_REPOS_DATA = {
         "visual-studio-code"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-05-21",
       "homepage": "https://code.visualstudio.com"
     },
     {
-      "rankOrder": 383,
+      "rankOrder": 386,
       "full_name": "HeyPuter/puter",
       "name": "puter",
       "owner": "HeyPuter",
@@ -9563,8 +9638,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/HeyPuter/puter",
       "description": "🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.",
       "category": "System & Software Design",
-      "stars": 44521,
-      "forks": 4184,
+      "stars": 44526,
+      "forks": 4183,
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "topics": [
@@ -9583,7 +9658,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://puter.com"
     },
     {
-      "rankOrder": 384,
+      "rankOrder": 387,
       "full_name": "google-labs-code/jules-awesome-list",
       "name": "jules-awesome-list",
       "owner": "google-labs-code",
@@ -9602,7 +9677,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 385,
+      "rankOrder": 388,
       "full_name": "browser-use/workflow-use",
       "name": "workflow-use",
       "owner": "browser-use",
@@ -9610,7 +9685,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/browser-use/workflow-use",
       "description": "⚙️ Create and run workflows (RPA 2.0)",
       "category": "AI Automation & Workflow Tools",
-      "stars": 4285,
+      "stars": 4284,
       "forks": 360,
       "language": "Python",
       "license": "AGPL-3.0",
@@ -9626,7 +9701,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://browser-use.com"
     },
     {
-      "rankOrder": 386,
+      "rankOrder": 389,
       "full_name": "fastrepl/anarlog",
       "name": "anarlog",
       "owner": "fastrepl",
@@ -9634,8 +9709,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "category": "Knowledge Management & Graphs",
-      "stars": 15465,
-      "forks": 1122,
+      "stars": 15504,
+      "forks": 1126,
       "language": "Rust",
       "license": "MIT",
       "topics": [
@@ -9649,12 +9724,12 @@ window.AWESOME_REPOS_DATA = {
         "open-source"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-05-13",
       "homepage": "https://anarlog.so"
     },
     {
-      "rankOrder": 387,
+      "rankOrder": 390,
       "full_name": "ag-ui-protocol/ag-ui",
       "name": "ag-ui",
       "owner": "ag-ui-protocol",
@@ -9662,8 +9737,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 24129,
-      "forks": 2050,
+      "stars": 24153,
+      "forks": 2054,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -9679,7 +9754,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://ag-ui.com"
     },
     {
-      "rankOrder": 388,
+      "rankOrder": 391,
       "full_name": "Maharshi-Pandya/cudacodes",
       "name": "cudacodes",
       "owner": "Maharshi-Pandya",
@@ -9698,7 +9773,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 389,
+      "rankOrder": 392,
       "full_name": "MODSetter/SurfSense",
       "name": "SurfSense",
       "owner": "MODSetter",
@@ -9706,8 +9781,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/MODSetter/SurfSense",
       "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 17699,
-      "forks": 1767,
+      "stars": 17770,
+      "forks": 1776,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -9726,7 +9801,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.surfsense.com"
     },
     {
-      "rankOrder": 390,
+      "rankOrder": 393,
       "full_name": "NVIDIA-NeMo/Speech",
       "name": "Speech",
       "owner": "NVIDIA-NeMo",
@@ -9734,8 +9809,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/NVIDIA-NeMo/Speech",
       "description": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech)",
       "category": "Speech & Audio (TTS, ASR, Music)",
-      "stars": 18891,
-      "forks": 3733,
+      "stars": 18896,
+      "forks": 3735,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -9749,12 +9824,12 @@ window.AWESOME_REPOS_DATA = {
         "speech-synthesis"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-05-08",
       "homepage": "https://docs.nvidia.com/nemo/speech/nightly/index.html"
     },
     {
-      "rankOrder": 391,
+      "rankOrder": 394,
       "full_name": "D4Vinci/Scrapling",
       "name": "Scrapling",
       "owner": "D4Vinci",
@@ -9762,8 +9837,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/D4Vinci/Scrapling",
       "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
       "category": "Web Scraping & Automation",
-      "stars": 111154,
-      "forks": 11738,
+      "stars": 111239,
+      "forks": 11748,
       "language": "Python",
       "license": "BSD-3-Clause",
       "topics": [
@@ -9777,12 +9852,12 @@ window.AWESOME_REPOS_DATA = {
         "data-extraction"
       ],
       "archived": false,
-      "pushed_at": "2026-12-26",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-05-08",
       "homepage": "https://scrapling.readthedocs.io/en/latest/"
     },
     {
-      "rankOrder": 392,
+      "rankOrder": 395,
       "full_name": "markmap/markmap",
       "name": "markmap",
       "owner": "markmap",
@@ -9790,8 +9865,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/markmap/markmap",
       "description": "Build mindmaps with plain text",
       "category": "Knowledge Management & Graphs",
-      "stars": 13453,
-      "forks": 1052,
+      "stars": 13456,
+      "forks": 1051,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -9804,7 +9879,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://markmap.js.org"
     },
     {
-      "rankOrder": 393,
+      "rankOrder": 396,
       "full_name": "mem0ai/mem0",
       "name": "mem0",
       "owner": "mem0ai",
@@ -9812,8 +9887,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/mem0ai/mem0",
       "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 71199,
-      "forks": 8548,
+      "stars": 71243,
+      "forks": 8549,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -9832,7 +9907,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://mem0.ai"
     },
     {
-      "rankOrder": 394,
+      "rankOrder": 397,
       "full_name": "slidevjs/slidev",
       "name": "slidev",
       "owner": "slidevjs",
@@ -9840,8 +9915,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/slidevjs/slidev",
       "description": "Presentation Slides for Developers",
       "category": "Productivity & Developer Tools",
-      "stars": 50008,
-      "forks": 2375,
+      "stars": 50020,
+      "forks": 2382,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -9858,7 +9933,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://sli.dev"
     },
     {
-      "rankOrder": 395,
+      "rankOrder": 398,
       "full_name": "prasadgujar/low-level-design-primer",
       "name": "low-level-design-primer",
       "owner": "prasadgujar",
@@ -9866,8 +9941,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/prasadgujar/low-level-design-primer",
       "description": "Dedicated Resources for the Low-Level System Design. Learn how to design and implement large-scale systems. Prep for the system design interview.",
       "category": "System & Software Design",
-      "stars": 8029,
-      "forks": 2487,
+      "stars": 8030,
+      "forks": 2488,
       "language": null,
       "license": null,
       "topics": [
@@ -9886,7 +9961,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 396,
+      "rankOrder": 399,
       "full_name": "chiphuyen/machine-learning-systems-design",
       "name": "machine-learning-systems-design",
       "owner": "chiphuyen",
@@ -9894,7 +9969,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/chiphuyen/machine-learning-systems-design",
       "description": "A booklet on machine learning systems design with exercises. NOT the repo for the book \"Designing Machine Learning Systems\", which is `dmls-book`",
       "category": "MLOps & ML Infrastructure",
-      "stars": 10782,
+      "stars": 10783,
       "forks": 1652,
       "language": "HTML",
       "license": null,
@@ -9909,7 +9984,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://huyenchip.com/machine-learning-systems-design/toc.html"
     },
     {
-      "rankOrder": 397,
+      "rankOrder": 400,
       "full_name": "InterviewReady/system-design-resources",
       "name": "system-design-resources",
       "owner": "InterviewReady",
@@ -9917,7 +9992,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/InterviewReady/system-design-resources",
       "description": "These are the best resources for System Design on the Internet",
       "category": "System & Software Design",
-      "stars": 18591,
+      "stars": 18590,
       "forks": 2517,
       "language": null,
       "license": "GPL-3.0",
@@ -9933,7 +10008,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://interviewready.io"
     },
     {
-      "rankOrder": 398,
+      "rankOrder": 401,
       "full_name": "ashishps1/awesome-system-design-resources",
       "name": "awesome-system-design-resources",
       "owner": "ashishps1",
@@ -9941,8 +10016,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ashishps1/awesome-system-design-resources",
       "description": "Learn System Design concepts and prepare for interviews using free resources.",
       "category": "System & Software Design",
-      "stars": 44299,
-      "forks": 9051,
+      "stars": 44310,
+      "forks": 9048,
       "language": "Java",
       "license": "GPL-3.0",
       "topics": [
@@ -9961,7 +10036,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://algomaster.io/learn/system-design"
     },
     {
-      "rankOrder": 399,
+      "rankOrder": 402,
       "full_name": "karanpratapsingh/system-design",
       "name": "system-design",
       "owner": "karanpratapsingh",
@@ -9969,7 +10044,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/karanpratapsingh/system-design",
       "description": "Learn how to design systems at scale and prepare for system design interviews",
       "category": "System & Software Design",
-      "stars": 47717,
+      "stars": 47727,
       "forks": 6211,
       "language": null,
       "license": "NOASSERTION",
@@ -9989,7 +10064,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://leanpub.com/systemdesign"
     },
     {
-      "rankOrder": 400,
+      "rankOrder": 403,
       "full_name": "u14app/deep-research",
       "name": "deep-research",
       "owner": "u14app",
@@ -9998,7 +10073,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Use any LLMs (Large Language Models) for Deep Research. Support SSE API and MCP server.",
       "category": "Model Context Protocol (MCP)",
       "stars": 4697,
-      "forks": 1041,
+      "forks": 1040,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -10017,7 +10092,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://research.u14.app"
     },
     {
-      "rankOrder": 401,
+      "rankOrder": 404,
       "full_name": "gosom/google-maps-scraper",
       "name": "google-maps-scraper",
       "owner": "gosom",
@@ -10025,8 +10100,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/gosom/google-maps-scraper",
       "description": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.",
       "category": "Web Scraping & Automation",
-      "stars": 9074,
-      "forks": 1454,
+      "stars": 9082,
+      "forks": 1455,
       "language": "Go",
       "license": "MIT",
       "topics": [
@@ -10045,7 +10120,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 402,
+      "rankOrder": 405,
       "full_name": "cloudflare/mcp-server-cloudflare",
       "name": "mcp-server-cloudflare",
       "owner": "cloudflare",
@@ -10053,8 +10128,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/cloudflare/mcp-server-cloudflare",
       "description": "Product specific Cloudflare MCP servers",
       "category": "Model Context Protocol (MCP)",
-      "stars": 4562,
-      "forks": 600,
+      "stars": 4565,
+      "forks": 601,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [],
@@ -10064,7 +10139,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 403,
+      "rankOrder": 406,
       "full_name": "ucbepic/TWIX",
       "name": "TWIX",
       "owner": "ucbepic",
@@ -10086,7 +10161,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://data-people-group.github.io/blogs/2025/04/30/twix/"
     },
     {
-      "rankOrder": 404,
+      "rankOrder": 407,
       "full_name": "kilimchoi/engineering-blogs",
       "name": "engineering-blogs",
       "owner": "kilimchoi",
@@ -10094,7 +10169,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/kilimchoi/engineering-blogs",
       "description": "A curated list of engineering blogs",
       "category": "Awesome Lists & Aggregators",
-      "stars": 39179,
+      "stars": 39181,
       "forks": 2083,
       "language": "Ruby",
       "license": null,
@@ -10111,7 +10186,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 405,
+      "rankOrder": 408,
       "full_name": "QwenLM/Qwen3",
       "name": "Qwen3",
       "owner": "QwenLM",
@@ -10119,8 +10194,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/QwenLM/Qwen3",
       "description": "Qwen3 is the large language model series developed by Qwen team, Alibaba Group.",
       "category": "Large Language Models (LLMs)",
-      "stars": 27848,
-      "forks": 2131,
+      "stars": 27851,
+      "forks": 2130,
       "language": "Python",
       "license": null,
       "topics": [],
@@ -10130,7 +10205,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 406,
+      "rankOrder": 409,
       "full_name": "agno-agi/agent-ui",
       "name": "agent-ui",
       "owner": "agno-agi",
@@ -10155,7 +10230,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://agno-agent-ui.vercel.app"
     },
     {
-      "rankOrder": 407,
+      "rankOrder": 410,
       "full_name": "huggingface/evaluation-guidebook",
       "name": "evaluation-guidebook",
       "owner": "huggingface",
@@ -10163,7 +10238,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/huggingface/evaluation-guidebook",
       "description": "Sharing both practical insights and theoretical knowledge about LLM evaluation that we gathered while managing the Open LLM Leaderboard and designing lighteval!",
       "category": "AI Testing & Evaluation",
-      "stars": 2191,
+      "stars": 2192,
       "forks": 129,
       "language": "Jupyter Notebook",
       "license": "NOASSERTION",
@@ -10182,7 +10257,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 408,
+      "rankOrder": 411,
       "full_name": "patchy631/ai-engineering-hub",
       "name": "ai-engineering-hub",
       "owner": "patchy631",
@@ -10190,7 +10265,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/patchy631/ai-engineering-hub",
       "description": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 42562,
+      "stars": 42566,
       "forks": 6773,
       "language": "Jupyter Notebook",
       "license": "MIT",
@@ -10208,7 +10283,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://join.dailydoseofds.com"
     },
     {
-      "rankOrder": 409,
+      "rankOrder": 412,
       "full_name": "kortix-ai/CompanyOS",
       "name": "CompanyOS",
       "owner": "kortix-ai",
@@ -10216,7 +10291,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/kortix-ai/CompanyOS",
       "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
       "category": "System & Software Design",
-      "stars": 20993,
+      "stars": 20997,
       "forks": 3485,
       "language": "TypeScript",
       "license": "NOASSERTION",
@@ -10231,12 +10306,12 @@ window.AWESOME_REPOS_DATA = {
         "claude-cowork-alternative"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-04-29",
       "homepage": "https://kortix.com"
     },
     {
-      "rankOrder": 410,
+      "rankOrder": 413,
       "full_name": "MinishLab/model2vec",
       "name": "model2vec",
       "owner": "MinishLab",
@@ -10244,7 +10319,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/MinishLab/model2vec",
       "description": "Fast State-of-the-Art Static Embeddings",
       "category": "Natural Language Processing (NLP)",
-      "stars": 2336,
+      "stars": 2337,
       "forks": 138,
       "language": "Python",
       "license": "MIT",
@@ -10264,7 +10339,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://minish.ai/packages/model2vec/introduction"
     },
     {
-      "rankOrder": 411,
+      "rankOrder": 414,
       "full_name": "TheRobotStudio/SO-ARM100",
       "name": "SO-ARM100",
       "owner": "TheRobotStudio",
@@ -10272,8 +10347,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/TheRobotStudio/SO-ARM100",
       "description": "Standard Open Arm 100",
       "category": "Robotics & Embodied AI",
-      "stars": 8735,
-      "forks": 834,
+      "stars": 8741,
+      "forks": 835,
       "language": null,
       "license": "Apache-2.0",
       "topics": [],
@@ -10283,7 +10358,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 412,
+      "rankOrder": 415,
       "full_name": "primaprashant/llms-in-production",
       "name": "llms-in-production",
       "owner": "primaprashant",
@@ -10311,7 +10386,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 413,
+      "rankOrder": 416,
       "full_name": "skypilot-org/skypilot",
       "name": "skypilot",
       "owner": "skypilot-org",
@@ -10319,8 +10394,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/skypilot-org/skypilot",
       "description": "The AI Compute Platform for frontier teams. SkyPilot turns fragmented AI compute into one AI supercomputer, so frontier AI teams build custom intelligence faster.",
       "category": "LLMOps & Deployment",
-      "stars": 11029,
-      "forks": 1448,
+      "stars": 11031,
+      "forks": 1450,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -10334,12 +10409,12 @@ window.AWESOME_REPOS_DATA = {
         "job-queue"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-04-26",
       "homepage": "https://skypilot.ai/"
     },
     {
-      "rankOrder": 414,
+      "rankOrder": 417,
       "full_name": "getzep/graphiti",
       "name": "graphiti",
       "owner": "getzep",
@@ -10347,8 +10422,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/getzep/graphiti",
       "description": "Build Real-Time Knowledge Graphs for AI Agents",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 34070,
-      "forks": 3552,
+      "stars": 34090,
+      "forks": 3554,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -10363,7 +10438,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://help.getzep.com/graphiti"
     },
     {
-      "rankOrder": 415,
+      "rankOrder": 418,
       "full_name": "CathyQian/Machine-Learning-System-Design",
       "name": "Machine-Learning-System-Design",
       "owner": "CathyQian",
@@ -10382,7 +10457,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 416,
+      "rankOrder": 419,
       "full_name": "AatmikJain/ComputerScienceBooks",
       "name": "ComputerScienceBooks",
       "owner": "AatmikJain",
@@ -10404,7 +10479,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 417,
+      "rankOrder": 420,
       "full_name": "jwasham/coding-interview-university",
       "name": "coding-interview-university",
       "owner": "jwasham",
@@ -10412,8 +10487,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/jwasham/coding-interview-university",
       "description": "A complete computer science study plan to become a software engineer.",
       "category": "AI in Education & Courses",
-      "stars": 366347,
-      "forks": 85216,
+      "stars": 366387,
+      "forks": 85215,
       "language": null,
       "license": "CC-BY-SA-4.0",
       "topics": [
@@ -10432,7 +10507,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 418,
+      "rankOrder": 421,
       "full_name": "hakimel/reveal.js",
       "name": "reveal.js",
       "owner": "hakimel",
@@ -10440,7 +10515,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/hakimel/reveal.js",
       "description": "The HTML Presentation Framework",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 72837,
+      "stars": 72839,
       "forks": 16987,
       "language": "JavaScript",
       "license": "MIT",
@@ -10455,7 +10530,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://revealjs.com"
     },
     {
-      "rankOrder": 419,
+      "rankOrder": 422,
       "full_name": "dvgodoy/LLM-visuals",
       "name": "LLM-visuals",
       "owner": "dvgodoy",
@@ -10483,7 +10558,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://dvgodoy.github.io/LLM-visuals/"
     },
     {
-      "rankOrder": 420,
+      "rankOrder": 423,
       "full_name": "nari-labs/dia",
       "name": "dia",
       "owner": "nari-labs",
@@ -10491,8 +10566,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/nari-labs/dia",
       "description": "A TTS model capable of generating ultra-realistic dialogue in one pass.",
       "category": "Speech & Audio (TTS, ASR, Music)",
-      "stars": 19448,
-      "forks": 1696,
+      "stars": 19450,
+      "forks": 1698,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -10506,7 +10581,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 421,
+      "rankOrder": 424,
       "full_name": "rowboatlabs/rowboat",
       "name": "rowboat",
       "owner": "rowboatlabs",
@@ -10514,8 +10589,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/rowboatlabs/rowboat",
       "description": "Your agent team, in one group chat.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 18415,
-      "forks": 1855,
+      "stars": 18417,
+      "forks": 1857,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -10529,12 +10604,12 @@ window.AWESOME_REPOS_DATA = {
         "claude-cowork"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-04-24",
       "homepage": "https://www.rowboatlabs.com"
     },
     {
-      "rankOrder": 422,
+      "rankOrder": 425,
       "full_name": "mjyc/awesome-robotics-projects",
       "name": "awesome-robotics-projects",
       "owner": "mjyc",
@@ -10542,8 +10617,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/mjyc/awesome-robotics-projects",
       "description": "A list of open-source, affordable, less-known, or visionary robotics projects.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 1881,
-      "forks": 223,
+      "stars": 1882,
+      "forks": 224,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -10557,7 +10632,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 423,
+      "rankOrder": 426,
       "full_name": "ros-navigation/navigation2",
       "name": "navigation2",
       "owner": "ros-navigation",
@@ -10566,7 +10641,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "ROS 2 Navigation Framework and System",
       "category": "Robotics & Embodied AI",
       "stars": 5281,
-      "forks": 2116,
+      "forks": 2121,
       "language": "C++",
       "license": "NOASSERTION",
       "topics": [
@@ -10575,12 +10650,12 @@ window.AWESOME_REPOS_DATA = {
         "ros2"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-04-23",
       "homepage": "https://nav2.org/"
     },
     {
-      "rankOrder": 424,
+      "rankOrder": 427,
       "full_name": "jk4e/list-ai-humanoid-robots",
       "name": "list-ai-humanoid-robots",
       "owner": "jk4e",
@@ -10604,7 +10679,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 425,
+      "rankOrder": 428,
       "full_name": "jordancharest/AI-for-Robotics",
       "name": "AI-for-Robotics",
       "owner": "jordancharest",
@@ -10623,7 +10698,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 426,
+      "rankOrder": 429,
       "full_name": "Improbable-AI/airobot",
       "name": "airobot",
       "owner": "Improbable-AI",
@@ -10644,7 +10719,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://airobot.readthedocs.io/"
     },
     {
-      "rankOrder": 427,
+      "rankOrder": 430,
       "full_name": "turhancan97/Artificial-Intelligence-for-Robotics",
       "name": "Artificial-Intelligence-for-Robotics",
       "owner": "turhancan97",
@@ -10662,13 +10737,13 @@ window.AWESOME_REPOS_DATA = {
         "probability",
         "robotics"
       ],
-      "archived": false,
+      "archived": true,
       "pushed_at": "2023-02-04",
       "starred_at": "2025-04-23",
       "homepage": null
     },
     {
-      "rankOrder": 428,
+      "rankOrder": 431,
       "full_name": "open-ai-robot/robot-101",
       "name": "robot-101",
       "owner": "open-ai-robot",
@@ -10687,7 +10762,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 429,
+      "rankOrder": 432,
       "full_name": "premAI-io/state-of-open-source-ai",
       "name": "state-of-open-source-ai",
       "owner": "premAI-io",
@@ -10695,7 +10770,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/premAI-io/state-of-open-source-ai",
       "description": ":closed_book: Clarity in the current fast-paced mess of Open Source innovation",
       "category": "Awesome Lists & Aggregators",
-      "stars": 1637,
+      "stars": 1636,
       "forks": 102,
       "language": "TeX",
       "license": "NOASSERTION",
@@ -10714,7 +10789,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://book.premai.io/state-of-open-source-ai"
     },
     {
-      "rankOrder": 430,
+      "rankOrder": 433,
       "full_name": "ai-hpc/ai-hardware-engineer-roadmap",
       "name": "ai-hardware-engineer-roadmap",
       "owner": "ai-hpc",
@@ -10722,7 +10797,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ai-hpc/ai-hardware-engineer-roadmap",
       "description": "Master AI inference, AI agent harness systems, and hardware engineering — then design a physical AI chip. That is the goal.",
       "category": "IoT & Edge AI",
-      "stars": 330,
+      "stars": 331,
       "forks": 52,
       "language": "Python",
       "license": "MIT",
@@ -10737,12 +10812,12 @@ window.AWESOME_REPOS_DATA = {
         "deep-learning"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-04-23",
       "homepage": "https://ai-hpc.github.io/ai-hardware-engineer-roadmap/"
     },
     {
-      "rankOrder": 431,
+      "rankOrder": 434,
       "full_name": "ag2ai/faststream",
       "name": "faststream",
       "owner": "ag2ai",
@@ -10750,7 +10825,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ag2ai/faststream",
       "description": "Asynchronous Python framework for event-driven services. A thin client for Kafka, RabbitMQ, NATS, Redis and MQTT with full access to native broker features, plus AsyncAPI docs, in-memory tests and observability out of the box.",
       "category": "Data Engineering & Pipelines",
-      "stars": 5414,
+      "stars": 5416,
       "forks": 436,
       "language": "Python",
       "license": "Apache-2.0",
@@ -10765,12 +10840,12 @@ window.AWESOME_REPOS_DATA = {
         "mqtt-broker"
       ],
       "archived": false,
-      "pushed_at": "2026-12-29",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-04-23",
       "homepage": "https://faststream.ag2.ai/latest/"
     },
     {
-      "rankOrder": 432,
+      "rankOrder": 435,
       "full_name": "refly-ai/refly",
       "name": "refly",
       "owner": "refly-ai",
@@ -10778,7 +10853,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/refly-ai/refly",
       "description": "The first open-source agent skills builder. Define skills by vibe workflow, run on Claude Code, Cursor, Codex & more. Build Clawdbot 🦞· APIs for Lovable · Bots for Slack & Lark/Feishu · Skills are infrastructure, not prompts.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 7617,
+      "stars": 7618,
       "forks": 739,
       "language": "TypeScript",
       "license": "NOASSERTION",
@@ -10798,7 +10873,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://refly.ai"
     },
     {
-      "rankOrder": 433,
+      "rankOrder": 436,
       "full_name": "PDFMathTranslate/PDFMathTranslate",
       "name": "PDFMathTranslate",
       "owner": "PDFMathTranslate",
@@ -10806,8 +10881,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/PDFMathTranslate/PDFMathTranslate",
       "description": "[EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero",
       "category": "Knowledge Management & Graphs",
-      "stars": 39359,
-      "forks": 3536,
+      "stars": 39371,
+      "forks": 3534,
       "language": "Python",
       "license": "AGPL-3.0",
       "topics": [
@@ -10821,12 +10896,12 @@ window.AWESOME_REPOS_DATA = {
         "math"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-04-22",
       "homepage": "https://pdf2zh.com"
     },
     {
-      "rankOrder": 434,
+      "rankOrder": 437,
       "full_name": "ai-dynamo/dynamo",
       "name": "dynamo",
       "owner": "ai-dynamo",
@@ -10834,8 +10909,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ai-dynamo/dynamo",
       "description": "A Datacenter Scale Distributed Inference Serving Framework",
       "category": "Generative AI",
-      "stars": 8804,
-      "forks": 2102,
+      "stars": 8810,
+      "forks": 2104,
       "language": "Rust",
       "license": "NOASSERTION",
       "topics": [
@@ -10849,12 +10924,12 @@ window.AWESOME_REPOS_DATA = {
         "sglang"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-04-22",
       "homepage": "https://docs.nvidia.com/dynamo/latest"
     },
     {
-      "rankOrder": 435,
+      "rankOrder": 438,
       "full_name": "getmaxun/maxun",
       "name": "maxun",
       "owner": "getmaxun",
@@ -10862,8 +10937,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/getmaxun/maxun",
       "description": "Turn any website into a structured API. Extract, automate, search and monitor the web.",
       "category": "AI Automation & Workflow Tools",
-      "stars": 18705,
-      "forks": 1622,
+      "stars": 18712,
+      "forks": 1623,
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "topics": [
@@ -10877,12 +10952,12 @@ window.AWESOME_REPOS_DATA = {
         "no-code"
       ],
       "archived": false,
-      "pushed_at": "2026-12-29",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-04-22",
       "homepage": "https://www.maxun.dev"
     },
     {
-      "rankOrder": 436,
+      "rankOrder": 439,
       "full_name": "CopilotKit/open-multi-agent-canvas",
       "name": "open-multi-agent-canvas",
       "owner": "CopilotKit",
@@ -10909,7 +10984,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://open-multi-agent-canvas.vercel.app"
     },
     {
-      "rankOrder": 437,
+      "rankOrder": 440,
       "full_name": "oumi-ai/oumi",
       "name": "oumi",
       "owner": "oumi-ai",
@@ -10937,7 +11012,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://oumi.ai"
     },
     {
-      "rankOrder": 438,
+      "rankOrder": 441,
       "full_name": "krillinai/OpenCreator",
       "name": "OpenCreator",
       "owner": "krillinai",
@@ -10945,7 +11020,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/krillinai/OpenCreator",
       "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
       "category": "Computer Vision & Image Generation",
-      "stars": 15246,
+      "stars": 15252,
       "forks": 1760,
       "language": "TypeScript",
       "license": "Apache-2.0",
@@ -10960,12 +11035,12 @@ window.AWESOME_REPOS_DATA = {
         "tts"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-04-21",
       "homepage": "https://www.open-creator.ai"
     },
     {
-      "rankOrder": 439,
+      "rankOrder": 442,
       "full_name": "wandb/openui",
       "name": "openui",
       "owner": "wandb",
@@ -10974,7 +11049,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "OpenUI let's you describe UI using your imagination, then see it rendered live.",
       "category": "AI UX/UI Design & Interaction",
       "stars": 23123,
-      "forks": 2092,
+      "forks": 2090,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -10989,7 +11064,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://openui.fly.dev"
     },
     {
-      "rankOrder": 440,
+      "rankOrder": 443,
       "full_name": "ashvardanian/less_slow.cpp",
       "name": "less_slow.cpp",
       "owner": "ashvardanian",
@@ -11017,7 +11092,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://ashvardanian.com/tags/less-slow/"
     },
     {
-      "rankOrder": 441,
+      "rankOrder": 444,
       "full_name": "ahmedkhaleel2004/gitdiagram",
       "name": "gitdiagram",
       "owner": "ahmedkhaleel2004",
@@ -11025,8 +11100,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ahmedkhaleel2004/gitdiagram",
       "description": "Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 20889,
-      "forks": 1582,
+      "stars": 20913,
+      "forks": 1586,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -11045,7 +11120,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://gitdiagram.com"
     },
     {
-      "rankOrder": 442,
+      "rankOrder": 445,
       "full_name": "newsnext/newsnow",
       "name": "newsnow",
       "owner": "newsnext",
@@ -11053,7 +11128,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/newsnext/newsnow",
       "description": "Elegant reading of real-time and hottest news",
       "category": "Model Context Protocol (MCP)",
-      "stars": 22853,
+      "stars": 22857,
       "forks": 6227,
       "language": "TypeScript",
       "license": "MIT",
@@ -11067,7 +11142,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://newsnow.busiyi.world"
     },
     {
-      "rankOrder": 443,
+      "rankOrder": 446,
       "full_name": "x1xhlol/system-prompts-and-models-of-ai-tools",
       "name": "system-prompts-and-models-of-ai-tools",
       "owner": "x1xhlol",
@@ -11075,8 +11150,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
       "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
       "category": "Awesome Lists & Aggregators",
-      "stars": 145324,
-      "forks": 34478,
+      "stars": 145329,
+      "forks": 34472,
       "language": null,
       "license": "GPL-3.0",
       "topics": [
@@ -11095,7 +11170,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 444,
+      "rankOrder": 447,
       "full_name": "myshell-ai/AIlice",
       "name": "AIlice",
       "owner": "myshell-ai",
@@ -11119,7 +11194,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 445,
+      "rankOrder": 448,
       "full_name": "openai/codex",
       "name": "codex",
       "owner": "openai",
@@ -11127,8 +11202,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/openai/codex",
       "description": "Coding agent that runs in your terminal",
       "category": "AI Automation & Workflow Tools",
-      "stars": 140767,
-      "forks": 22303,
+      "stars": 140897,
+      "forks": 22335,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
@@ -11138,7 +11213,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 446,
+      "rankOrder": 449,
       "full_name": "midday-ai/midday",
       "name": "midday",
       "owner": "midday-ai",
@@ -11146,8 +11221,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/midday-ai/midday",
       "description": "Invoicing, Time tracking, File reconciliation, Storage, Financial Overview & your own Assistant made for Freelancers",
       "category": "Finance & Quantitative Tools",
-      "stars": 15172,
-      "forks": 1879,
+      "stars": 15174,
+      "forks": 1880,
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "topics": [
@@ -11163,7 +11238,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://midday.ai"
     },
     {
-      "rankOrder": 447,
+      "rankOrder": 450,
       "full_name": "microsoft/JARVIS",
       "name": "JARVIS",
       "owner": "microsoft",
@@ -11171,8 +11246,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/JARVIS",
       "description": "JARVIS, a system to connect LLMs with ML community. Paper: https://arxiv.org/pdf/2303.17580.pdf",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 26026,
-      "forks": 2339,
+      "stars": 26035,
+      "forks": 2340,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -11186,7 +11261,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 448,
+      "rankOrder": 451,
       "full_name": "Billionmail/BillionMail",
       "name": "BillionMail",
       "owner": "Billionmail",
@@ -11194,7 +11269,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Billionmail/BillionMail",
       "description": "BillionMail gives you open-source MailServer, NewsLetter,  Email Marketing — fully self-hosted, dev-friendly, and free from monthly fees. Join the discord: https://discord.gg/asfXzBUhZr",
       "category": "Finance & Quantitative Tools",
-      "stars": 16587,
+      "stars": 16588,
       "forks": 1847,
       "language": "Go",
       "license": "AGPL-3.0",
@@ -11214,7 +11289,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "http://www.billionmail.com/"
     },
     {
-      "rankOrder": 449,
+      "rankOrder": 452,
       "full_name": "crespum/edge-ai",
       "name": "edge-ai",
       "owner": "crespum",
@@ -11238,7 +11313,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 450,
+      "rankOrder": 453,
       "full_name": "opf/openproject",
       "name": "openproject",
       "owner": "opf",
@@ -11246,8 +11321,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/opf/openproject",
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
       "category": "Finance & Quantitative Tools",
-      "stars": 18674,
-      "forks": 4037,
+      "stars": 18692,
+      "forks": 4038,
       "language": "Ruby",
       "license": "GPL-3.0",
       "topics": [
@@ -11261,12 +11336,12 @@ window.AWESOME_REPOS_DATA = {
         "ifc"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-04-16",
       "homepage": "https://www.openproject.org"
     },
     {
-      "rankOrder": 451,
+      "rankOrder": 454,
       "full_name": "langchain-ai/llmanager",
       "name": "llmanager",
       "owner": "langchain-ai",
@@ -11285,7 +11360,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 452,
+      "rankOrder": 455,
       "full_name": "Paulescu/kubernetes-for-ml-engineers",
       "name": "kubernetes-for-ml-engineers",
       "owner": "Paulescu",
@@ -11310,7 +11385,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://paulabartabajo.substack.com/"
     },
     {
-      "rankOrder": 453,
+      "rankOrder": 456,
       "full_name": "magnitudedev/browser-agent",
       "name": "browser-agent",
       "owner": "magnitudedev",
@@ -11318,7 +11393,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/magnitudedev/browser-agent",
       "description": "Open-source, vision-first browser agent",
       "category": "AI Automation & Workflow Tools",
-      "stars": 4173,
+      "stars": 4172,
       "forks": 249,
       "language": "TypeScript",
       "license": "Apache-2.0",
@@ -11338,7 +11413,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://magnitude.run"
     },
     {
-      "rankOrder": 454,
+      "rankOrder": 457,
       "full_name": "tadata-org/fastapi_mcp",
       "name": "fastapi_mcp",
       "owner": "tadata-org",
@@ -11346,7 +11421,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/tadata-org/fastapi_mcp",
       "description": "Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!",
       "category": "Model Context Protocol (MCP)",
-      "stars": 12037,
+      "stars": 12038,
       "forks": 967,
       "language": "Python",
       "license": "MIT",
@@ -11366,7 +11441,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://fastapi-mcp.tadata.com/"
     },
     {
-      "rankOrder": 455,
+      "rankOrder": 458,
       "full_name": "browserable/browserable",
       "name": "browserable",
       "owner": "browserable",
@@ -11394,7 +11469,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://browserable.ai"
     },
     {
-      "rankOrder": 456,
+      "rankOrder": 459,
       "full_name": "alumnium-hq/alumnium",
       "name": "alumnium",
       "owner": "alumnium-hq",
@@ -11422,7 +11497,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://alumnium.ai"
     },
     {
-      "rankOrder": 457,
+      "rankOrder": 460,
       "full_name": "google/adk-python",
       "name": "adk-python",
       "owner": "google",
@@ -11430,8 +11505,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/google/adk-python",
       "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 22902,
-      "forks": 4672,
+      "stars": 22899,
+      "forks": 4677,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -11445,12 +11520,12 @@ window.AWESOME_REPOS_DATA = {
         "aiagentframework"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-04-09",
       "homepage": "https://google.github.io/adk-docs/"
     },
     {
-      "rankOrder": 458,
+      "rankOrder": 461,
       "full_name": "pear-devs/pear-desktop",
       "name": "pear-desktop",
       "owner": "pear-devs",
@@ -11458,8 +11533,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/pear-devs/pear-desktop",
       "description": "Pear 🍐 is extension for music player",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 34319,
-      "forks": 2108,
+      "stars": 34318,
+      "forks": 2109,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -11473,12 +11548,12 @@ window.AWESOME_REPOS_DATA = {
         "music-player-application"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-04-09",
       "homepage": null
     },
     {
-      "rankOrder": 459,
+      "rankOrder": 462,
       "full_name": "anukchat/mlguide",
       "name": "mlguide",
       "owner": "anukchat",
@@ -11497,7 +11572,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.mlguide.in"
     },
     {
-      "rankOrder": 460,
+      "rankOrder": 463,
       "full_name": "awesome-selfhosted/awesome-selfhosted",
       "name": "awesome-selfhosted",
       "owner": "awesome-selfhosted",
@@ -11505,8 +11580,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
       "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
       "category": "Awesome Lists & Aggregators",
-      "stars": 351698,
-      "forks": 16322,
+      "stars": 352029,
+      "forks": 16334,
       "language": null,
       "license": "NOASSERTION",
       "topics": [
@@ -11525,7 +11600,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://awesome-selfhosted.net/"
     },
     {
-      "rankOrder": 461,
+      "rankOrder": 464,
       "full_name": "NielsRogge/Transformers-Tutorials",
       "name": "Transformers-Tutorials",
       "owner": "NielsRogge",
@@ -11551,7 +11626,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 462,
+      "rankOrder": 465,
       "full_name": "modelscope/FunASR",
       "name": "FunASR",
       "owner": "modelscope",
@@ -11559,8 +11634,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/modelscope/FunASR",
       "description": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.",
       "category": "Speech & Audio (TTS, ASR, Music)",
-      "stars": 21526,
-      "forks": 2236,
+      "stars": 21540,
+      "forks": 2237,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -11574,12 +11649,12 @@ window.AWESOME_REPOS_DATA = {
         "multilingual-asr"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-04-09",
       "homepage": "https://www.funasr.com/"
     },
     {
-      "rankOrder": 463,
+      "rankOrder": 466,
       "full_name": "NVIDIA/cuda-python",
       "name": "cuda-python",
       "owner": "NVIDIA",
@@ -11588,17 +11663,17 @@ window.AWESOME_REPOS_DATA = {
       "description": "CUDA Python: Performance meets Productivity",
       "category": "AI Frameworks & Toolkits",
       "stars": 3452,
-      "forks": 363,
+      "forks": 364,
       "language": "Cython",
       "license": "Apache-2.0",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-04-09",
       "homepage": "https://nvidia.github.io/cuda-python/"
     },
     {
-      "rankOrder": 464,
+      "rankOrder": 467,
       "full_name": "juliangarnier/anime",
       "name": "anime",
       "owner": "juliangarnier",
@@ -11606,8 +11681,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/juliangarnier/anime",
       "description": "JavaScript animation engine",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 76776,
-      "forks": 5252,
+      "stars": 76816,
+      "forks": 5259,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -11625,7 +11700,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://animejs.com"
     },
     {
-      "rankOrder": 465,
+      "rankOrder": 468,
       "full_name": "liam-hq/liam",
       "name": "liam",
       "owner": "liam-hq",
@@ -11634,7 +11709,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Automatically generates beautiful and easy-to-read ER diagrams from your database.",
       "category": "AI UX/UI Design & Interaction",
       "stars": 5206,
-      "forks": 244,
+      "forks": 245,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -11648,12 +11723,12 @@ window.AWESOME_REPOS_DATA = {
         "erd"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-04-08",
       "homepage": "https://liambx.com"
     },
     {
-      "rankOrder": 466,
+      "rankOrder": 469,
       "full_name": "featureform/enrichmcp",
       "name": "enrichmcp",
       "owner": "featureform",
@@ -11672,7 +11747,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://featureform.com"
     },
     {
-      "rankOrder": 467,
+      "rankOrder": 470,
       "full_name": "anukchat/mcpwire",
       "name": "mcpwire",
       "owner": "anukchat",
@@ -11691,7 +11766,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 468,
+      "rankOrder": 471,
       "full_name": "daodao97/chatmcp",
       "name": "chatmcp",
       "owner": "daodao97",
@@ -11716,7 +11791,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://daodao97.github.io/chatmcp/"
     },
     {
-      "rankOrder": 469,
+      "rankOrder": 472,
       "full_name": "Chainlit/chainlit",
       "name": "chainlit",
       "owner": "Chainlit",
@@ -11724,8 +11799,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Chainlit/chainlit",
       "description": "Build Conversational AI in minutes ⚡️",
       "category": "Conversational AI & Chatbots",
-      "stars": 12480,
-      "forks": 1771,
+      "stars": 12481,
+      "forks": 1770,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -11743,7 +11818,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.chainlit.io"
     },
     {
-      "rankOrder": 470,
+      "rankOrder": 473,
       "full_name": "NitroRCr/AIaW",
       "name": "AIaW",
       "owner": "NitroRCr",
@@ -11751,7 +11826,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/NitroRCr/AIaW",
       "description": "AI as Workspace - An elegant AI chat client. Full-featured, lightweight. Support multiple workspaces, plugin system, cross-platform, local first + real-time cloud sync, Artifacts, MCP | 更好的 AI 客户端",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 1839,
+      "stars": 1841,
       "forks": 169,
       "language": "TypeScript",
       "license": "BSD-3-Clause",
@@ -11771,7 +11846,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://aiaw.app"
     },
     {
-      "rankOrder": 471,
+      "rankOrder": 474,
       "full_name": "punkpeye/awesome-mcp-clients",
       "name": "awesome-mcp-clients",
       "owner": "punkpeye",
@@ -11779,8 +11854,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/punkpeye/awesome-mcp-clients",
       "description": "A collection of MCP clients.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 6682,
-      "forks": 872,
+      "stars": 6684,
+      "forks": 873,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -11793,7 +11868,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://glama.ai/mcp/clients"
     },
     {
-      "rankOrder": 472,
+      "rankOrder": 475,
       "full_name": "antiwork/gumroad",
       "name": "gumroad",
       "owner": "antiwork",
@@ -11802,17 +11877,17 @@ window.AWESOME_REPOS_DATA = {
       "description": "See what sticks",
       "category": "Others",
       "stars": 10346,
-      "forks": 2157,
+      "forks": 2156,
       "language": "Ruby",
       "license": "MIT",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-04-05",
       "homepage": "https://gumroad.com"
     },
     {
-      "rankOrder": 473,
+      "rankOrder": 476,
       "full_name": "evalstate/fast-agent",
       "name": "fast-agent",
       "owner": "evalstate",
@@ -11820,8 +11895,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/evalstate/fast-agent",
       "description": "Code, Build and Evaluate agents - excellent Model and Skills/MCP/ACP/A2A Support",
       "category": "Model Context Protocol (MCP)",
-      "stars": 4022,
-      "forks": 501,
+      "stars": 4025,
+      "forks": 503,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -11835,12 +11910,12 @@ window.AWESOME_REPOS_DATA = {
         "mcp-client"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-04-05",
       "homepage": "https://fast-agent.ai"
     },
     {
-      "rankOrder": 474,
+      "rankOrder": 477,
       "full_name": "github/github-mcp-server",
       "name": "github-mcp-server",
       "owner": "github",
@@ -11848,8 +11923,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/github/github-mcp-server",
       "description": "GitHub's official MCP Server",
       "category": "Model Context Protocol (MCP)",
-      "stars": 35659,
-      "forks": 5668,
+      "stars": 35673,
+      "forks": 5676,
       "language": "Go",
       "license": "MIT",
       "topics": [
@@ -11858,12 +11933,12 @@ window.AWESOME_REPOS_DATA = {
         "mcp-server"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-04-05",
       "homepage": null
     },
     {
-      "rankOrder": 475,
+      "rankOrder": 478,
       "full_name": "EvalsOne/MCP-connect",
       "name": "MCP-connect",
       "owner": "EvalsOne",
@@ -11882,7 +11957,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 476,
+      "rankOrder": 479,
       "full_name": "awslabs/mcp",
       "name": "mcp",
       "owner": "awslabs",
@@ -11891,7 +11966,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Open source MCP Servers for AWS",
       "category": "Model Context Protocol (MCP)",
       "stars": 10086,
-      "forks": 2004,
+      "forks": 2009,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -11910,7 +11985,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://awslabs.github.io/mcp/"
     },
     {
-      "rankOrder": 477,
+      "rankOrder": 480,
       "full_name": "afshinea/stanford-cme-295-transformers-large-language-models",
       "name": "stanford-cme-295-transformers-large-language-models",
       "owner": "afshinea",
@@ -11918,7 +11993,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/afshinea/stanford-cme-295-transformers-large-language-models",
       "description": "VIP cheatsheet for Stanford's CME 295 Transformers and Large Language Models",
       "category": "AI in Education & Courses",
-      "stars": 5311,
+      "stars": 5317,
       "forks": 768,
       "language": null,
       "license": "MIT",
@@ -11929,7 +12004,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 478,
+      "rankOrder": 481,
       "full_name": "iii-hq/iii",
       "name": "iii",
       "owner": "iii-hq",
@@ -11952,12 +12027,12 @@ window.AWESOME_REPOS_DATA = {
         "javascript"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-04-02",
       "homepage": "https://iii.dev"
     },
     {
-      "rankOrder": 479,
+      "rankOrder": 482,
       "full_name": "simstudioai/sim",
       "name": "sim",
       "owner": "simstudioai",
@@ -11965,8 +12040,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/simstudioai/sim",
       "description": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 30400,
-      "forks": 3968,
+      "stars": 30414,
+      "forks": 3971,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -11980,12 +12055,12 @@ window.AWESOME_REPOS_DATA = {
         "automation"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-03-31",
       "homepage": "https://www.sim.ai"
     },
     {
-      "rankOrder": 480,
+      "rankOrder": 483,
       "full_name": "vonzosten/awesome-LangGraph",
       "name": "awesome-LangGraph",
       "owner": "vonzosten",
@@ -11993,8 +12068,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/vonzosten/awesome-LangGraph",
       "description": "An index of the LangChain + LangGraph ecosystem: concepts, projects, tools, templates, and guides for LLM & multi-agent apps.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 2053,
-      "forks": 344,
+      "stars": 2055,
+      "forks": 345,
       "language": "JavaScript",
       "license": "CC0-1.0",
       "topics": [
@@ -12012,7 +12087,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 481,
+      "rankOrder": 484,
       "full_name": "rohitg00/kubectl-mcp-server",
       "name": "kubectl-mcp-server",
       "owner": "rohitg00",
@@ -12040,7 +12115,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://hub.docker.com/mcp/server/kubectl-mcp-server/overview"
     },
     {
-      "rankOrder": 482,
+      "rankOrder": 485,
       "full_name": "PrefectHQ/fastmcp",
       "name": "fastmcp",
       "owner": "PrefectHQ",
@@ -12048,8 +12123,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/PrefectHQ/fastmcp",
       "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
       "category": "Model Context Protocol (MCP)",
-      "stars": 29186,
-      "forks": 2873,
+      "stars": 29193,
+      "forks": 2884,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -12063,12 +12138,12 @@ window.AWESOME_REPOS_DATA = {
         "model-context-protocol"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-03-29",
       "homepage": "https://gofastmcp.com"
     },
     {
-      "rankOrder": 483,
+      "rankOrder": 486,
       "full_name": "NVIDIA/TensorRT-LLM",
       "name": "TensorRT-LLM",
       "owner": "NVIDIA",
@@ -12076,8 +12151,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/NVIDIA/TensorRT-LLM",
       "description": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.",
       "category": "Large Language Models (LLMs)",
-      "stars": 15425,
-      "forks": 3117,
+      "stars": 15428,
+      "forks": 3123,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -12089,12 +12164,12 @@ window.AWESOME_REPOS_DATA = {
         "rubin"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-03-27",
       "homepage": "https://nvidia.github.io/TensorRT-LLM"
     },
     {
-      "rankOrder": 484,
+      "rankOrder": 487,
       "full_name": "RSSNext/Folo",
       "name": "Folo",
       "owner": "RSSNext",
@@ -12102,8 +12177,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/RSSNext/Folo",
       "description": "🧡 Folo is the AI RSS Reader",
       "category": "Search & Indexing Tools",
-      "stars": 39597,
-      "forks": 2179,
+      "stars": 39599,
+      "forks": 2181,
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "topics": [
@@ -12114,12 +12189,12 @@ window.AWESOME_REPOS_DATA = {
         "rsshub"
       ],
       "archived": false,
-      "pushed_at": "2026-12-29",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-03-27",
       "homepage": "https://app.folo.is"
     },
     {
-      "rankOrder": 485,
+      "rankOrder": 488,
       "full_name": "bregman-arie/devops-exercises",
       "name": "devops-exercises",
       "owner": "bregman-arie",
@@ -12127,8 +12202,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/bregman-arie/devops-exercises",
       "description": "Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 87270,
-      "forks": 20738,
+      "stars": 87285,
+      "forks": 20739,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -12147,7 +12222,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 486,
+      "rankOrder": 489,
       "full_name": "openbq-org/OpenBB",
       "name": "OpenBB",
       "owner": "openbq-org",
@@ -12155,8 +12230,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/openbq-org/OpenBB",
       "description": "Open Data Platform for analysts, quants and AI agents.",
       "category": "Finance & Quantitative Tools",
-      "stars": 77253,
-      "forks": 8129,
+      "stars": 77297,
+      "forks": 8130,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -12175,7 +12250,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://openbb.co"
     },
     {
-      "rankOrder": 487,
+      "rankOrder": 490,
       "full_name": "hotheadhacker/awesome-selfhost-docker",
       "name": "awesome-selfhost-docker",
       "owner": "hotheadhacker",
@@ -12183,8 +12258,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/hotheadhacker/awesome-selfhost-docker",
       "description": "🚀 Curated list of open-source, self-hosted projects deployable with Docker and docker-compose. Your go-to resource for amazing self-hostable software.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 4200,
-      "forks": 265,
+      "stars": 4201,
+      "forks": 266,
       "language": "HTML",
       "license": null,
       "topics": [],
@@ -12194,7 +12269,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://awesome-selfhost-docker.vercel.app"
     },
     {
-      "rankOrder": 488,
+      "rankOrder": 491,
       "full_name": "docmost/docmost",
       "name": "docmost",
       "owner": "docmost",
@@ -12202,8 +12277,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/docmost/docmost",
       "description": "Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion.",
       "category": "Knowledge Management & Graphs",
-      "stars": 22784,
-      "forks": 1765,
+      "stars": 22794,
+      "forks": 1767,
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "topics": [
@@ -12222,7 +12297,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docmost.com"
     },
     {
-      "rankOrder": 489,
+      "rankOrder": 492,
       "full_name": "milanm/DevOps-Roadmap",
       "name": "DevOps-Roadmap",
       "owner": "milanm",
@@ -12230,8 +12305,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/milanm/DevOps-Roadmap",
       "description": "DevOps Roadmap for 2026. with learning resources",
       "category": "System & Software Design",
-      "stars": 21166,
-      "forks": 3595,
+      "stars": 21168,
+      "forks": 3594,
       "language": null,
       "license": "Apache-2.0",
       "topics": [
@@ -12250,7 +12325,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://newsletter.techworld-with-milan.com/"
     },
     {
-      "rankOrder": 490,
+      "rankOrder": 493,
       "full_name": "xpipe-io/xpipe",
       "name": "xpipe",
       "owner": "xpipe-io",
@@ -12258,7 +12333,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/xpipe-io/xpipe",
       "description": "Access your entire server infrastructure from your local desktop",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 14720,
+      "stars": 14721,
       "forks": 578,
       "language": "Java",
       "license": "Apache-2.0",
@@ -12273,12 +12348,12 @@ window.AWESOME_REPOS_DATA = {
         "k8s"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-03-15",
       "homepage": "https://xpipe.io"
     },
     {
-      "rankOrder": 491,
+      "rankOrder": 494,
       "full_name": "glanceapp/glance",
       "name": "glance",
       "owner": "glanceapp",
@@ -12286,8 +12361,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/glanceapp/glance",
       "description": "A self-hosted dashboard that puts all your feeds in one place",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 38883,
-      "forks": 1598,
+      "stars": 38902,
+      "forks": 1599,
       "language": "Go",
       "license": "AGPL-3.0",
       "topics": [
@@ -12301,12 +12376,12 @@ window.AWESOME_REPOS_DATA = {
         "monitoring"
       ],
       "archived": false,
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-03-15",
       "homepage": null
     },
     {
-      "rankOrder": 492,
+      "rankOrder": 495,
       "full_name": "yuruotong1/autoMate",
       "name": "autoMate",
       "owner": "yuruotong1",
@@ -12314,7 +12389,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/yuruotong1/autoMate",
       "description": "Like Manus, Computer Use Agent(CUA) and Omniparser, we are computer-using agents.AI-driven local automation assistant that uses natural language to make computers work by themselves",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 4010,
+      "stars": 4009,
       "forks": 495,
       "language": "Swift",
       "license": "MIT",
@@ -12334,7 +12409,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 493,
+      "rankOrder": 496,
       "full_name": "executeautomation/mcp-playwright",
       "name": "mcp-playwright",
       "owner": "executeautomation",
@@ -12343,7 +12418,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE and More 🔌",
       "category": "Model Context Protocol (MCP)",
       "stars": 5684,
-      "forks": 544,
+      "forks": 545,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [],
@@ -12353,7 +12428,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://executeautomation.github.io/mcp-playwright/"
     },
     {
-      "rankOrder": 494,
+      "rankOrder": 497,
       "full_name": "punkpeye/awesome-mcp-servers",
       "name": "awesome-mcp-servers",
       "owner": "punkpeye",
@@ -12361,8 +12436,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/punkpeye/awesome-mcp-servers",
       "description": "A collection of MCP servers.",
       "category": "Model Context Protocol (MCP)",
-      "stars": 99776,
-      "forks": 24461,
+      "stars": 99797,
+      "forks": 24555,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -12375,7 +12450,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://glama.ai/mcp/servers"
     },
     {
-      "rankOrder": 495,
+      "rankOrder": 498,
       "full_name": "78/xiaozhi-esp32",
       "name": "xiaozhi-esp32",
       "owner": "78",
@@ -12383,8 +12458,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/78/xiaozhi-esp32",
       "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
       "category": "Conversational AI & Chatbots",
-      "stars": 35470,
-      "forks": 8749,
+      "stars": 35525,
+      "forks": 8761,
       "language": "C++",
       "license": "MIT",
       "topics": [
@@ -12403,7 +12478,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://xiaozhi.me"
     },
     {
-      "rankOrder": 496,
+      "rankOrder": 499,
       "full_name": "benjichat/langgraph-home-assistant",
       "name": "langgraph-home-assistant",
       "owner": "benjichat",
@@ -12422,7 +12497,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 497,
+      "rankOrder": 500,
       "full_name": "modelcontextprotocol/servers",
       "name": "servers",
       "owner": "modelcontextprotocol",
@@ -12430,8 +12505,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/modelcontextprotocol/servers",
       "description": "Model Context Protocol Reference Servers",
       "category": "Model Context Protocol (MCP)",
-      "stars": 93329,
-      "forks": 12116,
+      "stars": 93349,
+      "forks": 12123,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "topics": [],
@@ -12441,7 +12516,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://modelcontextprotocol.io"
     },
     {
-      "rankOrder": 498,
+      "rankOrder": 501,
       "full_name": "langchain-ai/open_deep_research",
       "name": "open_deep_research",
       "owner": "langchain-ai",
@@ -12449,8 +12524,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/langchain-ai/open_deep_research",
       "description": "Open-source autonomous deep research agent built with LangGraph.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 12671,
-      "forks": 1884,
+      "stars": 12670,
+      "forks": 1886,
       "language": "Python",
       "license": "MIT",
       "topics": [],
@@ -12460,7 +12535,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 499,
+      "rankOrder": 502,
       "full_name": "s-smits/agentic-cursorrules",
       "name": "agentic-cursorrules",
       "owner": "s-smits",
@@ -12479,7 +12554,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 500,
+      "rankOrder": 503,
       "full_name": "jasonwcfan/doctran",
       "name": "doctran",
       "owner": "jasonwcfan",
@@ -12498,7 +12573,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 501,
+      "rankOrder": 504,
       "full_name": "andrewyng/translation-agent",
       "name": "translation-agent",
       "owner": "andrewyng",
@@ -12506,8 +12581,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/andrewyng/translation-agent",
       "description": "Agentic machine translation using a multi-step reflection workflow.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 5824,
-      "forks": 719,
+      "stars": 5840,
+      "forks": 721,
       "language": "Python",
       "license": "MIT",
       "topics": [],
@@ -12517,7 +12592,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 502,
+      "rankOrder": 505,
       "full_name": "langchain-ai/langgraph-swarm-py",
       "name": "langgraph-swarm-py",
       "owner": "langchain-ai",
@@ -12543,7 +12618,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://langchain-ai.github.io/langgraph/concepts/multi_agent/"
     },
     {
-      "rankOrder": 503,
+      "rankOrder": 506,
       "full_name": "Kanaries/pygwalker",
       "name": "pygwalker",
       "owner": "Kanaries",
@@ -12551,8 +12626,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Kanaries/pygwalker",
       "description": "PyGWalker: Turn your dataframe into an interactive UI for visual analysis",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 16023,
-      "forks": 900,
+      "stars": 16022,
+      "forks": 899,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -12571,7 +12646,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://kanaries.net/pygwalker"
     },
     {
-      "rankOrder": 504,
+      "rankOrder": 507,
       "full_name": "CapSoftware/Cap",
       "name": "Cap",
       "owner": "CapSoftware",
@@ -12579,8 +12654,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/CapSoftware/Cap",
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "category": "Productivity & Developer Tools",
-      "stars": 27340,
-      "forks": 2752,
+      "stars": 27384,
+      "forks": 2755,
       "language": "Rust",
       "license": "NOASSERTION",
       "topics": [
@@ -12594,12 +12669,12 @@ window.AWESOME_REPOS_DATA = {
         "open-source"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-02-26",
       "homepage": "https://cap.so"
     },
     {
-      "rankOrder": 505,
+      "rankOrder": 508,
       "full_name": "siyuan-note/siyuan",
       "name": "siyuan",
       "owner": "siyuan-note",
@@ -12607,8 +12682,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/siyuan-note/siyuan",
       "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
       "category": "Knowledge Management & Graphs",
-      "stars": 47917,
-      "forks": 3200,
+      "stars": 47932,
+      "forks": 3203,
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "topics": [
@@ -12622,12 +12697,12 @@ window.AWESOME_REPOS_DATA = {
         "self-hosted"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-02-26",
       "homepage": "https://b3log.org/siyuan"
     },
     {
-      "rankOrder": 506,
+      "rankOrder": 509,
       "full_name": "vllm-project/production-stack",
       "name": "production-stack",
       "owner": "vllm-project",
@@ -12646,7 +12721,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.vllm.ai/projects/production-stack"
     },
     {
-      "rankOrder": 507,
+      "rankOrder": 510,
       "full_name": "Helicone/helicone",
       "name": "helicone",
       "owner": "Helicone",
@@ -12674,7 +12749,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.helicone.ai"
     },
     {
-      "rankOrder": 508,
+      "rankOrder": 511,
       "full_name": "usri/Comprehensive-Document-Translator",
       "name": "Comprehensive-Document-Translator",
       "owner": "usri",
@@ -12693,7 +12768,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 509,
+      "rankOrder": 512,
       "full_name": "activepieces/activepieces",
       "name": "activepieces",
       "owner": "activepieces",
@@ -12701,8 +12776,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/activepieces/activepieces",
       "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
       "category": "AI Automation & Workflow Tools",
-      "stars": 26400,
-      "forks": 4772,
+      "stars": 26415,
+      "forks": 4775,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "topics": [
@@ -12716,12 +12791,12 @@ window.AWESOME_REPOS_DATA = {
         "mcps"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-02-24",
       "homepage": "https://www.activepieces.com"
     },
     {
-      "rankOrder": 510,
+      "rankOrder": 513,
       "full_name": "langchain-ai/langchain-mcp-adapters",
       "name": "langchain-mcp-adapters",
       "owner": "langchain-ai",
@@ -12729,8 +12804,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/langchain-ai/langchain-mcp-adapters",
       "description": "LangChain 🔌 MCP",
       "category": "Model Context Protocol (MCP)",
-      "stars": 3633,
-      "forks": 502,
+      "stars": 3634,
+      "forks": 501,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -12746,7 +12821,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.langchain.com/oss/python/langchain/mcp"
     },
     {
-      "rankOrder": 511,
+      "rankOrder": 514,
       "full_name": "microsoft/OmniParser",
       "name": "OmniParser",
       "owner": "microsoft",
@@ -12754,7 +12829,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/OmniParser",
       "description": "A simple screen parsing tool towards pure vision based GUI agent",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 25719,
+      "stars": 25726,
       "forks": 2248,
       "language": "Jupyter Notebook",
       "license": "CC-BY-4.0",
@@ -12765,7 +12840,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 512,
+      "rankOrder": 515,
       "full_name": "huggingface/agents-course",
       "name": "agents-course",
       "owner": "huggingface",
@@ -12773,8 +12848,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/huggingface/agents-course",
       "description": "This repository contains the Hugging Face Agents Course.",
       "category": "AI in Education & Courses",
-      "stars": 37479,
-      "forks": 2695,
+      "stars": 37528,
+      "forks": 2700,
       "language": "MDX",
       "license": "Apache-2.0",
       "topics": [
@@ -12792,7 +12867,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 513,
+      "rankOrder": 516,
       "full_name": "PatrickJS/awesome-cursorrules",
       "name": "awesome-cursorrules",
       "owner": "PatrickJS",
@@ -12800,7 +12875,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/PatrickJS/awesome-cursorrules",
       "description": "📄  Configuration files that enhance Cursor AI editor experience with custom rules and behaviors",
       "category": "Awesome Lists & Aggregators",
-      "stars": 41280,
+      "stars": 41284,
       "forks": 3611,
       "language": "JavaScript",
       "license": "CC0-1.0",
@@ -12817,7 +12892,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://github.com/PatrickJS/awesome-cursorrules"
     },
     {
-      "rankOrder": 514,
+      "rankOrder": 517,
       "full_name": "serafimcloud/21st",
       "name": "21st",
       "owner": "serafimcloud",
@@ -12825,7 +12900,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/serafimcloud/21st",
       "description": "Give your agent taste: real interfaces with their code, a Taste it reads and a canvas to compare directions",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 5734,
+      "stars": 5740,
       "forks": 355,
       "language": "TypeScript",
       "license": "MIT",
@@ -12845,7 +12920,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://21st.dev"
     },
     {
-      "rankOrder": 515,
+      "rankOrder": 518,
       "full_name": "Nutlope/logocreator",
       "name": "logocreator",
       "owner": "Nutlope",
@@ -12853,8 +12928,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Nutlope/logocreator",
       "description": "A free + OSS logo generator powered by Flux on Together AI",
       "category": "Generative AI",
-      "stars": 9047,
-      "forks": 847,
+      "stars": 9050,
+      "forks": 846,
       "language": "TypeScript",
       "license": null,
       "topics": [],
@@ -12864,7 +12939,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.logo-creator.io/"
     },
     {
-      "rankOrder": 516,
+      "rankOrder": 519,
       "full_name": "langwatch/langwatch",
       "name": "langwatch",
       "owner": "langwatch",
@@ -12872,8 +12947,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/langwatch/langwatch",
       "description": "Open-Source Agent Observability & Evals for AI Platform teams. Trace, test, route and govern every agent & coding assistant in the company.",
       "category": "AI Testing & Evaluation",
-      "stars": 5116,
-      "forks": 475,
+      "stars": 5118,
+      "forks": 474,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -12887,12 +12962,12 @@ window.AWESOME_REPOS_DATA = {
         "llm"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-02-17",
       "homepage": "https://langwatch.ai"
     },
     {
-      "rankOrder": 517,
+      "rankOrder": 520,
       "full_name": "sgl-project/sglang",
       "name": "sglang",
       "owner": "sgl-project",
@@ -12900,8 +12975,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/sgl-project/sglang",
       "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
       "category": "LLMOps & Deployment",
-      "stars": 40342,
-      "forks": 12189,
+      "stars": 40357,
+      "forks": 12217,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -12915,12 +12990,12 @@ window.AWESOME_REPOS_DATA = {
         "inference"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-02-16",
       "homepage": "https://sglang.io"
     },
     {
-      "rankOrder": 518,
+      "rankOrder": 521,
       "full_name": "ByteByteGoHq/system-design-101",
       "name": "system-design-101",
       "owner": "ByteByteGoHq",
@@ -12928,8 +13003,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ByteByteGoHq/system-design-101",
       "description": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.",
       "category": "System & Software Design",
-      "stars": 92137,
-      "forks": 10255,
+      "stars": 92213,
+      "forks": 10261,
       "language": null,
       "license": "NOASSERTION",
       "topics": [
@@ -12948,7 +13023,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://bytebytego.com/guides"
     },
     {
-      "rankOrder": 519,
+      "rankOrder": 522,
       "full_name": "enoch3712/ExtractThinker",
       "name": "ExtractThinker",
       "owner": "enoch3712",
@@ -12957,7 +13032,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "ExtractThinker is a Document Intelligence library for LLMs, offering ORM-style interaction for flexible and powerful document workflows.",
       "category": "Data Engineering & Pipelines",
       "stars": 1614,
-      "forks": 159,
+      "forks": 158,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -12976,7 +13051,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://enoch3712.github.io/ExtractThinker"
     },
     {
-      "rankOrder": 520,
+      "rankOrder": 523,
       "full_name": "DovAmir/awesome-design-patterns",
       "name": "awesome-design-patterns",
       "owner": "DovAmir",
@@ -12984,7 +13059,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/DovAmir/awesome-design-patterns",
       "description": "A curated list of software and architecture related design patterns.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 50391,
+      "stars": 50403,
       "forks": 3322,
       "language": null,
       "license": null,
@@ -13004,7 +13079,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 521,
+      "rankOrder": 524,
       "full_name": "ashishps1/awesome-low-level-design",
       "name": "awesome-low-level-design",
       "owner": "ashishps1",
@@ -13012,7 +13087,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ashishps1/awesome-low-level-design",
       "description": "Learn Low Level Design (LLD) and prepare for interviews using free resources.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 28716,
+      "stars": 28730,
       "forks": 6804,
       "language": "Java",
       "license": "GPL-3.0",
@@ -13032,7 +13107,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://algomaster.io/learn/low-level-design/"
     },
     {
-      "rankOrder": 522,
+      "rankOrder": 525,
       "full_name": "kuchin/awesome-cto",
       "name": "awesome-cto",
       "owner": "kuchin",
@@ -13040,7 +13115,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/kuchin/awesome-cto",
       "description": "A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups",
       "category": "Awesome Lists & Aggregators",
-      "stars": 35923,
+      "stars": 35930,
       "forks": 2203,
       "language": null,
       "license": "CC0-1.0",
@@ -13060,7 +13135,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 523,
+      "rankOrder": 526,
       "full_name": "temporalio/samples-python",
       "name": "samples-python",
       "owner": "temporalio",
@@ -13068,7 +13143,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/temporalio/samples-python",
       "description": "Samples for working with the Temporal Python SDK",
       "category": "AI Frameworks & Toolkits",
-      "stars": 385,
+      "stars": 386,
       "forks": 134,
       "language": "Python",
       "license": "MIT",
@@ -13081,7 +13156,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 524,
+      "rankOrder": 527,
       "full_name": "manoss96/fluke",
       "name": "fluke",
       "owner": "manoss96",
@@ -13108,7 +13183,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://fluke.rtfd.io"
     },
     {
-      "rankOrder": 525,
+      "rankOrder": 528,
       "full_name": "Physical-Intelligence/openpi",
       "name": "openpi",
       "owner": "Physical-Intelligence",
@@ -13116,8 +13191,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Physical-Intelligence/openpi",
       "description": "Open-source foundation models and packages for robotics published by Physical Intelligence.",
       "category": "Robotics & Embodied AI",
-      "stars": 15132,
-      "forks": 2726,
+      "stars": 15135,
+      "forks": 2729,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [],
@@ -13127,7 +13202,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 526,
+      "rankOrder": 529,
       "full_name": "temporal-community/temporal-ai-agent",
       "name": "temporal-ai-agent",
       "owner": "temporal-community",
@@ -13146,7 +13221,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 527,
+      "rankOrder": 530,
       "full_name": "LMSystems-ai/Github-Agent",
       "name": "Github-Agent",
       "owner": "LMSystems-ai",
@@ -13165,7 +13240,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 528,
+      "rankOrder": 531,
       "full_name": "RayVentura/ShortGPT",
       "name": "ShortGPT",
       "owner": "RayVentura",
@@ -13173,7 +13248,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/RayVentura/ShortGPT",
       "description": "🚀🎬 ShortGPT - Experimental AI framework for youtube shorts / tiktok channel automation",
       "category": "AI Automation & Workflow Tools",
-      "stars": 8312,
+      "stars": 8317,
       "forks": 1217,
       "language": "Python",
       "license": "MIT",
@@ -13193,7 +13268,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://short-gpt-dcs.vercel.app"
     },
     {
-      "rankOrder": 529,
+      "rankOrder": 532,
       "full_name": "rkinas/triton-resources",
       "name": "triton-resources",
       "owner": "rkinas",
@@ -13215,7 +13290,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 530,
+      "rankOrder": 533,
       "full_name": "athina-ai/rag-cookbooks",
       "name": "rag-cookbooks",
       "owner": "athina-ai",
@@ -13223,8 +13298,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/athina-ai/rag-cookbooks",
       "description": "This repository contains various advanced techniques for Retrieval-Augmented Generation (RAG) systems.",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 2591,
-      "forks": 329,
+      "stars": 2592,
+      "forks": 328,
       "language": "Jupyter Notebook",
       "license": "MIT",
       "topics": [
@@ -13243,7 +13318,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 531,
+      "rankOrder": 534,
       "full_name": "searxng/searxng",
       "name": "searxng",
       "owner": "searxng",
@@ -13251,8 +13326,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/searxng/searxng",
       "description": "SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled.",
       "category": "Search & Indexing Tools",
-      "stars": 40996,
-      "forks": 3753,
+      "stars": 41024,
+      "forks": 3757,
       "language": "Python",
       "license": "AGPL-3.0",
       "topics": [
@@ -13271,7 +13346,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.searxng.org"
     },
     {
-      "rankOrder": 532,
+      "rankOrder": 535,
       "full_name": "deepseek-ai/ESFT",
       "name": "ESFT",
       "owner": "deepseek-ai",
@@ -13290,7 +13365,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 533,
+      "rankOrder": 536,
       "full_name": "ggml-org/llama.cpp",
       "name": "llama.cpp",
       "owner": "ggml-org",
@@ -13298,20 +13373,20 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ggml-org/llama.cpp",
       "description": "LLM inference in C/C++",
       "category": "Large Language Models (LLMs)",
-      "stars": 141362,
-      "forks": 28181,
+      "stars": 141462,
+      "forks": 28244,
       "language": "C++",
       "license": "MIT",
       "topics": [
         "ggml"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-01-29",
       "homepage": "https://llama.app"
     },
     {
-      "rankOrder": 534,
+      "rankOrder": 537,
       "full_name": "ml-explore/mlx-examples",
       "name": "mlx-examples",
       "owner": "ml-explore",
@@ -13319,7 +13394,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ml-explore/mlx-examples",
       "description": "Examples in the MLX framework",
       "category": "AI Frameworks & Toolkits",
-      "stars": 9119,
+      "stars": 9120,
       "forks": 1245,
       "language": "Python",
       "license": "MIT",
@@ -13332,7 +13407,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 535,
+      "rankOrder": 538,
       "full_name": "3b1b/manim",
       "name": "manim",
       "owner": "3b1b",
@@ -13340,8 +13415,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/3b1b/manim",
       "description": "Animation engine for explanatory math videos",
       "category": "AI Frameworks & Toolkits",
-      "stars": 98392,
-      "forks": 8090,
+      "stars": 98431,
+      "forks": 8094,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -13356,7 +13431,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 536,
+      "rankOrder": 539,
       "full_name": "3b1b/videos",
       "name": "videos",
       "owner": "3b1b",
@@ -13364,7 +13439,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/3b1b/videos",
       "description": "Code for the manim-generated scenes used in 3blue1brown videos",
       "category": "AI in Education & Courses",
-      "stars": 11664,
+      "stars": 11669,
       "forks": 2091,
       "language": "Python",
       "license": "NOASSERTION",
@@ -13375,7 +13450,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 537,
+      "rankOrder": 540,
       "full_name": "lightpanda-io/browser",
       "name": "browser",
       "owner": "lightpanda-io",
@@ -13383,7 +13458,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/lightpanda-io/browser",
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "category": "Web Scraping & Automation",
-      "stars": 44129,
+      "stars": 44149,
       "forks": 2280,
       "language": "Zig",
       "license": "AGPL-3.0",
@@ -13398,12 +13473,12 @@ window.AWESOME_REPOS_DATA = {
         "zig"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-01-27",
       "homepage": "https://lightpanda.io"
     },
     {
-      "rankOrder": 538,
+      "rankOrder": 541,
       "full_name": "teableio/teable",
       "name": "teable",
       "owner": "teableio",
@@ -13411,8 +13486,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/teableio/teable",
       "description": "✨ AI Spreadsheet for Business",
       "category": "Low-Code / No-Code AI Tools",
-      "stars": 22151,
-      "forks": 1379,
+      "stars": 22152,
+      "forks": 1377,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "topics": [
@@ -13431,7 +13506,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://teable.ai"
     },
     {
-      "rankOrder": 539,
+      "rankOrder": 542,
       "full_name": "reactive-resume/reactive-resume",
       "name": "reactive-resume",
       "owner": "reactive-resume",
@@ -13439,8 +13514,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/reactive-resume/reactive-resume",
       "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 47090,
-      "forks": 5088,
+      "stars": 47104,
+      "forks": 5092,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -13459,7 +13534,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://rxresu.me"
     },
     {
-      "rankOrder": 540,
+      "rankOrder": 543,
       "full_name": "hrithikkoduri/WebRover",
       "name": "WebRover",
       "owner": "hrithikkoduri",
@@ -13478,7 +13553,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 541,
+      "rankOrder": 544,
       "full_name": "e2b-dev/awesome-ai-agents",
       "name": "awesome-ai-agents",
       "owner": "e2b-dev",
@@ -13486,8 +13561,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/e2b-dev/awesome-ai-agents",
       "description": "A list of AI autonomous agents",
       "category": "Awesome Lists & Aggregators",
-      "stars": 31561,
-      "forks": 4308,
+      "stars": 31575,
+      "forks": 4316,
       "language": null,
       "license": "NOASSERTION",
       "topics": [
@@ -13506,7 +13581,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=awesome-ai-agents"
     },
     {
-      "rankOrder": 542,
+      "rankOrder": 545,
       "full_name": "twentyhq/twenty",
       "name": "twenty",
       "owner": "twentyhq",
@@ -13514,8 +13589,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/twentyhq/twenty",
       "description": "The open alternative to Salesforce, designed for AI.",
       "category": "Finance & Quantitative Tools",
-      "stars": 62982,
-      "forks": 10627,
+      "stars": 63011,
+      "forks": 10630,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "topics": [
@@ -13529,12 +13604,12 @@ window.AWESOME_REPOS_DATA = {
         "marketing"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-01-24",
       "homepage": "https://twenty.com"
     },
     {
-      "rankOrder": 543,
+      "rankOrder": 546,
       "full_name": "browser-use/browser-use",
       "name": "browser-use",
       "owner": "browser-use",
@@ -13542,8 +13617,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/browser-use/browser-use",
       "description": "Stealth browser infrastructure for AI agents.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 124734,
-      "forks": 14043,
+      "stars": 124782,
+      "forks": 14050,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -13562,7 +13637,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://browser-use.com"
     },
     {
-      "rankOrder": 544,
+      "rankOrder": 547,
       "full_name": "ItzCrazyKns/Vane",
       "name": "Vane",
       "owner": "ItzCrazyKns",
@@ -13570,7 +13645,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ItzCrazyKns/Vane",
       "description": "Vane is an AI-powered answering engine.",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 38734,
+      "stars": 38739,
       "forks": 4365,
       "language": "TypeScript",
       "license": "MIT",
@@ -13590,7 +13665,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 545,
+      "rankOrder": 548,
       "full_name": "karpathy/minGPT",
       "name": "minGPT",
       "owner": "karpathy",
@@ -13598,7 +13673,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/karpathy/minGPT",
       "description": "A minimal PyTorch re-implementation of the OpenAI GPT (Generative Pretrained Transformer) training",
       "category": "Large Language Models (LLMs)",
-      "stars": 25147,
+      "stars": 25150,
       "forks": 3340,
       "language": "Python",
       "license": "MIT",
@@ -13609,7 +13684,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 546,
+      "rankOrder": 549,
       "full_name": "open-mmlab/Amphion",
       "name": "Amphion",
       "owner": "open-mmlab",
@@ -13617,8 +13692,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/open-mmlab/Amphion",
       "description": "Amphion (/æmˈfaɪən/) is a toolkit for Audio, Music, and Speech Generation. Its purpose is to support reproducible research and help junior researchers and engineers get started in the field of audio, music, and speech generation research and development.",
       "category": "Speech & Audio (TTS, ASR, Music)",
-      "stars": 10368,
-      "forks": 861,
+      "stars": 10370,
+      "forks": 860,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -13637,7 +13712,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://openhlt.github.io/amphion/"
     },
     {
-      "rankOrder": 547,
+      "rankOrder": 550,
       "full_name": "benbusby/whoogle-search",
       "name": "whoogle-search",
       "owner": "benbusby",
@@ -13665,7 +13740,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://pypi.org/project/whoogle-search/"
     },
     {
-      "rankOrder": 548,
+      "rankOrder": 551,
       "full_name": "karakeep-app/karakeep",
       "name": "karakeep",
       "owner": "karakeep-app",
@@ -13673,7 +13748,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/karakeep-app/karakeep",
       "description": "A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 31626,
+      "stars": 31643,
       "forks": 1784,
       "language": "TypeScript",
       "license": "AGPL-3.0",
@@ -13692,7 +13767,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://karakeep.com"
     },
     {
-      "rankOrder": 549,
+      "rankOrder": 552,
       "full_name": "philschmid/mcp-openai-gemini-llama-example",
       "name": "mcp-openai-gemini-llama-example",
       "owner": "philschmid",
@@ -13711,7 +13786,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 550,
+      "rankOrder": 553,
       "full_name": "BerriAI/litellm",
       "name": "litellm",
       "owner": "BerriAI",
@@ -13719,8 +13794,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/BerriAI/litellm",
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "category": "LLMOps & Deployment",
-      "stars": 66449,
-      "forks": 14584,
+      "stars": 66487,
+      "forks": 14602,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -13734,12 +13809,12 @@ window.AWESOME_REPOS_DATA = {
         "llm"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-01-18",
       "homepage": "https://docs.litellm.ai/docs/"
     },
     {
-      "rankOrder": 551,
+      "rankOrder": 554,
       "full_name": "elebumm/RedditVideoMakerBot",
       "name": "RedditVideoMakerBot",
       "owner": "elebumm",
@@ -13747,18 +13822,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/elebumm/RedditVideoMakerBot",
       "description": "Create Reddit Videos with just✨ one command ✨",
       "category": "Generative AI",
-      "stars": 12574,
-      "forks": 2845,
+      "stars": 12575,
+      "forks": 2843,
       "language": "Python",
       "license": "GPL-3.0",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-01-18",
       "homepage": null
     },
     {
-      "rankOrder": 552,
+      "rankOrder": 555,
       "full_name": "NVlabs/Sana",
       "name": "Sana",
       "owner": "NVlabs",
@@ -13766,8 +13841,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/NVlabs/Sana",
       "description": "SANA & Sol: Efficient Generative Models and Full-Stack Training & Inference Engines for Image, Video, World Modeling and Robotics",
       "category": "Computer Vision & Image Generation",
-      "stars": 10103,
-      "forks": 844,
+      "stars": 10112,
+      "forks": 846,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -13781,12 +13856,12 @@ window.AWESOME_REPOS_DATA = {
         "sana"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2025-01-18",
       "homepage": "https://nvlabs.github.io/Sana/docs/"
     },
     {
-      "rankOrder": 553,
+      "rankOrder": 556,
       "full_name": "shushrutsharma/Data-Structures-and-Algorithms-Python",
       "name": "Data-Structures-and-Algorithms-Python",
       "owner": "shushrutsharma",
@@ -13814,7 +13889,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 554,
+      "rankOrder": 557,
       "full_name": "langchain-ai/social-media-agent",
       "name": "social-media-agent",
       "owner": "langchain-ai",
@@ -13822,7 +13897,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/langchain-ai/social-media-agent",
       "description": "📲 An agent for sourcing, curating, and scheduling social media posts with human-in-the-loop.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 3099,
+      "stars": 3100,
       "forks": 560,
       "language": "TypeScript",
       "license": "MIT",
@@ -13833,7 +13908,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 555,
+      "rankOrder": 558,
       "full_name": "NVIDIA/NeMo-Retriever",
       "name": "NeMo-Retriever",
       "owner": "NVIDIA",
@@ -13841,7 +13916,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/NVIDIA/NeMo-Retriever",
       "description": "NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction microservice. NeMo Retriever Library uses specialized NVIDIA NIM microservices to find, contextualize, and extract text, tables, charts and images that you can use in downstream generative applications.",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 3157,
+      "stars": 3175,
       "forks": 377,
       "language": "Python",
       "license": "Apache-2.0",
@@ -13852,7 +13927,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://nvidia.github.io/NeMo-Retriever/"
     },
     {
-      "rankOrder": 556,
+      "rankOrder": 559,
       "full_name": "srbhr/Resume-Matcher",
       "name": "Resume-Matcher",
       "owner": "srbhr",
@@ -13860,8 +13935,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/srbhr/Resume-Matcher",
       "description": "The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support.",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 29790,
-      "forks": 5192,
+      "stars": 29798,
+      "forks": 5191,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -13880,7 +13955,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://resumematcher.fyi/"
     },
     {
-      "rankOrder": 557,
+      "rankOrder": 560,
       "full_name": "yusing/godoxy",
       "name": "godoxy",
       "owner": "yusing",
@@ -13888,7 +13963,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/yusing/godoxy",
       "description": "High-performance reverse proxy and container orchestrator for self-hosters",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 4232,
+      "stars": 4234,
       "forks": 190,
       "language": "Go",
       "license": "NOASSERTION",
@@ -13908,7 +13983,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.godoxy.dev"
     },
     {
-      "rankOrder": 558,
+      "rankOrder": 561,
       "full_name": "runtipi/runtipi",
       "name": "runtipi",
       "owner": "runtipi",
@@ -13916,7 +13991,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/runtipi/runtipi",
       "description": "Runtipi is a homeserver for everyone! One command setup, one click installs for your favorites self-hosted apps. ✨",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 9794,
+      "stars": 9797,
       "forks": 378,
       "language": "TypeScript",
       "license": "GPL-3.0",
@@ -13926,12 +14001,12 @@ window.AWESOME_REPOS_DATA = {
         "self-hosted"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-01-13",
       "homepage": "https://www.runtipi.io/"
     },
     {
-      "rankOrder": 559,
+      "rankOrder": 562,
       "full_name": "BasedHardware/omi",
       "name": "omi",
       "owner": "BasedHardware",
@@ -13939,7 +14014,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/BasedHardware/omi",
       "description": "AI that sees your screen, listens to your conversations and tells you what to do",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 14294,
+      "stars": 14301,
       "forks": 2782,
       "language": "Python",
       "license": "MIT",
@@ -13954,12 +14029,12 @@ window.AWESOME_REPOS_DATA = {
         "necklace"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-01-10",
       "homepage": "https://omi.me"
     },
     {
-      "rankOrder": 560,
+      "rankOrder": 563,
       "full_name": "rkinas/cuda-learning",
       "name": "cuda-learning",
       "owner": "rkinas",
@@ -13978,7 +14053,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 561,
+      "rankOrder": 564,
       "full_name": "realworld-apps/realworld",
       "name": "realworld",
       "owner": "realworld-apps",
@@ -13986,7 +14061,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/realworld-apps/realworld",
       "description": "\"The mother of all demo apps\" — Exemplary fullstack Medium.com clone powered by React, Angular, Node, Django, and many more",
       "category": "System & Software Design",
-      "stars": 84466,
+      "stars": 84468,
       "forks": 7668,
       "language": "TypeScript",
       "license": "NOASSERTION",
@@ -13997,7 +14072,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.realworld.show"
     },
     {
-      "rankOrder": 562,
+      "rankOrder": 565,
       "full_name": "kyegomez/swarms",
       "name": "swarms",
       "owner": "kyegomez",
@@ -14005,7 +14080,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/kyegomez/swarms",
       "description": "The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 7507,
+      "stars": 7511,
       "forks": 1152,
       "language": "Python",
       "license": "Apache-2.0",
@@ -14020,12 +14095,12 @@ window.AWESOME_REPOS_DATA = {
         "gpt4all"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-01-05",
       "homepage": "https://docs.swarms.world"
     },
     {
-      "rankOrder": 563,
+      "rankOrder": 566,
       "full_name": "gitroomhq/postiz-app",
       "name": "postiz-app",
       "owner": "gitroomhq",
@@ -14033,8 +14108,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/gitroomhq/postiz-app",
       "description": "📨 The ultimate agentic social media scheduling tool 🤖",
       "category": "AI Automation & Workflow Tools",
-      "stars": 44876,
-      "forks": 8743,
+      "stars": 44941,
+      "forks": 8748,
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "topics": [
@@ -14048,12 +14123,12 @@ window.AWESOME_REPOS_DATA = {
         "oss"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-01-05",
       "homepage": "https://postiz.com"
     },
     {
-      "rankOrder": 564,
+      "rankOrder": 567,
       "full_name": "khoj-ai/khoj",
       "name": "khoj",
       "owner": "khoj-ai",
@@ -14061,7 +14136,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/khoj-ai/khoj",
       "description": "Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemini, deepseek, kimi)",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 38574,
+      "stars": 38584,
       "forks": 2613,
       "language": "Python",
       "license": "AGPL-3.0",
@@ -14081,7 +14156,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://khoj.dev"
     },
     {
-      "rankOrder": 565,
+      "rankOrder": 568,
       "full_name": "coollabsio/coolify",
       "name": "coolify",
       "owner": "coollabsio",
@@ -14089,8 +14164,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/coollabsio/coolify",
       "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 68860,
-      "forks": 6368,
+      "stars": 68885,
+      "forks": 6372,
       "language": "PHP",
       "license": "Apache-2.0",
       "topics": [
@@ -14104,12 +14179,12 @@ window.AWESOME_REPOS_DATA = {
         "mariadb"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2025-01-02",
       "homepage": "https://coolify.io"
     },
     {
-      "rankOrder": 566,
+      "rankOrder": 569,
       "full_name": "ericciarla/trendFinder",
       "name": "trendFinder",
       "owner": "ericciarla",
@@ -14117,8 +14192,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ericciarla/trendFinder",
       "description": "Stay on top of trending topics on social media and the web with AI",
       "category": "Search & Indexing Tools",
-      "stars": 4137,
-      "forks": 446,
+      "stars": 4138,
+      "forks": 445,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [],
@@ -14128,7 +14203,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 567,
+      "rankOrder": 570,
       "full_name": "mikeroyal/Self-Hosting-Guide",
       "name": "Self-Hosting-Guide",
       "owner": "mikeroyal",
@@ -14136,7 +14211,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/mikeroyal/Self-Hosting-Guide",
       "description": "Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 23929,
+      "stars": 23939,
       "forks": 1185,
       "language": "Dockerfile",
       "license": null,
@@ -14156,7 +14231,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 568,
+      "rankOrder": 571,
       "full_name": "Genesis-Embodied-AI/genesis-world",
       "name": "genesis-world",
       "owner": "Genesis-Embodied-AI",
@@ -14164,18 +14239,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Genesis-Embodied-AI/genesis-world",
       "description": "Simulation platform for general-purpose robotics & embodied AI learning.",
       "category": "Robotics & Embodied AI",
-      "stars": 30594,
-      "forks": 2996,
+      "stars": 30606,
+      "forks": 2993,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-29",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-12-27",
       "homepage": "https://genesis-world.readthedocs.io"
     },
     {
-      "rankOrder": 569,
+      "rankOrder": 572,
       "full_name": "imputnet/cobalt",
       "name": "cobalt",
       "owner": "imputnet",
@@ -14183,8 +14258,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/imputnet/cobalt",
       "description": "best way to save what you love",
       "category": "Web Scraping & Automation",
-      "stars": 48409,
-      "forks": 4383,
+      "stars": 48424,
+      "forks": 4387,
       "language": "Svelte",
       "license": "AGPL-3.0",
       "topics": [
@@ -14203,7 +14278,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://cobalt.tools"
     },
     {
-      "rankOrder": 570,
+      "rankOrder": 573,
       "full_name": "google-gemini/cookbook",
       "name": "cookbook",
       "owner": "google-gemini",
@@ -14211,8 +14286,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/google-gemini/cookbook",
       "description": "Examples and guides for using the Gemini API",
       "category": "AI in Education & Courses",
-      "stars": 18354,
-      "forks": 2891,
+      "stars": 18360,
+      "forks": 2892,
       "language": "Jupyter Notebook",
       "license": "Apache-2.0",
       "topics": [
@@ -14225,7 +14300,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://ai.google.dev/gemini-api/docs"
     },
     {
-      "rankOrder": 571,
+      "rankOrder": 574,
       "full_name": "deepseek-ai/DeepSeek-V3",
       "name": "DeepSeek-V3",
       "owner": "deepseek-ai",
@@ -14233,8 +14308,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/deepseek-ai/DeepSeek-V3",
       "description": "Official repository for DeepSeek-V3, a strong Mixture-of-Experts (MoE) large language model.",
       "category": "Large Language Models (LLMs)",
-      "stars": 105094,
-      "forks": 16741,
+      "stars": 105099,
+      "forks": 16744,
       "language": "Python",
       "license": "MIT",
       "topics": [],
@@ -14244,7 +14319,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 572,
+      "rankOrder": 575,
       "full_name": "antiwork/shortest",
       "name": "shortest",
       "owner": "antiwork",
@@ -14253,7 +14328,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "QA via natural language AI tests",
       "category": "AI Testing & Evaluation",
       "stars": 5715,
-      "forks": 341,
+      "forks": 340,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -14272,7 +14347,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://shortest.com"
     },
     {
-      "rankOrder": 573,
+      "rankOrder": 576,
       "full_name": "PublicAffairs/openai-gemini",
       "name": "openai-gemini",
       "owner": "PublicAffairs",
@@ -14281,7 +14356,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "✦ Gemini ➜ OpenAI API proxy. Serverless!",
       "category": "LLMOps & Deployment",
       "stars": 3688,
-      "forks": 5688,
+      "forks": 5686,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -14298,7 +14373,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://my-openai-gemini-demo.vercel.app/"
     },
     {
-      "rankOrder": 574,
+      "rankOrder": 577,
       "full_name": "abhishekkrthakur/chat-ext",
       "name": "chat-ext",
       "owner": "abhishekkrthakur",
@@ -14317,7 +14392,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 575,
+      "rankOrder": 578,
       "full_name": "SkalskiP/vlms-zero-to-hero",
       "name": "vlms-zero-to-hero",
       "owner": "SkalskiP",
@@ -14345,7 +14420,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.youtube.com/@SkalskiP"
     },
     {
-      "rankOrder": 576,
+      "rankOrder": 579,
       "full_name": "langchain-ai/robo-blogger",
       "name": "robo-blogger",
       "owner": "langchain-ai",
@@ -14364,7 +14439,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 577,
+      "rankOrder": 580,
       "full_name": "langgptai/awesome-claude-prompts",
       "name": "awesome-claude-prompts",
       "owner": "langgptai",
@@ -14372,7 +14447,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/langgptai/awesome-claude-prompts",
       "description": "This repo includes Claude prompt curation to use Claude better.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 5650,
+      "stars": 5651,
       "forks": 670,
       "language": null,
       "license": null,
@@ -14392,7 +14467,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 578,
+      "rankOrder": 581,
       "full_name": "kristianfreeman/aiwriter",
       "name": "aiwriter",
       "owner": "kristianfreeman",
@@ -14415,7 +14490,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 579,
+      "rankOrder": 582,
       "full_name": "remarkjs/react-markdown",
       "name": "react-markdown",
       "owner": "remarkjs",
@@ -14423,8 +14498,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/remarkjs/react-markdown",
       "description": "Markdown component for React",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 15961,
-      "forks": 920,
+      "stars": 15962,
+      "forks": 919,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -14440,7 +14515,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://remarkjs.github.io/react-markdown/"
     },
     {
-      "rankOrder": 580,
+      "rankOrder": 583,
       "full_name": "microsoft/markitdown",
       "name": "markitdown",
       "owner": "microsoft",
@@ -14448,8 +14523,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/markitdown",
       "description": "Python tool for converting files and office documents to Markdown.",
       "category": "Model Context Protocol (MCP)",
-      "stars": 205667,
-      "forks": 15869,
+      "stars": 205864,
+      "forks": 15898,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -14467,7 +14542,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 581,
+      "rankOrder": 584,
       "full_name": "virattt/ai-hedge-fund",
       "name": "ai-hedge-fund",
       "owner": "virattt",
@@ -14475,7 +14550,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/virattt/ai-hedge-fund",
       "description": "An AI Hedge Fund Team",
       "category": "Finance & Quantitative Tools",
-      "stars": 65351,
+      "stars": 65363,
       "forks": 11456,
       "language": "Python",
       "license": "MIT",
@@ -14486,7 +14561,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 582,
+      "rankOrder": 585,
       "full_name": "gotohuman/gotohuman-langgraph-lead-example",
       "name": "gotohuman-langgraph-lead-example",
       "owner": "gotohuman",
@@ -14505,7 +14580,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 583,
+      "rankOrder": 586,
       "full_name": "test-zeus-ai/testzeus-hercules",
       "name": "testzeus-hercules",
       "owner": "test-zeus-ai",
@@ -14513,8 +14588,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/test-zeus-ai/testzeus-hercules",
       "description": "Hercules is the world’s first open-source testing agent, enabling UI, API, Security, Accessibility, and Visual validations – all without code or maintenance. Automate testing effortlessly and let Hercules handle the heavy lifting! ⚡",
       "category": "AI Automation & Workflow Tools",
-      "stars": 1301,
-      "forks": 230,
+      "stars": 1302,
+      "forks": 229,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -14528,12 +14603,12 @@ window.AWESOME_REPOS_DATA = {
         "end-to-end-testing"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-12-13",
       "homepage": "https://testzeus.com/hercules"
     },
     {
-      "rankOrder": 584,
+      "rankOrder": 587,
       "full_name": "katanaml/sparrow",
       "name": "sparrow",
       "owner": "katanaml",
@@ -14541,7 +14616,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/katanaml/sparrow",
       "description": "Structured data extraction, instruction calling and agentic workflows with ML, LLM and Vision LLM",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 5235,
+      "stars": 5236,
       "forks": 515,
       "language": "Python",
       "license": "GPL-3.0",
@@ -14560,7 +14635,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://sparrow.katanaml.io"
     },
     {
-      "rankOrder": 585,
+      "rankOrder": 588,
       "full_name": "Shubhamsaboo/awesome-llm-apps",
       "name": "awesome-llm-apps",
       "owner": "Shubhamsaboo",
@@ -14568,8 +14643,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 150113,
-      "forks": 22203,
+      "stars": 150189,
+      "forks": 22222,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -14584,7 +14659,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://x.com/Saboo_Shubham_"
     },
     {
-      "rankOrder": 586,
+      "rankOrder": 589,
       "full_name": "poloclub/transformer-explainer",
       "name": "transformer-explainer",
       "owner": "poloclub",
@@ -14592,8 +14667,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/poloclub/transformer-explainer",
       "description": "Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 9341,
-      "forks": 1112,
+      "stars": 9346,
+      "forks": 1111,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -14610,7 +14685,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://poloclub.github.io/transformer-explainer/"
     },
     {
-      "rankOrder": 587,
+      "rankOrder": 590,
       "full_name": "souzatharsis/podcastfy",
       "name": "podcastfy",
       "owner": "souzatharsis",
@@ -14618,8 +14693,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/souzatharsis/podcastfy",
       "description": "An Open Source Python alternative to NotebookLM's podcast feature: Transforming Multimodal Content into Captivating Multilingual Audio Conversations with GenAI",
       "category": "Generative AI",
-      "stars": 6913,
-      "forks": 805,
+      "stars": 6915,
+      "forks": 804,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -14636,7 +14711,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.podcastfy.ai"
     },
     {
-      "rankOrder": 588,
+      "rankOrder": 591,
       "full_name": "Clevrr-AI/Clevrr-Computer",
       "name": "Clevrr-Computer",
       "owner": "Clevrr-AI",
@@ -14655,7 +14730,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 589,
+      "rankOrder": 592,
       "full_name": "Arize-ai/phoenix",
       "name": "phoenix",
       "owner": "Arize-ai",
@@ -14663,8 +14738,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Arize-ai/phoenix",
       "description": "AI Observability & Evaluation",
       "category": "LLMOps & Deployment",
-      "stars": 12899,
-      "forks": 1469,
+      "stars": 12900,
+      "forks": 1470,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -14683,7 +14758,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://arize.com/docs/phoenix"
     },
     {
-      "rankOrder": 590,
+      "rankOrder": 593,
       "full_name": "Anil-matcha/AI-Youtube-Shorts-Generator",
       "name": "AI-Youtube-Shorts-Generator",
       "owner": "Anil-matcha",
@@ -14691,8 +14766,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator",
       "description": "Open-source alternative to Opus Clip, Vidyo.ai, Klap & SubMagic. Turn long-form YouTube videos into viral 9:16 shorts using LLM highlight detection, Whisper transcription, and auto vertical cropping — free, no watermarks, no per-clip credits.",
       "category": "Speech & Audio (TTS, ASR, Music)",
-      "stars": 6914,
-      "forks": 1295,
+      "stars": 6921,
+      "forks": 1297,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -14711,7 +14786,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.vadoo.tv/ai-youtube-shorts-generator"
     },
     {
-      "rankOrder": 591,
+      "rankOrder": 594,
       "full_name": "aws-samples/multilingual-content-processing-with-amazon-bedrock",
       "name": "multilingual-content-processing-with-amazon-bedrock",
       "owner": "aws-samples",
@@ -14730,7 +14805,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 592,
+      "rankOrder": 595,
       "full_name": "anthropics/prompt-eng-interactive-tutorial",
       "name": "prompt-eng-interactive-tutorial",
       "owner": "anthropics",
@@ -14738,7 +14813,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "category": "Prompt Engineering",
-      "stars": 41069,
+      "stars": 41068,
       "forks": 4622,
       "language": "Jupyter Notebook",
       "license": null,
@@ -14749,7 +14824,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 593,
+      "rankOrder": 596,
       "full_name": "huggingface/smol-course",
       "name": "smol-course",
       "owner": "huggingface",
@@ -14757,7 +14832,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/huggingface/smol-course",
       "description": "A course on aligning smol models.",
       "category": "AI in Education & Courses",
-      "stars": 6853,
+      "stars": 6857,
       "forks": 2287,
       "language": "Jupyter Notebook",
       "license": "Apache-2.0",
@@ -14768,7 +14843,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 594,
+      "rankOrder": 597,
       "full_name": "The-Vibe-Company/megaparse",
       "name": "megaparse",
       "owner": "The-Vibe-Company",
@@ -14776,7 +14851,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/The-Vibe-Company/megaparse",
       "description": "File Parser optimised for LLM Ingestion with no loss 🧠 Parse PDFs, Docx, PPTx in a format that is ideal for LLMs.",
       "category": "Large Language Models (LLMs)",
-      "stars": 7401,
+      "stars": 7402,
       "forks": 415,
       "language": "Python",
       "license": "Apache-2.0",
@@ -14793,7 +14868,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://megaparse.com"
     },
     {
-      "rankOrder": 595,
+      "rankOrder": 598,
       "full_name": "steel-dev/steel-browser",
       "name": "steel-browser",
       "owner": "steel-dev",
@@ -14801,8 +14876,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/steel-dev/steel-browser",
       "description": "🔥 Open Source Browser API for AI Agents & Apps. Steel Browser is a batteries-included browser sandbox that lets you automate the web without worrying about infrastructure.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 8170,
-      "forks": 1047,
+      "stars": 8172,
+      "forks": 1046,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -14821,7 +14896,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://steel.dev"
     },
     {
-      "rankOrder": 596,
+      "rankOrder": 599,
       "full_name": "2FastLabs/agent-squad",
       "name": "agent-squad",
       "owner": "2FastLabs",
@@ -14829,7 +14904,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/2FastLabs/agent-squad",
       "description": "Flexible and powerful framework for managing multiple AI agents and handling complex conversations",
       "category": "Conversational AI & Chatbots",
-      "stars": 7826,
+      "stars": 7825,
       "forks": 751,
       "language": "Python",
       "license": "Apache-2.0",
@@ -14849,7 +14924,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://2fastlabs.github.io/agent-squad/"
     },
     {
-      "rankOrder": 597,
+      "rankOrder": 600,
       "full_name": "langchain-ai/agent-protocol",
       "name": "agent-protocol",
       "owner": "langchain-ai",
@@ -14868,7 +14943,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://langchain-ai.github.io/agent-protocol/api.html"
     },
     {
-      "rankOrder": 598,
+      "rankOrder": 601,
       "full_name": "eriklindernoren/ML-From-Scratch",
       "name": "ML-From-Scratch",
       "owner": "eriklindernoren",
@@ -14876,7 +14951,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/eriklindernoren/ML-From-Scratch",
       "description": "Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning.",
       "category": "Machine Learning (Traditional)",
-      "stars": 33573,
+      "stars": 33576,
       "forks": 5548,
       "language": "Python",
       "license": "MIT",
@@ -14895,7 +14970,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 599,
+      "rankOrder": 602,
       "full_name": "microsoft/TinyTroupe",
       "name": "TinyTroupe",
       "owner": "microsoft",
@@ -14903,8 +14978,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/TinyTroupe",
       "description": "LLM-powered multiagent persona simulation for imagination enhancement and business insights.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 7804,
-      "forks": 700,
+      "stars": 7805,
+      "forks": 699,
       "language": "Jupyter Notebook",
       "license": "MIT",
       "topics": [],
@@ -14914,7 +14989,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 600,
+      "rankOrder": 603,
       "full_name": "ai-collection/ai-collection",
       "name": "ai-collection",
       "owner": "ai-collection",
@@ -14922,7 +14997,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ai-collection/ai-collection",
       "description": "The Generative AI Landscape - A Collection of Awesome Generative AI Applications",
       "category": "Awesome Lists & Aggregators",
-      "stars": 9332,
+      "stars": 9334,
       "forks": 1062,
       "language": null,
       "license": "MIT",
@@ -14937,12 +15012,12 @@ window.AWESOME_REPOS_DATA = {
         "generative-art"
       ],
       "archived": false,
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-31",
       "starred_at": "2024-11-18",
       "homepage": "https://www.thataicollection.com/"
     },
     {
-      "rankOrder": 601,
+      "rankOrder": 604,
       "full_name": "vercel/next-forge",
       "name": "next-forge",
       "owner": "vercel",
@@ -14950,8 +15025,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/vercel/next-forge",
       "description": "Production-grade Turborepo template for Next.js apps.",
       "category": "Productivity & Developer Tools",
-      "stars": 7831,
-      "forks": 749,
+      "stars": 7832,
+      "forks": 748,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -14970,7 +15045,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.next-forge.com/"
     },
     {
-      "rankOrder": 602,
+      "rankOrder": 605,
       "full_name": "itsdecodingai/llm-twin-course",
       "name": "llm-twin-course",
       "owner": "itsdecodingai",
@@ -14998,7 +15073,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 603,
+      "rankOrder": 606,
       "full_name": "e2b-dev/E2B",
       "name": "E2B",
       "owner": "e2b-dev",
@@ -15006,8 +15081,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/e2b-dev/E2B",
       "description": "Open-source, secure environment with real-world tools for enterprise-grade agents.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 15440,
-      "forks": 1257,
+      "stars": 15452,
+      "forks": 1260,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -15026,7 +15101,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=e2b"
     },
     {
-      "rankOrder": 604,
+      "rankOrder": 607,
       "full_name": "PacktPublishing/LLM-Engineers-Handbook",
       "name": "LLM-Engineers-Handbook",
       "owner": "PacktPublishing",
@@ -15034,8 +15109,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/PacktPublishing/LLM-Engineers-Handbook",
       "description": "The LLM's practical guide: From the fundamentals to deploying advanced LLM and RAG apps to AWS using LLMOps best practices",
       "category": "LLMOps & Deployment",
-      "stars": 5497,
-      "forks": 1359,
+      "stars": 5499,
+      "forks": 1360,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -15054,7 +15129,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.amazon.com/LLM-Engineers-Handbook-engineering-production/dp/1836200072/"
     },
     {
-      "rankOrder": 605,
+      "rankOrder": 608,
       "full_name": "profiq/ai-powered-qa",
       "name": "ai-powered-qa",
       "owner": "profiq",
@@ -15077,7 +15152,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 606,
+      "rankOrder": 609,
       "full_name": "JohannesKaufmann/html-to-markdown",
       "name": "html-to-markdown",
       "owner": "JohannesKaufmann",
@@ -15104,7 +15179,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://html-to-markdown.com"
     },
     {
-      "rankOrder": 607,
+      "rankOrder": 610,
       "full_name": "docling-project/docling",
       "name": "docling",
       "owner": "docling-project",
@@ -15112,8 +15187,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/docling-project/docling",
       "description": "Get your documents ready for gen AI",
       "category": "Data Engineering & Pipelines",
-      "stars": 72614,
-      "forks": 5863,
+      "stars": 72675,
+      "forks": 5891,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -15127,12 +15202,12 @@ window.AWESOME_REPOS_DATA = {
         "markdown"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2024-11-11",
       "homepage": "https://docling-project.github.io/docling"
     },
     {
-      "rankOrder": 608,
+      "rankOrder": 611,
       "full_name": "DaveBben/esp32-llm",
       "name": "esp32-llm",
       "owner": "DaveBben",
@@ -15151,7 +15226,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.youtube.com/watch?v=E6E_KrfyWFQ"
     },
     {
-      "rankOrder": 609,
+      "rankOrder": 612,
       "full_name": "aws-samples/langgraph-agents-with-amazon-bedrock",
       "name": "langgraph-agents-with-amazon-bedrock",
       "owner": "aws-samples",
@@ -15170,7 +15245,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 610,
+      "rankOrder": 613,
       "full_name": "langchain-ai/open-canvas",
       "name": "open-canvas",
       "owner": "langchain-ai",
@@ -15179,7 +15254,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "📃 A better UX for chat, writing content, and coding with LLMs.",
       "category": "AI UX/UI Design & Interaction",
       "stars": 5474,
-      "forks": 877,
+      "forks": 876,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [],
@@ -15189,7 +15264,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://opencanvas.langchain.com/"
     },
     {
-      "rankOrder": 611,
+      "rankOrder": 614,
       "full_name": "varungodbole/prompt-tuning-playbook",
       "name": "prompt-tuning-playbook",
       "owner": "varungodbole",
@@ -15208,7 +15283,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 612,
+      "rankOrder": 615,
       "full_name": "janarosmonaliev/github-globe",
       "name": "github-globe",
       "owner": "janarosmonaliev",
@@ -15233,7 +15308,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://janarosmonaliev.github.io/github-globe/"
     },
     {
-      "rankOrder": 613,
+      "rankOrder": 616,
       "full_name": "karpathy/LLM101n",
       "name": "LLM101n",
       "owner": "karpathy",
@@ -15242,7 +15317,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "LLM101n: Let's build a Storyteller",
       "category": "AI in Education & Courses",
       "stars": 37490,
-      "forks": 2082,
+      "forks": 2083,
       "language": null,
       "license": null,
       "topics": [],
@@ -15252,7 +15327,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 614,
+      "rankOrder": 617,
       "full_name": "mozilla-ai/llamafile",
       "name": "llamafile",
       "owner": "mozilla-ai",
@@ -15260,8 +15335,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/mozilla-ai/llamafile",
       "description": "Distribute and run LLMs with a single file.",
       "category": "Speech & Audio (TTS, ASR, Music)",
-      "stars": 27022,
-      "forks": 1694,
+      "stars": 27036,
+      "forks": 1697,
       "language": "C++",
       "license": "NOASSERTION",
       "topics": [
@@ -15280,7 +15355,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.mozilla.ai/llamafile"
     },
     {
-      "rankOrder": 615,
+      "rankOrder": 618,
       "full_name": "vllm-project/vllm",
       "name": "vllm",
       "owner": "vllm-project",
@@ -15288,8 +15363,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/vllm-project/vllm",
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "category": "LLMOps & Deployment",
-      "stars": 99933,
-      "forks": 27077,
+      "stars": 99976,
+      "forks": 27114,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -15303,12 +15378,12 @@ window.AWESOME_REPOS_DATA = {
         "inference"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-11-08",
       "homepage": "https://vllm.ai"
     },
     {
-      "rankOrder": 616,
+      "rankOrder": 619,
       "full_name": "evilsocket/cake",
       "name": "cake",
       "owner": "evilsocket",
@@ -15327,7 +15402,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 617,
+      "rankOrder": 620,
       "full_name": "InftyAI/Awesome-LLMOps",
       "name": "Awesome-LLMOps",
       "owner": "InftyAI",
@@ -15336,7 +15411,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "🎉 An awesome & curated list of best LLMOps tools.",
       "category": "Awesome Lists & Aggregators",
       "stars": 278,
-      "forks": 244,
+      "forks": 246,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -15348,12 +15423,12 @@ window.AWESOME_REPOS_DATA = {
         "llmops"
       ],
       "archived": false,
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-31",
       "starred_at": "2024-11-08",
       "homepage": "https://awesome-llmops.inftyai.com"
     },
     {
-      "rankOrder": 618,
+      "rankOrder": 621,
       "full_name": "Not-Diamond/awesome-ai-model-routing",
       "name": "awesome-ai-model-routing",
       "owner": "Not-Diamond",
@@ -15372,7 +15447,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 619,
+      "rankOrder": 622,
       "full_name": "lm-sys/RouteLLM",
       "name": "RouteLLM",
       "owner": "lm-sys",
@@ -15380,8 +15455,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/lm-sys/RouteLLM",
       "description": "A framework for serving and evaluating LLM routers - save LLM costs without compromising quality",
       "category": "LLMOps & Deployment",
-      "stars": 5814,
-      "forks": 471,
+      "stars": 5816,
+      "forks": 472,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [],
@@ -15391,7 +15466,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 620,
+      "rankOrder": 623,
       "full_name": "nornagon/twitter-bookmark-archiver",
       "name": "twitter-bookmark-archiver",
       "owner": "nornagon",
@@ -15410,7 +15485,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 621,
+      "rankOrder": 624,
       "full_name": "mikf/gallery-dl",
       "name": "gallery-dl",
       "owner": "mikf",
@@ -15418,8 +15493,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/mikf/gallery-dl",
       "description": "Command-line program to download image galleries and collections from several image hosting sites",
       "category": "Web Scraping & Automation",
-      "stars": 21060,
-      "forks": 1560,
+      "stars": 21073,
+      "forks": 1564,
       "language": "Python",
       "license": "GPL-2.0",
       "topics": [
@@ -15438,7 +15513,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://discord.gg/rSzQwRvGnE"
     },
     {
-      "rankOrder": 622,
+      "rankOrder": 625,
       "full_name": "huggingface/smollm",
       "name": "smollm",
       "owner": "huggingface",
@@ -15457,7 +15532,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://huggingface.co/HuggingFaceTB"
     },
     {
-      "rankOrder": 623,
+      "rankOrder": 626,
       "full_name": "lukasmasuch/best-of-ml-python",
       "name": "best-of-ml-python",
       "owner": "lukasmasuch",
@@ -15465,7 +15540,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/lukasmasuch/best-of-ml-python",
       "description": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 23895,
+      "stars": 23894,
       "forks": 3151,
       "language": null,
       "license": "CC-BY-SA-4.0",
@@ -15480,12 +15555,12 @@ window.AWESOME_REPOS_DATA = {
         "gpt"
       ],
       "archived": false,
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-31",
       "starred_at": "2024-11-05",
       "homepage": "https://ml-python.best-of.org"
     },
     {
-      "rankOrder": 624,
+      "rankOrder": 627,
       "full_name": "danielmiessler/Fabric",
       "name": "Fabric",
       "owner": "danielmiessler",
@@ -15493,8 +15568,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/danielmiessler/Fabric",
       "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 45048,
-      "forks": 4477,
+      "stars": 45052,
+      "forks": 4479,
       "language": "Go",
       "license": "MIT",
       "topics": [
@@ -15510,7 +15585,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://danielmiessler.com/p/fabric-origin-story"
     },
     {
-      "rankOrder": 625,
+      "rankOrder": 628,
       "full_name": "immich-app/immich",
       "name": "immich",
       "owner": "immich-app",
@@ -15518,8 +15593,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/immich-app/immich",
       "description": "High performance self-hosted photo and video management solution.",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 124890,
-      "forks": 8151,
+      "stars": 124972,
+      "forks": 8170,
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "topics": [
@@ -15533,12 +15608,12 @@ window.AWESOME_REPOS_DATA = {
         "nodejs"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-11-03",
       "homepage": "https://immich.app"
     },
     {
-      "rankOrder": 626,
+      "rankOrder": 629,
       "full_name": "agno-agi/agno",
       "name": "agno",
       "owner": "agno-agi",
@@ -15546,8 +15621,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/agno-agi/agno",
       "description": "The proactive agent platform",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 43660,
-      "forks": 6514,
+      "stars": 43671,
+      "forks": 6518,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -15563,7 +15638,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.agno.com"
     },
     {
-      "rankOrder": 627,
+      "rankOrder": 630,
       "full_name": "Skyvern-AI/skyvern",
       "name": "skyvern",
       "owner": "Skyvern-AI",
@@ -15571,8 +15646,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Skyvern-AI/skyvern",
       "description": "Automate browser based workflows with AI",
       "category": "AI Automation & Workflow Tools",
-      "stars": 23790,
-      "forks": 2302,
+      "stars": 23798,
+      "forks": 2298,
       "language": "Python",
       "license": "AGPL-3.0",
       "topics": [
@@ -15586,12 +15661,12 @@ window.AWESOME_REPOS_DATA = {
         "llm"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-11-03",
       "homepage": "https://www.skyvern.com"
     },
     {
-      "rankOrder": 628,
+      "rankOrder": 631,
       "full_name": "anthropics/courses",
       "name": "courses",
       "owner": "anthropics",
@@ -15599,8 +15674,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/anthropics/courses",
       "description": "Anthropic's educational courses",
       "category": "AI in Education & Courses",
-      "stars": 23936,
-      "forks": 2838,
+      "stars": 23935,
+      "forks": 2837,
       "language": "Jupyter Notebook",
       "license": "NOASSERTION",
       "topics": [],
@@ -15610,7 +15685,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 629,
+      "rankOrder": 632,
       "full_name": "timescale/pgai",
       "name": "pgai",
       "owner": "timescale",
@@ -15634,7 +15709,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 630,
+      "rankOrder": 633,
       "full_name": "agungTuanany/docker-kubernetes",
       "name": "docker-kubernetes",
       "owner": "agungTuanany",
@@ -15659,7 +15734,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 631,
+      "rankOrder": 634,
       "full_name": "SqueezeAILab/TinyAgent",
       "name": "TinyAgent",
       "owner": "SqueezeAILab",
@@ -15678,7 +15753,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://arxiv.org/abs/2409.00608"
     },
     {
-      "rankOrder": 632,
+      "rankOrder": 635,
       "full_name": "open-webui/open-webui",
       "name": "open-webui",
       "owner": "open-webui",
@@ -15686,8 +15761,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "category": "Conversational AI & Chatbots",
-      "stars": 162560,
-      "forks": 23537,
+      "stars": 162630,
+      "forks": 23548,
       "language": "Svelte",
       "license": "NOASSERTION",
       "topics": [
@@ -15701,12 +15776,12 @@ window.AWESOME_REPOS_DATA = {
         "ollama-webui"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-11-03",
       "homepage": "https://openwebui.com"
     },
     {
-      "rankOrder": 633,
+      "rankOrder": 636,
       "full_name": "open-webui/pipelines",
       "name": "pipelines",
       "owner": "open-webui",
@@ -15715,7 +15790,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Pipelines: Versatile, UI-Agnostic OpenAI-Compatible Plugin Framework",
       "category": "Conversational AI & Chatbots",
       "stars": 2440,
-      "forks": 670,
+      "forks": 669,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -15727,7 +15802,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 634,
+      "rankOrder": 637,
       "full_name": "dgtlmoon/changedetection.io",
       "name": "changedetection.io",
       "owner": "dgtlmoon",
@@ -15735,8 +15810,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/dgtlmoon/changedetection.io",
       "description": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!",
       "category": "Web Scraping & Automation",
-      "stars": 36781,
-      "forks": 2387,
+      "stars": 36796,
+      "forks": 2390,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -15750,12 +15825,12 @@ window.AWESOME_REPOS_DATA = {
         "rss"
       ],
       "archived": false,
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-11-01",
       "homepage": "https://changedetection.io"
     },
     {
-      "rankOrder": 635,
+      "rankOrder": 638,
       "full_name": "kestra-io/kestra",
       "name": "kestra",
       "owner": "kestra-io",
@@ -15763,8 +15838,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/kestra-io/kestra",
       "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
       "category": "AI Automation & Workflow Tools",
-      "stars": 30632,
-      "forks": 3553,
+      "stars": 30636,
+      "forks": 3557,
       "language": "Java",
       "license": "Apache-2.0",
       "topics": [
@@ -15778,12 +15853,12 @@ window.AWESOME_REPOS_DATA = {
         "etl"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-11-01",
       "homepage": "https://go.kestra.io/home"
     },
     {
-      "rankOrder": 636,
+      "rankOrder": 639,
       "full_name": "browserbase/stagehand",
       "name": "stagehand",
       "owner": "browserbase",
@@ -15791,8 +15866,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/browserbase/stagehand",
       "description": "The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 26453,
-      "forks": 1917,
+      "stars": 26459,
+      "forks": 1918,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -15811,7 +15886,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://stagehand.dev"
     },
     {
-      "rankOrder": 637,
+      "rankOrder": 640,
       "full_name": "arunpshankar/LLM-Text-to-SQL-Architectures",
       "name": "LLM-Text-to-SQL-Architectures",
       "owner": "arunpshankar",
@@ -15830,7 +15905,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 638,
+      "rankOrder": 641,
       "full_name": "NirDiamant/GenAI_Agents",
       "name": "GenAI_Agents",
       "owner": "NirDiamant",
@@ -15838,8 +15913,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/NirDiamant/GenAI_Agents",
       "description": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 25448,
-      "forks": 4240,
+      "stars": 25459,
+      "forks": 4242,
       "language": "Jupyter Notebook",
       "license": "NOASSERTION",
       "topics": [
@@ -15858,7 +15933,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://diamant-ai.com"
     },
     {
-      "rankOrder": 639,
+      "rankOrder": 642,
       "full_name": "containers/ai-lab-recipes",
       "name": "ai-lab-recipes",
       "owner": "containers",
@@ -15877,7 +15952,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 640,
+      "rankOrder": 643,
       "full_name": "peremartra/Large-Language-Model-Notebooks-Course",
       "name": "Large-Language-Model-Notebooks-Course",
       "owner": "peremartra",
@@ -15905,7 +15980,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://medium.com/@peremartra/list/large-language-models-practical-course-66b4ce5943ce"
     },
     {
-      "rankOrder": 641,
+      "rankOrder": 644,
       "full_name": "lyogavin/airllm",
       "name": "airllm",
       "owner": "lyogavin",
@@ -15913,8 +15988,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/lyogavin/airllm",
       "description": "AirLLM 2.8T LLM inference with single 4GB GPU",
       "category": "Large Language Models (LLMs)",
-      "stars": 44733,
-      "forks": 4640,
+      "stars": 44749,
+      "forks": 4639,
       "language": "Jupyter Notebook",
       "license": "Apache-2.0",
       "topics": [
@@ -15928,12 +16003,12 @@ window.AWESOME_REPOS_DATA = {
         "llm"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2024-10-24",
       "homepage": null
     },
     {
-      "rankOrder": 642,
+      "rankOrder": 645,
       "full_name": "microsoft/BitNet",
       "name": "BitNet",
       "owner": "microsoft",
@@ -15941,8 +16016,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/BitNet",
       "description": "Official inference framework for 1-bit LLMs",
       "category": "Large Language Models (LLMs)",
-      "stars": 43208,
-      "forks": 4104,
+      "stars": 43245,
+      "forks": 4109,
       "language": "C++",
       "license": "MIT",
       "topics": [],
@@ -15952,7 +16027,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 643,
+      "rankOrder": 646,
       "full_name": "huggingface/huggingface-llama-recipes",
       "name": "huggingface-llama-recipes",
       "owner": "huggingface",
@@ -15971,7 +16046,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 644,
+      "rankOrder": 647,
       "full_name": "steven2358/awesome-generative-ai",
       "name": "awesome-generative-ai",
       "owner": "steven2358",
@@ -15979,8 +16054,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/steven2358/awesome-generative-ai",
       "description": "A curated list of modern Generative Artificial Intelligence projects and services",
       "category": "Awesome Lists & Aggregators",
-      "stars": 12938,
-      "forks": 2944,
+      "stars": 12941,
+      "forks": 2946,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -15994,12 +16069,12 @@ window.AWESOME_REPOS_DATA = {
         "llm"
       ],
       "archived": false,
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-31",
       "starred_at": "2024-10-13",
       "homepage": null
     },
     {
-      "rankOrder": 645,
+      "rankOrder": 648,
       "full_name": "openai/swarm",
       "name": "swarm",
       "owner": "openai",
@@ -16007,8 +16082,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/openai/swarm",
       "description": "Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 22410,
-      "forks": 2378,
+      "stars": 22411,
+      "forks": 2376,
       "language": "Python",
       "license": "MIT",
       "topics": [],
@@ -16018,7 +16093,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 646,
+      "rankOrder": 649,
       "full_name": "faridrashidi/kaggle-solutions",
       "name": "kaggle-solutions",
       "owner": "faridrashidi",
@@ -16026,8 +16101,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/faridrashidi/kaggle-solutions",
       "description": "🏅 Collection of Kaggle Solutions and Ideas 🏅",
       "category": "Machine Learning (Traditional)",
-      "stars": 6590,
-      "forks": 2337,
+      "stars": 6591,
+      "forks": 2336,
       "language": "Astro",
       "license": "MIT",
       "topics": [
@@ -16046,7 +16121,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://kaggle.farid.one"
     },
     {
-      "rankOrder": 647,
+      "rankOrder": 650,
       "full_name": "ManimCommunity/manim",
       "name": "manim",
       "owner": "ManimCommunity",
@@ -16054,8 +16129,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ManimCommunity/manim",
       "description": "A community-maintained Python framework for creating mathematical animations.",
       "category": "Generative AI",
-      "stars": 45234,
-      "forks": 3790,
+      "stars": 45283,
+      "forks": 3801,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -16066,12 +16141,12 @@ window.AWESOME_REPOS_DATA = {
         "python"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-10-13",
       "homepage": "https://www.manim.community"
     },
     {
-      "rankOrder": 648,
+      "rankOrder": 651,
       "full_name": "ml-jku/EVA",
       "name": "EVA",
       "owner": "ml-jku",
@@ -16090,7 +16165,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 649,
+      "rankOrder": 652,
       "full_name": "n8n-io/self-hosted-ai-starter-kit",
       "name": "self-hosted-ai-starter-kit",
       "owner": "n8n-io",
@@ -16098,7 +16173,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/n8n-io/self-hosted-ai-starter-kit",
       "description": "The Self-hosted AI Starter Kit is an open-source template that quickly sets up a local AI environment. Curated by n8n, it provides essential tools for creating secure, self-hosted AI workflows.",
       "category": "Low-Code / No-Code AI Tools",
-      "stars": 15465,
+      "stars": 15469,
       "forks": 3817,
       "language": null,
       "license": "Apache-2.0",
@@ -16115,7 +16190,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://n8n.io"
     },
     {
-      "rankOrder": 650,
+      "rankOrder": 653,
       "full_name": "verazuo/jailbreak_llms",
       "name": "jailbreak_llms",
       "owner": "verazuo",
@@ -16123,7 +16198,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/verazuo/jailbreak_llms",
       "description": "[CCS'24] A dataset consists of 15,140 ChatGPT prompts from Reddit, Discord, websites, and open-source datasets (including 1,405 jailbreak prompts).",
       "category": "AI Testing & Evaluation",
-      "stars": 3966,
+      "stars": 3968,
       "forks": 359,
       "language": "Jupyter Notebook",
       "license": "MIT",
@@ -16142,7 +16217,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://jailbreak-llms.xinyueshen.me/"
     },
     {
-      "rankOrder": 651,
+      "rankOrder": 654,
       "full_name": "screenpipe/screenpipe",
       "name": "screenpipe",
       "owner": "screenpipe",
@@ -16150,7 +16225,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/screenpipe/screenpipe",
       "description": "YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.",
       "category": "Speech & Audio (TTS, ASR, Music)",
-      "stars": 22917,
+      "stars": 22931,
       "forks": 2359,
       "language": "Rust",
       "license": "NOASSERTION",
@@ -16170,7 +16245,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://screenpipe.com"
     },
     {
-      "rankOrder": 652,
+      "rankOrder": 655,
       "full_name": "exo-explore/exo",
       "name": "exo",
       "owner": "exo-explore",
@@ -16178,8 +16253,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/exo-explore/exo",
       "description": "Run frontier AI locally.",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 49017,
-      "forks": 3687,
+      "stars": 49027,
+      "forks": 3686,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [],
@@ -16189,7 +16264,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 653,
+      "rankOrder": 656,
       "full_name": "microsoft/RD-Agent",
       "name": "RD-Agent",
       "owner": "microsoft",
@@ -16197,8 +16272,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/RD-Agent",
       "description": "Research and development (R&D) is crucial for the enhancement of industrial productivity, especially in the AI era, where the core aspects of R&D are mainly focused on data and models. We are committed to automating these high-value generic R&D processes through R&D-Agent, which lets AI drive data-driven AI. 🔗https://aka.ms/RD-Agent-Tech-Report",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 16032,
-      "forks": 2191,
+      "stars": 16049,
+      "forks": 2195,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -16217,7 +16292,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://rdagent.azurewebsites.net/"
     },
     {
-      "rankOrder": 654,
+      "rankOrder": 657,
       "full_name": "continuedev/continue",
       "name": "continue",
       "owner": "continuedev",
@@ -16225,8 +16300,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/continuedev/continue",
       "description": "open-source coding agent",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 36759,
-      "forks": 5668,
+      "stars": 36766,
+      "forks": 5670,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -16237,12 +16312,12 @@ window.AWESOME_REPOS_DATA = {
         "open-source"
       ],
       "archived": false,
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-10-06",
       "homepage": "https://continue.dev"
     },
     {
-      "rankOrder": 655,
+      "rankOrder": 658,
       "full_name": "pytorch/ao",
       "name": "ao",
       "owner": "pytorch",
@@ -16250,7 +16325,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/pytorch/ao",
       "description": "PyTorch native quantization for training and inference",
       "category": "Large Language Models (LLMs)",
-      "stars": 3060,
+      "stars": 3061,
       "forks": 758,
       "language": "Python",
       "license": "NOASSERTION",
@@ -16270,7 +16345,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://pytorch.org/ao/stable/index.html"
     },
     {
-      "rankOrder": 656,
+      "rankOrder": 659,
       "full_name": "tsmatz/nlp-tutorials",
       "name": "nlp-tutorials",
       "owner": "tsmatz",
@@ -16289,7 +16364,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 657,
+      "rankOrder": 660,
       "full_name": "FlowiseAI/Flowise",
       "name": "Flowise",
       "owner": "FlowiseAI",
@@ -16297,7 +16372,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/FlowiseAI/Flowise",
       "description": "Build AI Agents, Visually",
       "category": "Low-Code / No-Code AI Tools",
-      "stars": 55636,
+      "stars": 55637,
       "forks": 25053,
       "language": "TypeScript",
       "license": "NOASSERTION",
@@ -16317,7 +16392,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://flowiseai.com"
     },
     {
-      "rankOrder": 658,
+      "rankOrder": 661,
       "full_name": "CopilotKit/CopilotKit",
       "name": "CopilotKit",
       "owner": "CopilotKit",
@@ -16325,8 +16400,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/CopilotKit/CopilotKit",
       "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 39477,
-      "forks": 4951,
+      "stars": 39483,
+      "forks": 4958,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -16345,7 +16420,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.copilotkit.ai"
     },
     {
-      "rankOrder": 659,
+      "rankOrder": 662,
       "full_name": "alckasoc/Stanford-CS224N---Lecture-Notes",
       "name": "Stanford-CS224N---Lecture-Notes",
       "owner": "alckasoc",
@@ -16364,7 +16439,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 660,
+      "rankOrder": 663,
       "full_name": "jaaack-wang/Notes-for-Stanford-CS224N-NLP-with-Deep-Learning",
       "name": "Notes-for-Stanford-CS224N-NLP-with-Deep-Learning",
       "owner": "jaaack-wang",
@@ -16383,7 +16458,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1194/index.html#schedule"
     },
     {
-      "rankOrder": 661,
+      "rankOrder": 664,
       "full_name": "graviraja/MLOps-Basics",
       "name": "MLOps-Basics",
       "owner": "graviraja",
@@ -16391,7 +16466,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/graviraja/MLOps-Basics",
       "description": "Step-by-step hands-on series covering MLOps practices: training, tracking, packaging, and deployment.",
       "category": "MLOps & ML Infrastructure",
-      "stars": 8914,
+      "stars": 8915,
       "forks": 1765,
       "language": "Jupyter Notebook",
       "license": "MIT",
@@ -16402,7 +16477,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 662,
+      "rankOrder": 665,
       "full_name": "unclecode/crawl4ai",
       "name": "crawl4ai",
       "owner": "unclecode",
@@ -16410,8 +16485,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/unclecode/crawl4ai",
       "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
       "category": "Web Scraping & Automation",
-      "stars": 89618,
-      "forks": 9458,
+      "stars": 89655,
+      "forks": 9469,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -16430,7 +16505,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://crawl4ai.com/signin/?ref=github-about"
     },
     {
-      "rankOrder": 663,
+      "rankOrder": 666,
       "full_name": "assistant-ui/assistant-ui",
       "name": "assistant-ui",
       "owner": "assistant-ui",
@@ -16438,8 +16513,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/assistant-ui/assistant-ui",
       "description": "Typescript/React Library for AI Chat 💬🚀",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 13852,
-      "forks": 1458,
+      "stars": 13860,
+      "forks": 1462,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -16453,12 +16528,12 @@ window.AWESOME_REPOS_DATA = {
         "shadcn"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-09-27",
       "homepage": "https://www.assistant-ui.com"
     },
     {
-      "rankOrder": 664,
+      "rankOrder": 667,
       "full_name": "OpenAdaptAI/OpenAdapt",
       "name": "OpenAdapt",
       "owner": "OpenAdaptAI",
@@ -16466,8 +16541,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/OpenAdaptAI/OpenAdapt",
       "description": "The open-source computer-use harness for regulated industries. Turns human or agent demos into reliable local workflows with zero AI cost on repeat runs, verifies consequential actions, and signs proof receipts for auditability and provenance.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 1962,
-      "forks": 299,
+      "stars": 1963,
+      "forks": 300,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -16481,12 +16556,12 @@ window.AWESOME_REPOS_DATA = {
         "human-in-the-loop"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2024-09-20",
       "homepage": "https://openadapt.ai"
     },
     {
-      "rankOrder": 665,
+      "rankOrder": 668,
       "full_name": "langchain-ai/data-enrichment",
       "name": "data-enrichment",
       "owner": "langchain-ai",
@@ -16509,7 +16584,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 666,
+      "rankOrder": 669,
       "full_name": "localstack/localstack",
       "name": "localstack",
       "owner": "localstack",
@@ -16517,7 +16592,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/localstack/localstack",
       "description": "💻 A fully functional local AWS cloud stack. Develop and test your cloud & Serverless apps offline",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 65070,
+      "stars": 65073,
       "forks": 4819,
       "language": "Python",
       "license": "NOASSERTION",
@@ -16536,7 +16611,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://localstack.cloud"
     },
     {
-      "rankOrder": 667,
+      "rankOrder": 670,
       "full_name": "AraPlatforms/OliverUI",
       "name": "OliverUI",
       "owner": "AraPlatforms",
@@ -16555,7 +16630,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 668,
+      "rankOrder": 671,
       "full_name": "voideditor/void",
       "name": "void",
       "owner": "voideditor",
@@ -16563,8 +16638,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/voideditor/void",
       "description": "",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 28674,
-      "forks": 2670,
+      "stars": 28676,
+      "forks": 2668,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -16578,12 +16653,12 @@ window.AWESOME_REPOS_DATA = {
         "open-source"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-09-18",
       "homepage": "https://voideditor.com"
     },
     {
-      "rankOrder": 669,
+      "rankOrder": 672,
       "full_name": "zml/zml",
       "name": "zml",
       "owner": "zml",
@@ -16591,7 +16666,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/zml/zml",
       "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
       "category": "LLMOps & Deployment",
-      "stars": 4564,
+      "stars": 4565,
       "forks": 227,
       "language": "Zig",
       "license": "Apache-2.0",
@@ -16604,12 +16679,12 @@ window.AWESOME_REPOS_DATA = {
         "zig"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2024-09-18",
       "homepage": "https://zml.ai"
     },
     {
-      "rankOrder": 670,
+      "rankOrder": 673,
       "full_name": "mlabonne/llm-course",
       "name": "llm-course",
       "owner": "mlabonne",
@@ -16617,8 +16692,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/mlabonne/llm-course",
       "description": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
       "category": "AI in Education & Courses",
-      "stars": 86072,
-      "forks": 9990,
+      "stars": 86091,
+      "forks": 9991,
       "language": null,
       "license": "Apache-2.0",
       "topics": [
@@ -16634,7 +16709,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://mlabonne.github.io/blog/"
     },
     {
-      "rankOrder": 671,
+      "rankOrder": 674,
       "full_name": "amanchadha/coursera-deep-learning-specialization",
       "name": "coursera-deep-learning-specialization",
       "owner": "amanchadha",
@@ -16662,7 +16737,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 672,
+      "rankOrder": 675,
       "full_name": "lmoroney/dlaicourse",
       "name": "dlaicourse",
       "owner": "lmoroney",
@@ -16681,7 +16756,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 673,
+      "rankOrder": 676,
       "full_name": "anthropics/claude-cookbooks",
       "name": "claude-cookbooks",
       "owner": "anthropics",
@@ -16689,8 +16764,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/anthropics/claude-cookbooks",
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "category": "AI in Education & Courses",
-      "stars": 57060,
-      "forks": 7030,
+      "stars": 57086,
+      "forks": 7039,
       "language": "Jupyter Notebook",
       "license": "MIT",
       "topics": [],
@@ -16700,7 +16775,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 674,
+      "rankOrder": 677,
       "full_name": "muhammadawaisshaikh/Edtech-AI",
       "name": "Edtech-AI",
       "owner": "muhammadawaisshaikh",
@@ -16728,7 +16803,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 675,
+      "rankOrder": 678,
       "full_name": "Codehagen/propdock",
       "name": "propdock",
       "owner": "Codehagen",
@@ -16747,7 +16822,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://propdock.no/"
     },
     {
-      "rankOrder": 676,
+      "rankOrder": 679,
       "full_name": "binhnguyennus/awesome-scalability",
       "name": "awesome-scalability",
       "owner": "binhnguyennus",
@@ -16755,8 +16830,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/binhnguyennus/awesome-scalability",
       "description": "The Patterns of Scalable, Reliable, and Performant Large-Scale Systems",
       "category": "System & Software Design",
-      "stars": 76939,
-      "forks": 7255,
+      "stars": 76961,
+      "forks": 7256,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -16775,7 +16850,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 677,
+      "rankOrder": 680,
       "full_name": "GokuMohandas/Made-With-ML",
       "name": "Made-With-ML",
       "owner": "GokuMohandas",
@@ -16783,8 +16858,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/GokuMohandas/Made-With-ML",
       "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
       "category": "AI Frameworks & Toolkits",
-      "stars": 50523,
-      "forks": 7867,
+      "stars": 50527,
+      "forks": 7870,
       "language": "Jupyter Notebook",
       "license": "MIT",
       "topics": [
@@ -16803,7 +16878,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://madewithml.com"
     },
     {
-      "rankOrder": 678,
+      "rankOrder": 681,
       "full_name": "lutzroeder/netron",
       "name": "netron",
       "owner": "lutzroeder",
@@ -16811,7 +16886,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/lutzroeder/netron",
       "description": "Visualizer for neural network, deep learning and machine learning models",
       "category": "AI Frameworks & Toolkits",
-      "stars": 33831,
+      "stars": 33835,
       "forks": 3210,
       "language": "JavaScript",
       "license": "MIT",
@@ -16826,12 +16901,12 @@ window.AWESOME_REPOS_DATA = {
         "ml"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-09-07",
       "homepage": "https://netron.app"
     },
     {
-      "rankOrder": 679,
+      "rankOrder": 682,
       "full_name": "mikeroyal/Machine-Learning-Guide",
       "name": "Machine-Learning-Guide",
       "owner": "mikeroyal",
@@ -16859,7 +16934,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 680,
+      "rankOrder": 683,
       "full_name": "maykulkarni/Machine-Learning-Notebooks",
       "name": "Machine-Learning-Notebooks",
       "owner": "maykulkarni",
@@ -16887,7 +16962,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 681,
+      "rankOrder": 684,
       "full_name": "midday-ai/packrun",
       "name": "packrun",
       "owner": "midday-ai",
@@ -16895,7 +16970,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/midday-ai/packrun",
       "description": "npm for agents and humans",
       "category": "Productivity & Developer Tools",
-      "stars": 3825,
+      "stars": 3824,
       "forks": 399,
       "language": "TypeScript",
       "license": null,
@@ -16912,7 +16987,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://packrun.dev"
     },
     {
-      "rankOrder": 682,
+      "rankOrder": 685,
       "full_name": "nolly-studio/cult-directory-template",
       "name": "cult-directory-template",
       "owner": "nolly-studio",
@@ -16940,7 +17015,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://nextjs.design"
     },
     {
-      "rankOrder": 683,
+      "rankOrder": 686,
       "full_name": "xcomptek/awesome-saas-boilerplates",
       "name": "awesome-saas-boilerplates",
       "owner": "xcomptek",
@@ -16949,7 +17024,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "List of SaaS boilerplates (starter kits)",
       "category": "Awesome Lists & Aggregators",
       "stars": 3092,
-      "forks": 441,
+      "forks": 444,
       "language": null,
       "license": null,
       "topics": [],
@@ -16959,7 +17034,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 684,
+      "rankOrder": 687,
       "full_name": "wasp-lang/open-saas",
       "name": "open-saas",
       "owner": "wasp-lang",
@@ -16967,7 +17042,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/wasp-lang/open-saas",
       "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.",
       "category": "Productivity & Developer Tools",
-      "stars": 16677,
+      "stars": 16685,
       "forks": 2011,
       "language": "TypeScript",
       "license": "MIT",
@@ -16987,7 +17062,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://opensaas.sh"
     },
     {
-      "rankOrder": 685,
+      "rankOrder": 688,
       "full_name": "DorsaRoh/Machine-Learning",
       "name": "Machine-Learning",
       "owner": "DorsaRoh",
@@ -17008,7 +17083,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 686,
+      "rankOrder": 689,
       "full_name": "AnswerDotAI/fasthtml-example",
       "name": "fasthtml-example",
       "owner": "AnswerDotAI",
@@ -17027,7 +17102,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 687,
+      "rankOrder": 690,
       "full_name": "AnswerDotAI/fasthtml",
       "name": "fasthtml",
       "owner": "AnswerDotAI",
@@ -17046,7 +17121,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.fastht.ml/docs/"
     },
     {
-      "rankOrder": 688,
+      "rankOrder": 691,
       "full_name": "0xairdropfarmer/medium-clone-on-node",
       "name": "medium-clone-on-node",
       "owner": "0xairdropfarmer",
@@ -17065,7 +17140,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 689,
+      "rankOrder": 692,
       "full_name": "firecrawl/firecrawl",
       "name": "firecrawl",
       "owner": "firecrawl",
@@ -17073,8 +17148,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "category": "Web Scraping & Automation",
-      "stars": 226595,
-      "forks": 11816,
+      "stars": 227535,
+      "forks": 11865,
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "topics": [
@@ -17093,7 +17168,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://firecrawl.dev"
     },
     {
-      "rankOrder": 690,
+      "rankOrder": 693,
       "full_name": "Cinnamon/kotaemon",
       "name": "kotaemon",
       "owner": "Cinnamon",
@@ -17101,8 +17176,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Cinnamon/kotaemon",
       "description": "An open-source RAG-based tool for chatting with your documents.",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 25976,
-      "forks": 2184,
+      "stars": 25975,
+      "forks": 2181,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -17117,7 +17192,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://cinnamon.github.io/kotaemon/"
     },
     {
-      "rankOrder": 691,
+      "rankOrder": 694,
       "full_name": "practical-tutorials/project-based-learning",
       "name": "project-based-learning",
       "owner": "practical-tutorials",
@@ -17125,8 +17200,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/practical-tutorials/project-based-learning",
       "description": "Curated list of project-based tutorials",
       "category": "AI in Education & Courses",
-      "stars": 292721,
-      "forks": 36996,
+      "stars": 292756,
+      "forks": 37001,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -17145,7 +17220,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 692,
+      "rankOrder": 695,
       "full_name": "NirDiamant/Controllable-RAG-Agent",
       "name": "Controllable-RAG-Agent",
       "owner": "NirDiamant",
@@ -17173,7 +17248,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 693,
+      "rankOrder": 696,
       "full_name": "JoshuaC215/agent-service-toolkit",
       "name": "agent-service-toolkit",
       "owner": "JoshuaC215",
@@ -17181,7 +17256,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/JoshuaC215/agent-service-toolkit",
       "description": "Full toolkit for running an AI agent service built with LangGraph, FastAPI and Streamlit",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 4622,
+      "stars": 4623,
       "forks": 822,
       "language": "Python",
       "license": "MIT",
@@ -17196,7 +17271,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://agent-service-toolkit.streamlit.app"
     },
     {
-      "rankOrder": 694,
+      "rankOrder": 697,
       "full_name": "curiousily/AI-Bootcamp",
       "name": "AI-Bootcamp",
       "owner": "curiousily",
@@ -17204,7 +17279,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/curiousily/AI-Bootcamp",
       "description": "Self-paced bootcamp on Generative AI. Tutorials on ML fundamentals, Ollama, LLMs, RAGs, LangChain, LangGraph, Fine-tuning, DSPy & AI Agents (CrewAI), (Using ChatGPT, gpt-oss, Claude, Qwen, Gemma, Llama, Gemini)",
       "category": "AI in Education & Courses",
-      "stars": 961,
+      "stars": 962,
       "forks": 302,
       "language": "Jupyter Notebook",
       "license": "MIT",
@@ -17224,7 +17299,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://mlexpert.io"
     },
     {
-      "rankOrder": 695,
+      "rankOrder": 698,
       "full_name": "keon/algorithms",
       "name": "algorithms",
       "owner": "keon",
@@ -17232,8 +17307,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/keon/algorithms",
       "description": "Minimal examples of data structures and algorithms in Python",
       "category": "Machine Learning (Traditional)",
-      "stars": 25594,
-      "forks": 4717,
+      "stars": 25596,
+      "forks": 4718,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -17252,7 +17327,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "http://keon.kim/algorithms/"
     },
     {
-      "rankOrder": 696,
+      "rankOrder": 699,
       "full_name": "kturung/langgraph_streamlit_codeassistant",
       "name": "langgraph_streamlit_codeassistant",
       "owner": "kturung",
@@ -17271,7 +17346,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 697,
+      "rankOrder": 700,
       "full_name": "codecrafters-io/build-your-own-x",
       "name": "build-your-own-x",
       "owner": "codecrafters-io",
@@ -17279,8 +17354,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/codecrafters-io/build-your-own-x",
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "category": "AI in Education & Courses",
-      "stars": 572409,
-      "forks": 53332,
+      "stars": 572674,
+      "forks": 53352,
       "language": "Markdown",
       "license": null,
       "topics": [
@@ -17297,7 +17372,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://codecrafters.io"
     },
     {
-      "rankOrder": 698,
+      "rankOrder": 701,
       "full_name": "ollama/ollama",
       "name": "ollama",
       "owner": "ollama",
@@ -17305,8 +17380,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "category": "Large Language Models (LLMs)",
-      "stars": 192002,
-      "forks": 20029,
+      "stars": 192078,
+      "forks": 20047,
       "language": "Go",
       "license": "MIT",
       "topics": [
@@ -17320,12 +17395,12 @@ window.AWESOME_REPOS_DATA = {
         "llm"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-08-17",
       "homepage": "https://ollama.com"
     },
     {
-      "rankOrder": 699,
+      "rankOrder": 702,
       "full_name": "suno-ai/bark",
       "name": "bark",
       "owner": "suno-ai",
@@ -17333,8 +17408,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/suno-ai/bark",
       "description": "🔊 Text-Prompted Generative Audio Model",
       "category": "Speech & Audio (TTS, ASR, Music)",
-      "stars": 39422,
-      "forks": 4649,
+      "stars": 39424,
+      "forks": 4647,
       "language": "Jupyter Notebook",
       "license": "MIT",
       "topics": [],
@@ -17344,7 +17419,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 700,
+      "rankOrder": 703,
       "full_name": "Stirling-Tools/Stirling-PDF",
       "name": "Stirling-PDF",
       "owner": "Stirling-Tools",
@@ -17352,8 +17427,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Stirling-Tools/Stirling-PDF",
       "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
       "category": "Computer Vision & Image Generation",
-      "stars": 100347,
-      "forks": 8938,
+      "stars": 100419,
+      "forks": 8944,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "topics": [
@@ -17367,12 +17442,12 @@ window.AWESOME_REPOS_DATA = {
         "pdf-merger"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-08-17",
       "homepage": "https://stirling.com"
     },
     {
-      "rankOrder": 701,
+      "rankOrder": 704,
       "full_name": "NirDiamant/RAG_Techniques",
       "name": "RAG_Techniques",
       "owner": "NirDiamant",
@@ -17380,8 +17455,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/NirDiamant/RAG_Techniques",
       "description": "This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial.",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 30948,
-      "forks": 3761,
+      "stars": 30953,
+      "forks": 3765,
       "language": "Jupyter Notebook",
       "license": "NOASSERTION",
       "topics": [
@@ -17400,7 +17475,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://diamant-ai.com"
     },
     {
-      "rankOrder": 702,
+      "rankOrder": 705,
       "full_name": "aws-samples/amazon-bedrock-workshop",
       "name": "amazon-bedrock-workshop",
       "owner": "aws-samples",
@@ -17408,7 +17483,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/aws-samples/amazon-bedrock-workshop",
       "description": "This is a workshop designed for Amazon Bedrock a foundational model service.",
       "category": "AI in Education & Courses",
-      "stars": 2228,
+      "stars": 2227,
       "forks": 966,
       "language": "Jupyter Notebook",
       "license": "MIT-0",
@@ -17419,7 +17494,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://catalog.us-east-1.prod.workshops.aws/amazon-bedrock/en-US"
     },
     {
-      "rankOrder": 703,
+      "rankOrder": 706,
       "full_name": "aishwaryanr/awesome-generative-ai-guide",
       "name": "awesome-generative-ai-guide",
       "owner": "aishwaryanr",
@@ -17427,8 +17502,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/aishwaryanr/awesome-generative-ai-guide",
       "description": "A one stop repository for generative AI research updates, interview resources, notebooks and much more!",
       "category": "Awesome Lists & Aggregators",
-      "stars": 30823,
-      "forks": 6165,
+      "stars": 30836,
+      "forks": 6166,
       "language": "HTML",
       "license": "MIT",
       "topics": [
@@ -17447,7 +17522,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.linkedin.com/in/areganti/"
     },
     {
-      "rankOrder": 704,
+      "rankOrder": 707,
       "full_name": "THUDM/P-tuning-v2",
       "name": "P-tuning-v2",
       "owner": "THUDM",
@@ -17455,7 +17530,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/THUDM/P-tuning-v2",
       "description": "An optimized deep prompt tuning strategy comparable to fine-tuning across scales and tasks",
       "category": "Prompt Engineering",
-      "stars": 2076,
+      "stars": 2075,
       "forks": 211,
       "language": "Python",
       "license": "Apache-2.0",
@@ -17472,7 +17547,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 705,
+      "rankOrder": 708,
       "full_name": "wenet-e2e/llm-papers",
       "name": "llm-papers",
       "owner": "wenet-e2e",
@@ -17491,7 +17566,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 706,
+      "rankOrder": 709,
       "full_name": "ashishpatel26/LLM-Finetuning",
       "name": "LLM-Finetuning",
       "owner": "ashishpatel26",
@@ -17499,8 +17574,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ashishpatel26/LLM-Finetuning",
       "description": "LLM Finetuning with peft",
       "category": "Large Language Models (LLMs)",
-      "stars": 3003,
-      "forks": 769,
+      "stars": 3004,
+      "forks": 770,
       "language": "Jupyter Notebook",
       "license": null,
       "topics": [
@@ -17519,7 +17594,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 707,
+      "rankOrder": 710,
       "full_name": "OpenHands/OpenHands",
       "name": "OpenHands",
       "owner": "OpenHands",
@@ -17527,8 +17602,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/OpenHands/OpenHands",
       "description": "🙌 OpenHands: AI-Driven Development",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 96743,
-      "forks": 13053,
+      "stars": 96804,
+      "forks": 13060,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -17542,12 +17617,12 @@ window.AWESOME_REPOS_DATA = {
         "llm"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-07-27",
       "homepage": "https://openhands.dev"
     },
     {
-      "rankOrder": 708,
+      "rankOrder": 711,
       "full_name": "meta-llama/llama-cookbook",
       "name": "llama-cookbook",
       "owner": "meta-llama",
@@ -17555,7 +17630,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/meta-llama/llama-cookbook",
       "description": "Welcome to the Llama Cookbook! This is your go to guide for Building with Llama: Getting started with Inference, Fine-Tuning, RAG. We also show you how to solve end to end problems using Llama model family and using them on various provider services",
       "category": "Large Language Models (LLMs)",
-      "stars": 18613,
+      "stars": 18616,
       "forks": 2765,
       "language": "Jupyter Notebook",
       "license": "MIT",
@@ -17575,7 +17650,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.llama.com"
     },
     {
-      "rankOrder": 709,
+      "rankOrder": 712,
       "full_name": "pydantic/pydantic",
       "name": "pydantic",
       "owner": "pydantic",
@@ -17583,8 +17658,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/pydantic/pydantic",
       "description": "Data validation using Python type hints",
       "category": "AI Frameworks & Toolkits",
-      "stars": 30574,
-      "forks": 3446,
+      "stars": 30589,
+      "forks": 3452,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -17598,12 +17673,12 @@ window.AWESOME_REPOS_DATA = {
         "python312"
       ],
       "archived": false,
-      "pushed_at": "2026-12-29",
+      "pushed_at": "2026-12-31",
       "starred_at": "2024-07-25",
       "homepage": "https://pydantic.dev/docs/validation"
     },
     {
-      "rankOrder": 710,
+      "rankOrder": 713,
       "full_name": "Nutlope/llamatutor",
       "name": "llamatutor",
       "owner": "Nutlope",
@@ -17622,7 +17697,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://llamatutor.com"
     },
     {
-      "rankOrder": 711,
+      "rankOrder": 714,
       "full_name": "stanfordnlp/dspy",
       "name": "dspy",
       "owner": "stanfordnlp",
@@ -17630,8 +17705,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/stanfordnlp/dspy",
       "description": "DSPy: The framework for programming—not prompting—language models",
       "category": "AI Frameworks & Toolkits",
-      "stars": 39835,
-      "forks": 3689,
+      "stars": 39892,
+      "forks": 3696,
       "language": "Python",
       "license": "MIT",
       "topics": [],
@@ -17641,7 +17716,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://dspy.ai"
     },
     {
-      "rankOrder": 712,
+      "rankOrder": 715,
       "full_name": "Azure/azure-sdk-for-python",
       "name": "azure-sdk-for-python",
       "owner": "Azure",
@@ -17650,7 +17725,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "This repository is for active development of the Azure SDK for Python. For consumers of the SDK we recommend visiting our public developer docs at https://learn.microsoft.com/python/azure/ or our versioned developer docs at https://azure.github.io/azure-sdk-for-python.",
       "category": "AI Frameworks & Toolkits",
       "stars": 5634,
-      "forks": 3459,
+      "forks": 3458,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -17660,12 +17735,12 @@ window.AWESOME_REPOS_DATA = {
         "python"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-07-21",
       "homepage": null
     },
     {
-      "rankOrder": 713,
+      "rankOrder": 716,
       "full_name": "apify/crawlee-python",
       "name": "crawlee-python",
       "owner": "apify",
@@ -17673,8 +17748,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/apify/crawlee-python",
       "description": "Crawlee—A web scraping and browser automation library for Python to build reliable crawlers. Extract structured data with LLMs via Pydantic AI, or control the browser in natural language with Stagehand. Works with BeautifulSoup, Parsel, Playwright, and raw HTTP. Download HTML, PDF, images, and other files. Proxy rotation included.",
       "category": "Web Scraping & Automation",
-      "stars": 9755,
-      "forks": 881,
+      "stars": 9753,
+      "forks": 880,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -17688,12 +17763,12 @@ window.AWESOME_REPOS_DATA = {
         "parsel"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-07-21",
       "homepage": "https://crawlee.dev/python/"
     },
     {
-      "rankOrder": 714,
+      "rankOrder": 717,
       "full_name": "mindsdb/mindshub",
       "name": "mindshub",
       "owner": "mindsdb",
@@ -17701,8 +17776,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/mindsdb/mindshub",
       "description": "The unified workspace where open-source models get things done for you.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 39922,
-      "forks": 6224,
+      "stars": 39926,
+      "forks": 6223,
       "language": "Makefile",
       "license": "MIT",
       "topics": [
@@ -17721,7 +17796,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://mindshub.ai"
     },
     {
-      "rankOrder": 715,
+      "rankOrder": 718,
       "full_name": "infiniflow/ragflow",
       "name": "ragflow",
       "owner": "infiniflow",
@@ -17729,8 +17804,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/infiniflow/ragflow",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 97316,
-      "forks": 11924,
+      "stars": 97483,
+      "forks": 11957,
       "language": "Go",
       "license": "Apache-2.0",
       "topics": [
@@ -17744,12 +17819,12 @@ window.AWESOME_REPOS_DATA = {
         "context-engine"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-07-21",
       "homepage": "https://ragflow.io"
     },
     {
-      "rankOrder": 716,
+      "rankOrder": 719,
       "full_name": "huggingface/transformers",
       "name": "transformers",
       "owner": "huggingface",
@@ -17757,8 +17832,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/huggingface/transformers",
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
       "category": "Natural Language Processing (NLP)",
-      "stars": 170541,
-      "forks": 35671,
+      "stars": 170573,
+      "forks": 35675,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -17777,7 +17852,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://huggingface.co/transformers"
     },
     {
-      "rankOrder": 717,
+      "rankOrder": 720,
       "full_name": "udlbook/udlbook",
       "name": "udlbook",
       "owner": "udlbook",
@@ -17785,8 +17860,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/udlbook/udlbook",
       "description": "Understanding Deep Learning - Simon J.D. Prince",
       "category": "AI in Education & Courses",
-      "stars": 10272,
-      "forks": 2437,
+      "stars": 10276,
+      "forks": 2438,
       "language": "Jupyter Notebook",
       "license": "NOASSERTION",
       "topics": [],
@@ -17796,7 +17871,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 718,
+      "rankOrder": 721,
       "full_name": "567-labs/instructor",
       "name": "instructor",
       "owner": "567-labs",
@@ -17804,8 +17879,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/567-labs/instructor",
       "description": "structured outputs for llms",
       "category": "Prompt Engineering",
-      "stars": 14231,
-      "forks": 1530,
+      "stars": 14237,
+      "forks": 1534,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -17822,7 +17897,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://python.useinstructor.com/"
     },
     {
-      "rankOrder": 719,
+      "rankOrder": 722,
       "full_name": "deepset-ai/haystack",
       "name": "haystack",
       "owner": "deepset-ai",
@@ -17830,8 +17905,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/deepset-ai/haystack",
       "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 27352,
-      "forks": 3683,
+      "stars": 27358,
+      "forks": 3690,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -17845,12 +17920,12 @@ window.AWESOME_REPOS_DATA = {
         "framework"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2024-07-04",
       "homepage": "https://haystack.deepset.ai"
     },
     {
-      "rankOrder": 720,
+      "rankOrder": 723,
       "full_name": "livekit/agents",
       "name": "agents",
       "owner": "livekit",
@@ -17858,8 +17933,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/livekit/agents",
       "description": "A framework for building realtime voice AI agents 🤖🎙️📹",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 16139,
-      "forks": 4500,
+      "stars": 16148,
+      "forks": 4509,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -17871,12 +17946,12 @@ window.AWESOME_REPOS_DATA = {
         "voice"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-07-03",
       "homepage": "https://docs.livekit.io/agents"
     },
     {
-      "rankOrder": 721,
+      "rankOrder": 724,
       "full_name": "labmlai/annotated_deep_learning_paper_implementations",
       "name": "annotated_deep_learning_paper_implementations",
       "owner": "labmlai",
@@ -17884,8 +17959,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/labmlai/annotated_deep_learning_paper_implementations",
       "description": "🧑‍🏫 60+ Implementations/tutorials of deep learning papers with side-by-side notes 📝; including transformers (original, xl, switch, feedback, vit, ...), optimizers (adam, adabelief, sophia, ...), gans(cyclegan, stylegan2, ...), 🎮 reinforcement learning (ppo, dqn), capsnet, distillation, ... 🧠",
       "category": "AI in Education & Courses",
-      "stars": 67867,
-      "forks": 6750,
+      "stars": 67868,
+      "forks": 6749,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -17904,7 +17979,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://nn.labml.ai"
     },
     {
-      "rankOrder": 722,
+      "rankOrder": 725,
       "full_name": "isaac-sim/IsaacLab",
       "name": "IsaacLab",
       "owner": "isaac-sim",
@@ -17912,8 +17987,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/isaac-sim/IsaacLab",
       "description": "Unified framework for robot learning with multi-physics/renderer support",
       "category": "Robotics & Embodied AI",
-      "stars": 9009,
-      "forks": 4099,
+      "stars": 9019,
+      "forks": 4103,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -17923,12 +17998,12 @@ window.AWESOME_REPOS_DATA = {
         "robotics"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-07-03",
       "homepage": "https://isaac-sim.github.io/IsaacLab"
     },
     {
-      "rankOrder": 723,
+      "rankOrder": 726,
       "full_name": "donnemartin/system-design-primer",
       "name": "system-design-primer",
       "owner": "donnemartin",
@@ -17936,8 +18011,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/donnemartin/system-design-primer",
       "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
       "category": "System & Software Design",
-      "stars": 382321,
-      "forks": 59697,
+      "stars": 382459,
+      "forks": 59708,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -17956,7 +18031,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 724,
+      "rankOrder": 727,
       "full_name": "donnemartin/interactive-coding-challenges",
       "name": "interactive-coding-challenges",
       "owner": "donnemartin",
@@ -17964,8 +18039,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/donnemartin/interactive-coding-challenges",
       "description": "120+ interactive Python coding interview challenges (algorithms and data structures).  Includes Anki flashcards.",
       "category": "AI in Education & Courses",
-      "stars": 32030,
-      "forks": 4641,
+      "stars": 32031,
+      "forks": 4642,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -17984,7 +18059,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 725,
+      "rankOrder": 728,
       "full_name": "hpcaitech/Open-Sora",
       "name": "Open-Sora",
       "owner": "hpcaitech",
@@ -17992,8 +18067,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/hpcaitech/Open-Sora",
       "description": "Open-Sora: Democratizing Efficient Video Production for All",
       "category": "Computer Vision & Image Generation",
-      "stars": 30017,
-      "forks": 3126,
+      "stars": 30019,
+      "forks": 3123,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [],
@@ -18003,7 +18078,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://hpcaitech.github.io/Open-Sora/"
     },
     {
-      "rankOrder": 726,
+      "rankOrder": 729,
       "full_name": "lavague-ai/LaVague",
       "name": "LaVague",
       "owner": "lavague-ai",
@@ -18029,7 +18104,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.lavague.ai/en/latest/"
     },
     {
-      "rankOrder": 727,
+      "rankOrder": 730,
       "full_name": "huggingface/lerobot",
       "name": "lerobot",
       "owner": "huggingface",
@@ -18037,18 +18112,18 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/huggingface/lerobot",
       "description": "🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning",
       "category": "Robotics & Embodied AI",
-      "stars": 29812,
-      "forks": 6377,
+      "stars": 29828,
+      "forks": 6390,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-06-15",
       "homepage": "https://huggingface.co/docs/lerobot"
     },
     {
-      "rankOrder": 728,
+      "rankOrder": 731,
       "full_name": "Lightning-AI/litgpt",
       "name": "litgpt",
       "owner": "Lightning-AI",
@@ -18056,7 +18131,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Lightning-AI/litgpt",
       "description": "20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.",
       "category": "Large Language Models (LLMs)",
-      "stars": 13810,
+      "stars": 13811,
       "forks": 1584,
       "language": "Python",
       "license": "Apache-2.0",
@@ -18075,7 +18150,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://lightning.ai"
     },
     {
-      "rankOrder": 729,
+      "rankOrder": 732,
       "full_name": "vladmandic/sdnext",
       "name": "sdnext",
       "owner": "vladmandic",
@@ -18083,8 +18158,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/vladmandic/sdnext",
       "description": "SD.Next: All-in-one WebUI for AI generative image and video creation, captioning and processing",
       "category": "Computer Vision & Image Generation",
-      "stars": 7422,
-      "forks": 593,
+      "stars": 7424,
+      "forks": 594,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -18098,12 +18173,12 @@ window.AWESOME_REPOS_DATA = {
         "stable-diffusion"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2024-06-02",
       "homepage": "https://vladmandic.github.io/sdnext/"
     },
     {
-      "rankOrder": 730,
+      "rankOrder": 733,
       "full_name": "llmware-ai/llmware",
       "name": "llmware",
       "owner": "llmware-ai",
@@ -18112,7 +18187,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Unified framework for building enterprise RAG pipelines with small, specialized models",
       "category": "Retrieval-Augmented Generation (RAG)",
       "stars": 14825,
-      "forks": 2913,
+      "forks": 2915,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -18126,12 +18201,12 @@ window.AWESOME_REPOS_DATA = {
         "retrieval-augmented-generation"
       ],
       "archived": false,
-      "pushed_at": "2026-12-27",
+      "pushed_at": "2026-12-31",
       "starred_at": "2024-05-29",
       "homepage": "https://llmware-ai.github.io/llmware/"
     },
     {
-      "rankOrder": 731,
+      "rankOrder": 734,
       "full_name": "truefoundry/cognita",
       "name": "cognita",
       "owner": "truefoundry",
@@ -18159,7 +18234,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://cognita.truefoundry.com"
     },
     {
-      "rankOrder": 732,
+      "rankOrder": 735,
       "full_name": "microsoft/UFO",
       "name": "UFO",
       "owner": "microsoft",
@@ -18167,8 +18242,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/UFO",
       "description": "UFO³: Weaving the Digital Agent Galaxy",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 10275,
-      "forks": 1112,
+      "stars": 10277,
+      "forks": 1111,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -18185,7 +18260,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://microsoft.github.io/UFO/"
     },
     {
-      "rankOrder": 733,
+      "rankOrder": 736,
       "full_name": "odoo/odoo",
       "name": "odoo",
       "owner": "odoo",
@@ -18193,8 +18268,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/odoo/odoo",
       "description": "Odoo. Open Source Apps To Grow Your Business.",
       "category": "Others",
-      "stars": 56779,
-      "forks": 34652,
+      "stars": 56796,
+      "forks": 34653,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -18207,12 +18282,12 @@ window.AWESOME_REPOS_DATA = {
         "python"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-05-23",
       "homepage": "https://www.odoo.com"
     },
     {
-      "rankOrder": 734,
+      "rankOrder": 737,
       "full_name": "codebasics/roadmaps",
       "name": "roadmaps",
       "owner": "codebasics",
@@ -18231,7 +18306,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 735,
+      "rankOrder": 738,
       "full_name": "DenverCoder1/custom-icon-badges",
       "name": "custom-icon-badges",
       "owner": "DenverCoder1",
@@ -18259,7 +18334,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://custom-icon-badges.demolab.com"
     },
     {
-      "rankOrder": 736,
+      "rankOrder": 739,
       "full_name": "dair-ai/Prompt-Engineering-Guide",
       "name": "Prompt-Engineering-Guide",
       "owner": "dair-ai",
@@ -18267,8 +18342,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
       "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
       "category": "Prompt Engineering",
-      "stars": 81116,
-      "forks": 8849,
+      "stars": 81124,
+      "forks": 8850,
       "language": "MDX",
       "license": "MIT",
       "topics": [
@@ -18287,7 +18362,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.promptingguide.ai/"
     },
     {
-      "rankOrder": 737,
+      "rankOrder": 740,
       "full_name": "commaai/openpilot",
       "name": "openpilot",
       "owner": "commaai",
@@ -18295,8 +18370,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "category": "Robotics & Embodied AI",
-      "stars": 66974,
-      "forks": 11755,
+      "stars": 66998,
+      "forks": 11762,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -18305,12 +18380,12 @@ window.AWESOME_REPOS_DATA = {
         "robotics"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-05-13",
       "homepage": "https://comma.ai/openpilot"
     },
     {
-      "rankOrder": 738,
+      "rankOrder": 741,
       "full_name": "FAIRplus/the-fair-cookbook",
       "name": "the-fair-cookbook",
       "owner": "FAIRplus",
@@ -18332,7 +18407,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://faircookbook.elixir-europe.org/"
     },
     {
-      "rankOrder": 739,
+      "rankOrder": 742,
       "full_name": "ollama/ollama-python",
       "name": "ollama-python",
       "owner": "ollama",
@@ -18340,8 +18415,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ollama/ollama-python",
       "description": "Ollama Python library",
       "category": "LLMOps & Deployment",
-      "stars": 10854,
-      "forks": 1304,
+      "stars": 10857,
+      "forks": 1305,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -18354,7 +18429,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://ollama.com"
     },
     {
-      "rankOrder": 740,
+      "rankOrder": 743,
       "full_name": "roboflow/notebooks",
       "name": "notebooks",
       "owner": "roboflow",
@@ -18382,7 +18457,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://roboflow.com/models"
     },
     {
-      "rankOrder": 741,
+      "rankOrder": 744,
       "full_name": "PKU-YuanGroup/Open-Sora-Plan",
       "name": "Open-Sora-Plan",
       "owner": "PKU-YuanGroup",
@@ -18390,7 +18465,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/PKU-YuanGroup/Open-Sora-Plan",
       "description": "This project aim to reproduce Sora (Open AI T2V model), we wish the open source community contribute to this project.",
       "category": "Large Language Models (LLMs)",
-      "stars": 12212,
+      "stars": 12213,
       "forks": 1073,
       "language": "Python",
       "license": "MIT",
@@ -18401,7 +18476,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 742,
+      "rankOrder": 745,
       "full_name": "ScrapeGraphAI/Scrapegraph-ai",
       "name": "Scrapegraph-ai",
       "owner": "ScrapeGraphAI",
@@ -18409,7 +18484,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ScrapeGraphAI/Scrapegraph-ai",
       "description": "Python scraper based on AI",
       "category": "Web Scraping & Automation",
-      "stars": 33281,
+      "stars": 33283,
       "forks": 3408,
       "language": "Python",
       "license": "MIT",
@@ -18429,7 +18504,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://scrapegraphai.com"
     },
     {
-      "rankOrder": 743,
+      "rankOrder": 746,
       "full_name": "ChristosChristofidis/awesome-deep-learning",
       "name": "awesome-deep-learning",
       "owner": "ChristosChristofidis",
@@ -18437,8 +18512,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ChristosChristofidis/awesome-deep-learning",
       "description": "A curated list of awesome Deep Learning tutorials, projects and communities.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 29334,
-      "forks": 6324,
+      "stars": 29343,
+      "forks": 6323,
       "language": null,
       "license": null,
       "topics": [
@@ -18457,7 +18532,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 744,
+      "rankOrder": 747,
       "full_name": "jaywcjlove/awesome-mac",
       "name": "awesome-mac",
       "owner": "jaywcjlove",
@@ -18465,8 +18540,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/jaywcjlove/awesome-mac",
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 122134,
-      "forks": 12144,
+      "stars": 122193,
+      "forks": 12191,
       "language": "Swift",
       "license": "CC0-1.0",
       "topics": [
@@ -18480,12 +18555,12 @@ window.AWESOME_REPOS_DATA = {
         "desktop-app"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-04-28",
       "homepage": "https://git.io/macx"
     },
     {
-      "rankOrder": 745,
+      "rankOrder": 748,
       "full_name": "dair-ai/Mathematics-for-ML",
       "name": "Mathematics-for-ML",
       "owner": "dair-ai",
@@ -18493,8 +18568,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/dair-ai/Mathematics-for-ML",
       "description": "🧮  A collection of resources to learn mathematics for machine learning",
       "category": "AI in Education & Courses",
-      "stars": 6572,
-      "forks": 751,
+      "stars": 6573,
+      "forks": 752,
       "language": null,
       "license": null,
       "topics": [
@@ -18510,7 +18585,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 746,
+      "rankOrder": 749,
       "full_name": "dair-ai/ML-Notebooks",
       "name": "ML-Notebooks",
       "owner": "dair-ai",
@@ -18535,7 +18610,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 747,
+      "rankOrder": 750,
       "full_name": "rasbt/LLMs-from-scratch",
       "name": "LLMs-from-scratch",
       "owner": "rasbt",
@@ -18543,8 +18618,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/rasbt/LLMs-from-scratch",
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "category": "AI in Education & Courses",
-      "stars": 110804,
-      "forks": 17146,
+      "stars": 110861,
+      "forks": 17157,
       "language": "Jupyter Notebook",
       "license": "NOASSERTION",
       "topics": [
@@ -18563,7 +18638,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://amzn.to/4fqvn0D"
     },
     {
-      "rankOrder": 748,
+      "rankOrder": 751,
       "full_name": "pytorch/torchtitan",
       "name": "torchtitan",
       "owner": "pytorch",
@@ -18571,8 +18646,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/pytorch/torchtitan",
       "description": "A PyTorch native platform for training generative AI models",
       "category": "Large Language Models (LLMs)",
-      "stars": 6144,
-      "forks": 1185,
+      "stars": 6148,
+      "forks": 1187,
       "language": "Python",
       "license": "BSD-3-Clause",
       "topics": [],
@@ -18582,7 +18657,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 749,
+      "rankOrder": 752,
       "full_name": "meetpateltech/AI-Infinity",
       "name": "AI-Infinity",
       "owner": "meetpateltech",
@@ -18607,7 +18682,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://ai-infinity.vercel.app/"
     },
     {
-      "rankOrder": 750,
+      "rankOrder": 753,
       "full_name": "TMElyralab/MuseTalk",
       "name": "MuseTalk",
       "owner": "TMElyralab",
@@ -18615,8 +18690,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/TMElyralab/MuseTalk",
       "description": "MuseTalk: Real-Time High Quality Lip Synchorization with Latent Space Inpainting",
       "category": "Computer Vision & Image Generation",
-      "stars": 7422,
-      "forks": 1095,
+      "stars": 7423,
+      "forks": 1098,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -18629,7 +18704,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 751,
+      "rankOrder": 754,
       "full_name": "stanford-oval/storm",
       "name": "storm",
       "owner": "stanford-oval",
@@ -18637,7 +18712,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/stanford-oval/storm",
       "description": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 32109,
+      "stars": 32113,
       "forks": 3036,
       "language": "Python",
       "license": "MIT",
@@ -18657,7 +18732,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "http://storm.genie.stanford.edu"
     },
     {
-      "rankOrder": 752,
+      "rankOrder": 755,
       "full_name": "nilbuild/developer-roadmap",
       "name": "developer-roadmap",
       "owner": "nilbuild",
@@ -18665,8 +18740,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/nilbuild/developer-roadmap",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "category": "AI in Education & Courses",
-      "stars": 374832,
-      "forks": 45556,
+      "stars": 374869,
+      "forks": 45557,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "topics": [
@@ -18685,7 +18760,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://roadmap.sh"
     },
     {
-      "rankOrder": 753,
+      "rankOrder": 756,
       "full_name": "myshell-ai/OpenVoice",
       "name": "OpenVoice",
       "owner": "myshell-ai",
@@ -18693,7 +18768,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/myshell-ai/OpenVoice",
       "description": "Instant voice cloning by MIT and MyShell. Audio foundation model.",
       "category": "Speech & Audio (TTS, ASR, Music)",
-      "stars": 38514,
+      "stars": 38515,
       "forks": 4328,
       "language": "Python",
       "license": "MIT",
@@ -18709,7 +18784,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://research.myshell.ai/open-voice"
     },
     {
-      "rankOrder": 754,
+      "rankOrder": 757,
       "full_name": "TheAlgorithms/Python",
       "name": "Python",
       "owner": "TheAlgorithms",
@@ -18717,8 +18792,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/TheAlgorithms/Python",
       "description": "All Algorithms implemented in Python",
       "category": "AI in Education & Courses",
-      "stars": 227059,
-      "forks": 51417,
+      "stars": 227075,
+      "forks": 51415,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -18737,7 +18812,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://thealgorithms.github.io/Python/"
     },
     {
-      "rankOrder": 755,
+      "rankOrder": 758,
       "full_name": "xtekky/gpt4free",
       "name": "gpt4free",
       "owner": "xtekky",
@@ -18745,8 +18820,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/xtekky/gpt4free",
       "description": "The official gpt4free repository | various collection of powerful language models | opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3",
       "category": "Conversational AI & Chatbots",
-      "stars": 67282,
-      "forks": 13398,
+      "stars": 67283,
+      "forks": 13397,
       "language": "Python",
       "license": "GPL-3.0",
       "topics": [
@@ -18765,7 +18840,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://t.me/g4f_channel"
     },
     {
-      "rankOrder": 756,
+      "rankOrder": 759,
       "full_name": "Aider-AI/aider",
       "name": "aider",
       "owner": "Aider-AI",
@@ -18773,8 +18848,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Aider-AI/aider",
       "description": "aider is AI pair programming in your terminal",
       "category": "AI Automation & Workflow Tools",
-      "stars": 50656,
-      "forks": 5228,
+      "stars": 50670,
+      "forks": 5229,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -18793,7 +18868,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://aider.chat/"
     },
     {
-      "rankOrder": 757,
+      "rankOrder": 760,
       "full_name": "assafelovic/gpt-researcher",
       "name": "gpt-researcher",
       "owner": "assafelovic",
@@ -18801,8 +18876,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/assafelovic/gpt-researcher",
       "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 31419,
-      "forks": 4423,
+      "stars": 31432,
+      "forks": 4426,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -18816,12 +18891,12 @@ window.AWESOME_REPOS_DATA = {
         "python"
       ],
       "archived": false,
-      "pushed_at": "2026-12-27",
+      "pushed_at": "2026-12-31",
       "starred_at": "2024-04-22",
       "homepage": "https://gptr.dev"
     },
     {
-      "rankOrder": 758,
+      "rankOrder": 761,
       "full_name": "Comfy-Org/ComfyUI",
       "name": "ComfyUI",
       "owner": "Comfy-Org",
@@ -18829,8 +18904,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Comfy-Org/ComfyUI",
       "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
       "category": "Generative AI",
-      "stars": 154026,
-      "forks": 18630,
+      "stars": 154158,
+      "forks": 18657,
       "language": "Python",
       "license": "GPL-3.0",
       "topics": [
@@ -18847,7 +18922,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.comfy.org/"
     },
     {
-      "rankOrder": 759,
+      "rankOrder": 762,
       "full_name": "unslothai/unsloth",
       "name": "unsloth",
       "owner": "unslothai",
@@ -18855,8 +18930,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/unslothai/unsloth",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "category": "Large Language Models (LLMs)",
-      "stars": 86076,
-      "forks": 8085,
+      "stars": 86285,
+      "forks": 8105,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -18870,12 +18945,12 @@ window.AWESOME_REPOS_DATA = {
         "llama"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-04-22",
       "homepage": "https://unsloth.ai"
     },
     {
-      "rankOrder": 760,
+      "rankOrder": 763,
       "full_name": "crewAIInc/crewAI",
       "name": "crewAI",
       "owner": "crewAIInc",
@@ -18883,8 +18958,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/crewAIInc/crewAI",
       "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 62426,
-      "forks": 9720,
+      "stars": 62447,
+      "forks": 9728,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -18895,12 +18970,12 @@ window.AWESOME_REPOS_DATA = {
         "llms"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2024-04-22",
       "homepage": "https://crewai.com"
     },
     {
-      "rankOrder": 761,
+      "rankOrder": 764,
       "full_name": "meta-llama/PurpleLlama",
       "name": "PurpleLlama",
       "owner": "meta-llama",
@@ -18908,8 +18983,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/meta-llama/PurpleLlama",
       "description": "Set of tools to assess and improve LLM security.",
       "category": "AI Testing & Evaluation",
-      "stars": 4549,
-      "forks": 830,
+      "stars": 4551,
+      "forks": 832,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [],
@@ -18919,7 +18994,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 762,
+      "rankOrder": 765,
       "full_name": "hiyouga/LlamaFactory",
       "name": "LlamaFactory",
       "owner": "hiyouga",
@@ -18927,8 +19002,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/hiyouga/LlamaFactory",
       "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
       "category": "Natural Language Processing (NLP)",
-      "stars": 76758,
-      "forks": 9517,
+      "stars": 76762,
+      "forks": 9519,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -18947,7 +19022,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://llamafactory.readthedocs.io"
     },
     {
-      "rankOrder": 763,
+      "rankOrder": 766,
       "full_name": "openinterpreter/01",
       "name": "01",
       "owner": "openinterpreter",
@@ -18956,7 +19031,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "The #1 open-source voice interface for desktop, mobile, and ESP32 chips.",
       "category": "IoT & Edge AI",
       "stars": 5171,
-      "forks": 525,
+      "forks": 524,
       "language": "Python",
       "license": "AGPL-3.0",
       "topics": [],
@@ -18966,7 +19041,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://01.openinterpreter.com/"
     },
     {
-      "rankOrder": 764,
+      "rankOrder": 767,
       "full_name": "microsoft/promptflow",
       "name": "promptflow",
       "owner": "microsoft",
@@ -18974,7 +19049,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/promptflow",
       "description": "Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring.",
       "category": "Prompt Engineering",
-      "stars": 11305,
+      "stars": 11304,
       "forks": 1124,
       "language": "Python",
       "license": "MIT",
@@ -18994,7 +19069,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://microsoft.github.io/promptflow/"
     },
     {
-      "rankOrder": 765,
+      "rankOrder": 768,
       "full_name": "reflex-dev/reflex",
       "name": "reflex",
       "owner": "reflex-dev",
@@ -19002,8 +19077,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/reflex-dev/reflex",
       "description": "🕸️ Web apps in pure Python 🐍",
       "category": "AI UX/UI Design & Interaction",
-      "stars": 29128,
-      "forks": 1951,
+      "stars": 29132,
+      "forks": 1955,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -19017,12 +19092,12 @@ window.AWESOME_REPOS_DATA = {
         "gui"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-04-22",
       "homepage": "https://reflex.dev"
     },
     {
-      "rankOrder": 766,
+      "rankOrder": 769,
       "full_name": "langgenius/dify",
       "name": "dify",
       "owner": "langgenius",
@@ -19030,8 +19105,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "category": "AI Frameworks & Toolkits",
-      "stars": 164015,
-      "forks": 26069,
+      "stars": 164059,
+      "forks": 26082,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -19050,7 +19125,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://dify.ai"
     },
     {
-      "rankOrder": 767,
+      "rankOrder": 770,
       "full_name": "stas00/ml-engineering",
       "name": "ml-engineering",
       "owner": "stas00",
@@ -19058,7 +19133,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/stas00/ml-engineering",
       "description": "Machine Learning Engineering Open Book",
       "category": "LLMOps & Deployment",
-      "stars": 19918,
+      "stars": 19920,
       "forks": 1340,
       "language": "Python",
       "license": "CC-BY-SA-4.0",
@@ -19073,12 +19148,12 @@ window.AWESOME_REPOS_DATA = {
         "machine-learning-engineering"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2024-03-20",
       "homepage": "https://stasosphere.com/machine-learning/"
     },
     {
-      "rankOrder": 768,
+      "rankOrder": 771,
       "full_name": "e-johnstonn/SalesCopilot",
       "name": "SalesCopilot",
       "owner": "e-johnstonn",
@@ -19100,7 +19175,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 769,
+      "rankOrder": 772,
       "full_name": "LargeWorldModel/LWM",
       "name": "LWM",
       "owner": "LargeWorldModel",
@@ -19119,7 +19194,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://largeworldmodel.github.io/"
     },
     {
-      "rankOrder": 770,
+      "rankOrder": 773,
       "full_name": "microsoft/IoT-For-Beginners",
       "name": "IoT-For-Beginners",
       "owner": "microsoft",
@@ -19127,7 +19202,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/IoT-For-Beginners",
       "description": "12 Weeks, 24 Lessons, IoT for All!",
       "category": "IoT & Edge AI",
-      "stars": 17263,
+      "stars": 17265,
       "forks": 2978,
       "language": "Jupyter Notebook",
       "license": "MIT",
@@ -19147,7 +19222,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 771,
+      "rankOrder": 774,
       "full_name": "microsoft/iot-curriculum",
       "name": "iot-curriculum",
       "owner": "microsoft",
@@ -19175,7 +19250,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 772,
+      "rankOrder": 775,
       "full_name": "microsoft/muzic",
       "name": "muzic",
       "owner": "microsoft",
@@ -19199,7 +19274,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 773,
+      "rankOrder": 776,
       "full_name": "deepspeedai/DeepSpeed",
       "name": "DeepSpeed",
       "owner": "deepspeedai",
@@ -19207,8 +19282,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/deepspeedai/DeepSpeed",
       "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
       "category": "AI Frameworks & Toolkits",
-      "stars": 43531,
-      "forks": 5166,
+      "stars": 43533,
+      "forks": 5167,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -19222,12 +19297,12 @@ window.AWESOME_REPOS_DATA = {
         "mixture-of-experts"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2024-02-11",
       "homepage": "https://www.deepspeed.ai/"
     },
     {
-      "rankOrder": 774,
+      "rankOrder": 777,
       "full_name": "metavoiceio/metavoice-src",
       "name": "metavoice-src",
       "owner": "metavoiceio",
@@ -19255,7 +19330,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://themetavoice.xyz/"
     },
     {
-      "rankOrder": 775,
+      "rankOrder": 778,
       "full_name": "PacktPublishing/Artificial-Intelligence-for-IoT-Cookbook",
       "name": "Artificial-Intelligence-for-IoT-Cookbook",
       "owner": "PacktPublishing",
@@ -19274,7 +19349,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 776,
+      "rankOrder": 779,
       "full_name": "business-science/cheatsheets",
       "name": "cheatsheets",
       "owner": "business-science",
@@ -19293,7 +19368,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 777,
+      "rankOrder": 780,
       "full_name": "camoverride/lit",
       "name": "lit",
       "owner": "camoverride",
@@ -19320,7 +19395,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 778,
+      "rankOrder": 781,
       "full_name": "quqxui/Awesome-LLM4IE-Papers",
       "name": "Awesome-LLM4IE-Papers",
       "owner": "quqxui",
@@ -19348,7 +19423,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://arxiv.org/abs/2312.17617"
     },
     {
-      "rankOrder": 779,
+      "rankOrder": 782,
       "full_name": "aurelio-labs/semantic-router",
       "name": "semantic-router",
       "owner": "aurelio-labs",
@@ -19370,12 +19445,12 @@ window.AWESOME_REPOS_DATA = {
         "nlp"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2024-01-03",
       "homepage": "https://www.aurelio.ai/semantic-router"
     },
     {
-      "rankOrder": 780,
+      "rankOrder": 783,
       "full_name": "Zoeyyao27/CoT-Igniting-Agent",
       "name": "CoT-Igniting-Agent",
       "owner": "Zoeyyao27",
@@ -19394,7 +19469,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://arxiv.org/pdf/2311.11797.pdf"
     },
     {
-      "rankOrder": 781,
+      "rankOrder": 784,
       "full_name": "AppFlowy-IO/AppFlowy",
       "name": "AppFlowy",
       "owner": "AppFlowy-IO",
@@ -19402,8 +19477,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/AppFlowy-IO/AppFlowy",
       "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "category": "Knowledge Management & Graphs",
-      "stars": 81115,
-      "forks": 6557,
+      "stars": 81141,
+      "forks": 6556,
       "language": "Dart",
       "license": "AGPL-3.0",
       "topics": [
@@ -19422,7 +19497,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://appflowy.com"
     },
     {
-      "rankOrder": 782,
+      "rankOrder": 785,
       "full_name": "openai/openai-cookbook",
       "name": "openai-cookbook",
       "owner": "openai",
@@ -19430,8 +19505,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/openai/openai-cookbook",
       "description": "Examples and guides for using the OpenAI API",
       "category": "AI in Education & Courses",
-      "stars": 78861,
-      "forks": 13261,
+      "stars": 78894,
+      "forks": 13264,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -19445,7 +19520,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://cookbook.openai.com"
     },
     {
-      "rankOrder": 783,
+      "rankOrder": 786,
       "full_name": "ggml-org/whisper.cpp",
       "name": "whisper.cpp",
       "owner": "ggml-org",
@@ -19453,8 +19528,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ggml-org/whisper.cpp",
       "description": "Port of OpenAI's Whisper model in C/C++",
       "category": "Speech & Audio (TTS, ASR, Music)",
-      "stars": 56608,
-      "forks": 6481,
+      "stars": 56641,
+      "forks": 6486,
       "language": "C++",
       "license": "MIT",
       "topics": [
@@ -19471,7 +19546,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 784,
+      "rankOrder": 787,
       "full_name": "microsoft/generative-ai-for-beginners",
       "name": "generative-ai-for-beginners",
       "owner": "microsoft",
@@ -19479,8 +19554,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/generative-ai-for-beginners",
       "description": "21 Lessons, Get Started Building with Generative AI",
       "category": "AI in Education & Courses",
-      "stars": 126299,
-      "forks": 68306,
+      "stars": 126332,
+      "forks": 68320,
       "language": "Jupyter Notebook",
       "license": "MIT",
       "topics": [
@@ -19499,7 +19574,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 785,
+      "rankOrder": 788,
       "full_name": "public-apis/public-apis",
       "name": "public-apis",
       "owner": "public-apis",
@@ -19507,8 +19582,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/public-apis/public-apis",
       "description": "A collective list of free APIs",
       "category": "Awesome Lists & Aggregators",
-      "stars": 507444,
-      "forks": 58088,
+      "stars": 507648,
+      "forks": 58145,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -19527,7 +19602,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo"
     },
     {
-      "rankOrder": 786,
+      "rankOrder": 789,
       "full_name": "Hannibal046/Awesome-LLM",
       "name": "Awesome-LLM",
       "owner": "Hannibal046",
@@ -19535,8 +19610,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Hannibal046/Awesome-LLM",
       "description": "Awesome-LLM: a curated list of Large Language Model",
       "category": "Awesome Lists & Aggregators",
-      "stars": 27577,
-      "forks": 2847,
+      "stars": 27578,
+      "forks": 2851,
       "language": null,
       "license": "CC0-1.0",
       "topics": [],
@@ -19546,7 +19621,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 787,
+      "rankOrder": 790,
       "full_name": "tensorchord/Awesome-LLMOps",
       "name": "Awesome-LLMOps",
       "owner": "tensorchord",
@@ -19555,7 +19630,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "An awesome & curated list of best LLMOps tools for developers",
       "category": "Awesome Lists & Aggregators",
       "stars": 5999,
-      "forks": 1676,
+      "forks": 1684,
       "language": "Shell",
       "license": "CC0-1.0",
       "topics": [
@@ -19570,7 +19645,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 788,
+      "rankOrder": 791,
       "full_name": "microsoft/AI-For-Beginners",
       "name": "AI-For-Beginners",
       "owner": "microsoft",
@@ -19578,8 +19653,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/AI-For-Beginners",
       "description": "12 Weeks, 24 Lessons, AI for All!",
       "category": "AI in Education & Courses",
-      "stars": 72348,
-      "forks": 14199,
+      "stars": 72370,
+      "forks": 14204,
       "language": "Jupyter Notebook",
       "license": "MIT",
       "topics": [
@@ -19598,7 +19673,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 789,
+      "rankOrder": 792,
       "full_name": "microsoft/autogen",
       "name": "autogen",
       "owner": "microsoft",
@@ -19606,8 +19681,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/autogen",
       "description": "A programming framework for agentic AI",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 62032,
-      "forks": 9485,
+      "stars": 62031,
+      "forks": 9487,
       "language": "Python",
       "license": "CC-BY-4.0",
       "topics": [
@@ -19626,7 +19701,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://microsoft.github.io/autogen/"
     },
     {
-      "rankOrder": 790,
+      "rankOrder": 793,
       "full_name": "guardrails-ai/guardrails",
       "name": "guardrails",
       "owner": "guardrails-ai",
@@ -19634,7 +19709,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/guardrails-ai/guardrails",
       "description": "Adding guardrails to large language models.",
       "category": "AI Testing & Evaluation",
-      "stars": 7728,
+      "stars": 7729,
       "forks": 779,
       "language": "Python",
       "license": "Apache-2.0",
@@ -19651,7 +19726,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.guardrailsai.com/docs"
     },
     {
-      "rankOrder": 791,
+      "rankOrder": 794,
       "full_name": "langchain-ai/opengpts",
       "name": "opengpts",
       "owner": "langchain-ai",
@@ -19659,7 +19734,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/langchain-ai/opengpts",
       "description": "Open-source platform creating a customizable experience similar to OpenAI GPTs and Assistants API.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 6685,
+      "stars": 6684,
       "forks": 881,
       "language": "Rich Text Format",
       "license": "MIT",
@@ -19670,7 +19745,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 792,
+      "rankOrder": 795,
       "full_name": "gkamradt/langchain-tutorials",
       "name": "langchain-tutorials",
       "owner": "gkamradt",
@@ -19689,7 +19764,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 793,
+      "rankOrder": 796,
       "full_name": "tjunlp-lab/Awesome-LLMs-Evaluation-Papers",
       "name": "Awesome-LLMs-Evaluation-Papers",
       "owner": "tjunlp-lab",
@@ -19708,7 +19783,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 794,
+      "rankOrder": 797,
       "full_name": "langchain-ai/langchain",
       "name": "langchain",
       "owner": "langchain-ai",
@@ -19716,8 +19791,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/langchain-ai/langchain",
       "description": "The agent engineering platform.",
       "category": "AI Frameworks & Toolkits",
-      "stars": 151381,
-      "forks": 25423,
+      "stars": 151416,
+      "forks": 25429,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -19731,12 +19806,12 @@ window.AWESOME_REPOS_DATA = {
         "framework"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2023-11-01",
       "homepage": "https://docs.langchain.com/langchain/"
     },
     {
-      "rankOrder": 795,
+      "rankOrder": 798,
       "full_name": "IvanReznikov/DataVerse",
       "name": "DataVerse",
       "owner": "IvanReznikov",
@@ -19755,7 +19830,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.linkedin.com/in/reznikovivan/"
     },
     {
-      "rankOrder": 796,
+      "rankOrder": 799,
       "full_name": "trimstray/the-book-of-secret-knowledge",
       "name": "the-book-of-secret-knowledge",
       "owner": "trimstray",
@@ -19763,8 +19838,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
       "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 270394,
-      "forks": 15253,
+      "stars": 270693,
+      "forks": 15258,
       "language": null,
       "license": "MIT",
       "topics": [
@@ -19783,7 +19858,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 797,
+      "rankOrder": 800,
       "full_name": "sindresorhus/awesome",
       "name": "awesome",
       "owner": "sindresorhus",
@@ -19791,8 +19866,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/sindresorhus/awesome",
       "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
       "category": "Awesome Lists & Aggregators",
-      "stars": 561590,
-      "forks": 39452,
+      "stars": 562097,
+      "forks": 39466,
       "language": null,
       "license": "CC0-1.0",
       "topics": [
@@ -19808,7 +19883,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 798,
+      "rankOrder": 801,
       "full_name": "OpenBMB/ChatDev",
       "name": "ChatDev",
       "owner": "OpenBMB",
@@ -19817,7 +19892,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration",
       "category": "AI Agents & Multi-Agent Systems",
       "stars": 35023,
-      "forks": 4381,
+      "forks": 4377,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [],
@@ -19827,7 +19902,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://arxiv.org/abs/2307.07924"
     },
     {
-      "rankOrder": 799,
+      "rankOrder": 802,
       "full_name": "Pythagora-io/gpt-pilot",
       "name": "gpt-pilot",
       "owner": "Pythagora-io",
@@ -19835,7 +19910,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Pythagora-io/gpt-pilot",
       "description": "The first real AI developer",
       "category": "AI Automation & Workflow Tools",
-      "stars": 33603,
+      "stars": 33601,
       "forks": 3428,
       "language": "Python",
       "license": "NOASSERTION",
@@ -19853,7 +19928,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 800,
+      "rankOrder": 803,
       "full_name": "fastai/lm-hackers",
       "name": "lm-hackers",
       "owner": "fastai",
@@ -19872,7 +19947,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://fastai.github.io/lm-hackers/lm-hackers.html"
     },
     {
-      "rankOrder": 801,
+      "rankOrder": 804,
       "full_name": "aiwaves-cn/agents",
       "name": "agents",
       "owner": "aiwaves-cn",
@@ -19895,7 +19970,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 802,
+      "rankOrder": 805,
       "full_name": "soulmachine/machine-learning-cheat-sheet",
       "name": "machine-learning-cheat-sheet",
       "owner": "soulmachine",
@@ -19914,7 +19989,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "http://soulmachine.me"
     },
     {
-      "rankOrder": 803,
+      "rankOrder": 806,
       "full_name": "openinterpreter/openinterpreter",
       "name": "openinterpreter",
       "owner": "openinterpreter",
@@ -19922,8 +19997,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/openinterpreter/openinterpreter",
       "description": "Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or your own provider.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 69166,
-      "forks": 5960,
+      "stars": 69174,
+      "forks": 5961,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -19941,7 +20016,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.openinterpreter.com/"
     },
     {
-      "rankOrder": 804,
+      "rankOrder": 807,
       "full_name": "SeungyounShin/Llama2-Code-Interpreter",
       "name": "Llama2-Code-Interpreter",
       "owner": "SeungyounShin",
@@ -19965,7 +20040,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 805,
+      "rankOrder": 808,
       "full_name": "kenjihiranabe/The-Art-of-Linear-Algebra",
       "name": "The-Art-of-Linear-Algebra",
       "owner": "kenjihiranabe",
@@ -19984,7 +20059,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 806,
+      "rankOrder": 809,
       "full_name": "Significant-Gravitas/AutoGPT",
       "name": "AutoGPT",
       "owner": "Significant-Gravitas",
@@ -19992,8 +20067,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
       "category": "AI Agents & Multi-Agent Systems",
-      "stars": 188836,
-      "forks": 45746,
+      "stars": 188858,
+      "forks": 45740,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -20007,12 +20082,12 @@ window.AWESOME_REPOS_DATA = {
         "automation"
       ],
       "archived": false,
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "starred_at": "2023-04-05",
       "homepage": "https://agpt.co"
     },
     {
-      "rankOrder": 807,
+      "rankOrder": 810,
       "full_name": "twitter/the-algorithm",
       "name": "the-algorithm",
       "owner": "twitter",
@@ -20020,8 +20095,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/twitter/the-algorithm",
       "description": "Source code for the X Recommendation Algorithm",
       "category": "Machine Learning (Traditional)",
-      "stars": 74162,
-      "forks": 13191,
+      "stars": 74163,
+      "forks": 13190,
       "language": "Scala",
       "license": "AGPL-3.0",
       "topics": [],
@@ -20031,7 +20106,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://blog.twitter.com/engineering/en_us/topics/open-source/2023/twitter-recommendation-algorithm"
     },
     {
-      "rankOrder": 808,
+      "rankOrder": 811,
       "full_name": "tatsu-lab/stanford_alpaca",
       "name": "stanford_alpaca",
       "owner": "tatsu-lab",
@@ -20039,8 +20114,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/tatsu-lab/stanford_alpaca",
       "description": "Code and documentation to train Stanford's Alpaca models, and generate the data.",
       "category": "Large Language Models (LLMs)",
-      "stars": 30210,
-      "forks": 3938,
+      "stars": 30211,
+      "forks": 3939,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -20054,7 +20129,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://crfm.stanford.edu/2023/03/13/alpaca.html"
     },
     {
-      "rankOrder": 809,
+      "rankOrder": 812,
       "full_name": "microsoft/semantic-kernel",
       "name": "semantic-kernel",
       "owner": "microsoft",
@@ -20062,7 +20137,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/microsoft/semantic-kernel",
       "description": "Integrate cutting-edge LLM technology quickly and easily into your apps",
       "category": "AI Frameworks & Toolkits",
-      "stars": 28924,
+      "stars": 28928,
       "forks": 4950,
       "language": "C#",
       "license": "MIT",
@@ -20079,7 +20154,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://aka.ms/semantic-kernel"
     },
     {
-      "rankOrder": 810,
+      "rankOrder": 813,
       "full_name": "mayooear/ai-pdf-chatbot-langchain",
       "name": "ai-pdf-chatbot-langchain",
       "owner": "mayooear",
@@ -20087,7 +20162,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/mayooear/ai-pdf-chatbot-langchain",
       "description": "AI PDF chatbot agent built with LangChain & LangGraph",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 16555,
+      "stars": 16557,
       "forks": 3216,
       "language": "TypeScript",
       "license": "MIT",
@@ -20107,7 +20182,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.youtube.com/watch?v=OF6SolDiEwU"
     },
     {
-      "rankOrder": 811,
+      "rankOrder": 814,
       "full_name": "togethercomputer/OpenChatKit",
       "name": "OpenChatKit",
       "owner": "togethercomputer",
@@ -20115,7 +20190,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/togethercomputer/OpenChatKit",
       "description": "Open-source toolkit and base models for building specialized and general-purpose chat applications.",
       "category": "Large Language Models (LLMs)",
-      "stars": 8965,
+      "stars": 8966,
       "forks": 986,
       "language": "Python",
       "license": "Apache-2.0",
@@ -20126,7 +20201,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 812,
+      "rankOrder": 815,
       "full_name": "openai/evals",
       "name": "evals",
       "owner": "openai",
@@ -20134,8 +20209,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/openai/evals",
       "description": "Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.",
       "category": "AI Testing & Evaluation",
-      "stars": 20041,
-      "forks": 3166,
+      "stars": 20049,
+      "forks": 3169,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [],
@@ -20145,7 +20220,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 813,
+      "rankOrder": 816,
       "full_name": "run-llama/llama_index",
       "name": "llama_index",
       "owner": "run-llama",
@@ -20153,8 +20228,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/run-llama/llama_index",
       "description": "LlamaIndex is the document processing platform for AI",
       "category": "Retrieval-Augmented Generation (RAG)",
-      "stars": 53416,
-      "forks": 8967,
+      "stars": 53423,
+      "forks": 8971,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -20173,7 +20248,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://developers.llamaindex.ai"
     },
     {
-      "rankOrder": 814,
+      "rankOrder": 817,
       "full_name": "chenfei-wu/TaskMatrix",
       "name": "TaskMatrix",
       "owner": "chenfei-wu",
@@ -20181,7 +20256,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/chenfei-wu/TaskMatrix",
       "description": "Visual ChatGPT connecting conversational LLMs with visual foundation models.",
       "category": "Computer Vision & Image Generation",
-      "stars": 33837,
+      "stars": 33835,
       "forks": 3162,
       "language": "Python",
       "license": "NOASSERTION",
@@ -20192,7 +20267,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 815,
+      "rankOrder": 818,
       "full_name": "princeton-nlp/PURE",
       "name": "PURE",
       "owner": "princeton-nlp",
@@ -20214,7 +20289,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 816,
+      "rankOrder": 819,
       "full_name": "arnabbiswas1/kaggle_pipeline_tps_aug_22",
       "name": "kaggle_pipeline_tps_aug_22",
       "owner": "arnabbiswas1",
@@ -20233,7 +20308,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 817,
+      "rankOrder": 820,
       "full_name": "doccano/doccano",
       "name": "doccano",
       "owner": "doccano",
@@ -20241,7 +20316,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/doccano/doccano",
       "description": "Open source annotation tool for machine learning practitioners.",
       "category": "AI Frameworks & Toolkits",
-      "stars": 10835,
+      "stars": 10836,
       "forks": 1818,
       "language": "Python",
       "license": "MIT",
@@ -20261,7 +20336,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 818,
+      "rankOrder": 821,
       "full_name": "alirezamika/autoscraper",
       "name": "autoscraper",
       "owner": "alirezamika",
@@ -20269,8 +20344,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/alirezamika/autoscraper",
       "description": "A Smart, Automatic, Fast and Lightweight Web Scraper for Python",
       "category": "Web Scraping & Automation",
-      "stars": 8181,
-      "forks": 850,
+      "stars": 8183,
+      "forks": 851,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -20289,7 +20364,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 819,
+      "rankOrder": 822,
       "full_name": "brandonrobertz/autoscrape-py",
       "name": "autoscrape-py",
       "owner": "brandonrobertz",
@@ -20313,7 +20388,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 820,
+      "rankOrder": 823,
       "full_name": "codertimo/BERT-pytorch",
       "name": "BERT-pytorch",
       "owner": "codertimo",
@@ -20338,7 +20413,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 821,
+      "rankOrder": 824,
       "full_name": "google-research/bert",
       "name": "bert",
       "owner": "google-research",
@@ -20346,8 +20421,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/google-research/bert",
       "description": "TensorFlow code and pre-trained models for BERT",
       "category": "Natural Language Processing (NLP)",
-      "stars": 39989,
-      "forks": 9613,
+      "stars": 39988,
+      "forks": 9612,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -20363,7 +20438,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://arxiv.org/abs/1810.04805"
     },
     {
-      "rankOrder": 822,
+      "rankOrder": 825,
       "full_name": "nlp-with-transformers/notebooks",
       "name": "notebooks",
       "owner": "nlp-with-transformers",
@@ -20382,7 +20457,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://transformersbook.com/"
     },
     {
-      "rankOrder": 823,
+      "rankOrder": 826,
       "full_name": "lucidrains/vit-pytorch",
       "name": "vit-pytorch",
       "owner": "lucidrains",
@@ -20390,8 +20465,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/lucidrains/vit-pytorch",
       "description": "Implementation of Vision Transformer, a simple way to achieve SOTA in vision classification with only a single transformer encoder, in Pytorch",
       "category": "Computer Vision & Image Generation",
-      "stars": 25612,
-      "forks": 3489,
+      "stars": 25610,
+      "forks": 3490,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -20407,7 +20482,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 824,
+      "rankOrder": 827,
       "full_name": "wintests/pytestDemo",
       "name": "pytestDemo",
       "owner": "wintests",
@@ -20426,7 +20501,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 825,
+      "rankOrder": 828,
       "full_name": "realpython/python-guide",
       "name": "python-guide",
       "owner": "realpython",
@@ -20435,7 +20510,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Python best practices guidebook, written for humans.",
       "category": "AI in Education & Courses",
       "stars": 29987,
-      "forks": 5866,
+      "forks": 5865,
       "language": "Batchfile",
       "license": "NOASSERTION",
       "topics": [
@@ -20449,7 +20524,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://docs.python-guide.org"
     },
     {
-      "rankOrder": 826,
+      "rankOrder": 829,
       "full_name": "vinta/awesome-python",
       "name": "awesome-python",
       "owner": "vinta",
@@ -20457,8 +20532,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/vinta/awesome-python",
       "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
       "category": "Awesome Lists & Aggregators",
-      "stars": 343718,
-      "forks": 29286,
+      "stars": 343943,
+      "forks": 29288,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -20470,12 +20545,12 @@ window.AWESOME_REPOS_DATA = {
         "python-tools"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2021-07-16",
       "homepage": "https://awesome-python.com/"
     },
     {
-      "rankOrder": 827,
+      "rankOrder": 830,
       "full_name": "docker-library/python",
       "name": "python",
       "owner": "docker-library",
@@ -20483,7 +20558,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/docker-library/python",
       "description": "Docker Official Image packaging for Python",
       "category": "DevOps & Cloud Infrastructure",
-      "stars": 2804,
+      "stars": 2805,
       "forks": 1108,
       "language": "Dockerfile",
       "license": "MIT",
@@ -20494,7 +20569,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.python.org/"
     },
     {
-      "rankOrder": 828,
+      "rankOrder": 831,
       "full_name": "geekcomputers/Python",
       "name": "Python",
       "owner": "geekcomputers",
@@ -20502,7 +20577,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/geekcomputers/Python",
       "description": "My Python Examples",
       "category": "AI in Education & Courses",
-      "stars": 35554,
+      "stars": 35548,
       "forks": 12918,
       "language": "Python",
       "license": "MIT",
@@ -20513,7 +20588,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "http://www.thegeekblog.co.uk"
     },
     {
-      "rankOrder": 829,
+      "rankOrder": 832,
       "full_name": "vopani/datatableton",
       "name": "datatableton",
       "owner": "vopani",
@@ -20538,7 +20613,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 830,
+      "rankOrder": 833,
       "full_name": "chiphuyen/ml-interviews-book",
       "name": "ml-interviews-book",
       "owner": "chiphuyen",
@@ -20546,7 +20621,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/chiphuyen/ml-interviews-book",
       "description": "https://huyenchip.com/ml-interviews-book/",
       "category": "AI in Education & Courses",
-      "stars": 4854,
+      "stars": 4856,
       "forks": 691,
       "language": "HTML",
       "license": null,
@@ -20557,7 +20632,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 831,
+      "rankOrder": 834,
       "full_name": "yzhao062/anomaly-detection-resources",
       "name": "anomaly-detection-resources",
       "owner": "yzhao062",
@@ -20565,8 +20640,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/yzhao062/anomaly-detection-resources",
       "description": "Learn anomaly detection with books, courses, papers, datasets, and software, including work on large language models and AI agents.",
       "category": "Awesome Lists & Aggregators",
-      "stars": 9480,
-      "forks": 1797,
+      "stars": 9481,
+      "forks": 1798,
       "language": "Python",
       "license": "AGPL-3.0",
       "topics": [
@@ -20585,7 +20660,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://viterbi-web.usc.edu/~yzhao010/#anomaly-detection"
     },
     {
-      "rankOrder": 832,
+      "rankOrder": 835,
       "full_name": "Netflix/vizceral",
       "name": "vizceral",
       "owner": "Netflix",
@@ -20610,7 +20685,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 833,
+      "rankOrder": 836,
       "full_name": "trekhleb/homemade-machine-learning",
       "name": "homemade-machine-learning",
       "owner": "trekhleb",
@@ -20618,7 +20693,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/trekhleb/homemade-machine-learning",
       "description": "🤖 Python examples of popular machine learning algorithms with interactive Jupyter demos and math being explained",
       "category": "Machine Learning (Traditional)",
-      "stars": 24877,
+      "stars": 24879,
       "forks": 4165,
       "language": "Jupyter Notebook",
       "license": "MIT",
@@ -20637,7 +20712,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 834,
+      "rankOrder": 837,
       "full_name": "the-full-stack/course-gitbook",
       "name": "course-gitbook",
       "owner": "the-full-stack",
@@ -20659,7 +20734,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://fall2019.fullstackdeeplearning.com"
     },
     {
-      "rankOrder": 835,
+      "rankOrder": 838,
       "full_name": "cpapadimitriou/Click-Through-Rate-prediction",
       "name": "Click-Through-Rate-prediction",
       "owner": "cpapadimitriou",
@@ -20678,7 +20753,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 836,
+      "rankOrder": 839,
       "full_name": "nicolargo/glances",
       "name": "glances",
       "owner": "nicolargo",
@@ -20686,8 +20761,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/nicolargo/glances",
       "description": "Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems.",
       "category": "Productivity & Developer Tools",
-      "stars": 34173,
-      "forks": 1914,
+      "stars": 34181,
+      "forks": 1922,
       "language": "Python",
       "license": "NOASSERTION",
       "topics": [
@@ -20701,12 +20776,12 @@ window.AWESOME_REPOS_DATA = {
         "web"
       ],
       "archived": false,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "starred_at": "2021-01-24",
       "homepage": "http://nicolargo.github.io/glances/"
     },
     {
-      "rankOrder": 837,
+      "rankOrder": 840,
       "full_name": "Developer-Y/cs-video-courses",
       "name": "cs-video-courses",
       "owner": "Developer-Y",
@@ -20714,8 +20789,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/Developer-Y/cs-video-courses",
       "description": "List of Computer Science courses with video lectures.",
       "category": "AI in Education & Courses",
-      "stars": 85298,
-      "forks": 11669,
+      "stars": 85303,
+      "forks": 11668,
       "language": null,
       "license": null,
       "topics": [
@@ -20734,7 +20809,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 838,
+      "rankOrder": 841,
       "full_name": "dair-ai/ml-visuals",
       "name": "ml-visuals",
       "owner": "dair-ai",
@@ -20759,7 +20834,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 839,
+      "rankOrder": 842,
       "full_name": "anukchat/cassava_leaf_classifier",
       "name": "cassava_leaf_classifier",
       "owner": "anukchat",
@@ -20786,7 +20861,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 840,
+      "rankOrder": 843,
       "full_name": "jabertuhin/image-classification-api",
       "name": "image-classification-api",
       "owner": "jabertuhin",
@@ -20809,7 +20884,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 841,
+      "rankOrder": 844,
       "full_name": "anukchat/face-watcher",
       "name": "face-watcher",
       "owner": "anukchat",
@@ -20828,7 +20903,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 842,
+      "rankOrder": 845,
       "full_name": "abhishekkrthakur/tez",
       "name": "tez",
       "owner": "abhishekkrthakur",
@@ -20853,7 +20928,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 843,
+      "rankOrder": 846,
       "full_name": "EthicalML/awesome-production-machine-learning",
       "name": "awesome-production-machine-learning",
       "owner": "EthicalML",
@@ -20861,7 +20936,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/EthicalML/awesome-production-machine-learning",
       "description": "A curated list of awesome open source libraries to deploy, monitor, version and scale your machine learning",
       "category": "Awesome Lists & Aggregators",
-      "stars": 21201,
+      "stars": 21206,
       "forks": 2634,
       "language": null,
       "license": "MIT",
@@ -20881,7 +20956,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://ethicalml.github.io/awesome-production-machine-learning"
     },
     {
-      "rankOrder": 844,
+      "rankOrder": 847,
       "full_name": "dair-ai/d2l-study-group",
       "name": "d2l-study-group",
       "owner": "dair-ai",
@@ -20900,7 +20975,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 845,
+      "rankOrder": 848,
       "full_name": "qubvel-org/segmentation_models.pytorch",
       "name": "segmentation_models.pytorch",
       "owner": "qubvel-org",
@@ -20908,8 +20983,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/qubvel-org/segmentation_models.pytorch",
       "description": "Semantic segmentation models with 500+ pretrained convolutional and transformer-based backbones.",
       "category": "Computer Vision & Image Generation",
-      "stars": 11853,
-      "forks": 1867,
+      "stars": 11852,
+      "forks": 1868,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -20923,12 +20998,12 @@ window.AWESOME_REPOS_DATA = {
         "imagenet"
       ],
       "archived": false,
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2027-01-01",
       "starred_at": "2020-10-08",
       "homepage": "https://smp.readthedocs.io/"
     },
     {
-      "rankOrder": 846,
+      "rankOrder": 849,
       "full_name": "john-smilga/gatsby-strapi-portfolio-site-2020",
       "name": "gatsby-strapi-portfolio-site-2020",
       "owner": "john-smilga",
@@ -20947,7 +21022,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 847,
+      "rankOrder": 850,
       "full_name": "tbakerx/react-resume-template",
       "name": "react-resume-template",
       "owner": "tbakerx",
@@ -20955,8 +21030,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/tbakerx/react-resume-template",
       "description": "A personal resume website template built with React.js, Typescript, Next.js, and styled with Tailwind css",
       "category": "Productivity & Developer Tools",
-      "stars": 2148,
-      "forks": 1588,
+      "stars": 2147,
+      "forks": 1587,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -20975,7 +21050,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://reactresume.com"
     },
     {
-      "rankOrder": 848,
+      "rankOrder": 851,
       "full_name": "mldangelo/personal-site",
       "name": "personal-site",
       "owner": "mldangelo",
@@ -21003,7 +21078,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://mldangelo.com"
     },
     {
-      "rankOrder": 849,
+      "rankOrder": 852,
       "full_name": "imfing/vuepress-homepage",
       "name": "vuepress-homepage",
       "owner": "imfing",
@@ -21030,7 +21105,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://vuepress-homepage.netlify.com"
     },
     {
-      "rankOrder": 850,
+      "rankOrder": 853,
       "full_name": "hugo-themes/toha",
       "name": "toha",
       "owner": "hugo-themes",
@@ -21058,7 +21133,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://portfolio.hugo-themes.com"
     },
     {
-      "rankOrder": 851,
+      "rankOrder": 854,
       "full_name": "chrisbobbe/jekyll-theme-prologue",
       "name": "jekyll-theme-prologue",
       "owner": "chrisbobbe",
@@ -21084,7 +21159,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://chrisbobbe.github.io/jekyll-theme-prologue/"
     },
     {
-      "rankOrder": 852,
+      "rankOrder": 855,
       "full_name": "bloominstituteoftechnology/portfolio-website",
       "name": "portfolio-website",
       "owner": "bloominstituteoftechnology",
@@ -21103,7 +21178,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 853,
+      "rankOrder": 856,
       "full_name": "StartBootstrap/startbootstrap-freelancer",
       "name": "startbootstrap-freelancer",
       "owner": "StartBootstrap",
@@ -21131,7 +21206,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://startbootstrap.com/theme/freelancer/"
     },
     {
-      "rankOrder": 854,
+      "rankOrder": 857,
       "full_name": "oleg-agapov/oleg-agapov.github.io",
       "name": "oleg-agapov.github.io",
       "owner": "oleg-agapov",
@@ -21150,7 +21225,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://olegagapov.com"
     },
     {
-      "rankOrder": 855,
+      "rankOrder": 858,
       "full_name": "tbaltrushaitis/cv",
       "name": "cv",
       "owner": "tbaltrushaitis",
@@ -21178,7 +21253,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "http://bit.ly/tomascv"
     },
     {
-      "rankOrder": 856,
+      "rankOrder": 859,
       "full_name": "yousinix/portfolYOU",
       "name": "portfolYOU",
       "owner": "yousinix",
@@ -21205,7 +21280,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://yousinix.github.io/portfolYOU"
     },
     {
-      "rankOrder": 857,
+      "rankOrder": 860,
       "full_name": "jarrekk/Jalpc",
       "name": "Jalpc",
       "owner": "jarrekk",
@@ -21233,7 +21308,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://jarrekk.github.io/Jalpc/"
     },
     {
-      "rankOrder": 858,
+      "rankOrder": 861,
       "full_name": "AakashKumarNain/annotated_research_papers",
       "name": "annotated_research_papers",
       "owner": "AakashKumarNain",
@@ -21258,7 +21333,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 859,
+      "rankOrder": 862,
       "full_name": "thiagodp/concordialang",
       "name": "concordialang",
       "owner": "thiagodp",
@@ -21286,7 +21361,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://concordialang.org"
     },
     {
-      "rankOrder": 860,
+      "rankOrder": 863,
       "full_name": "abhishekkrthakur/colabcode",
       "name": "colabcode",
       "owner": "abhishekkrthakur",
@@ -21294,7 +21369,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/abhishekkrthakur/colabcode",
       "description": "Run VSCode (codeserver) on Google Colab or Kaggle Notebooks",
       "category": "Productivity & Developer Tools",
-      "stars": 2159,
+      "stars": 2157,
       "forks": 278,
       "language": "Python",
       "license": "MIT",
@@ -21305,7 +21380,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 861,
+      "rankOrder": 864,
       "full_name": "ritchieng/the-incredible-pytorch",
       "name": "the-incredible-pytorch",
       "owner": "ritchieng",
@@ -21313,7 +21388,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/ritchieng/the-incredible-pytorch",
       "description": "The Incredible PyTorch: a curated list of tutorials, papers, projects, communities and more relating to PyTorch.",
       "category": "AI in Education & Courses",
-      "stars": 12669,
+      "stars": 12670,
       "forks": 2216,
       "language": null,
       "license": "MIT",
@@ -21331,7 +21406,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 862,
+      "rankOrder": 865,
       "full_name": "firmai/industry-machine-learning",
       "name": "industry-machine-learning",
       "owner": "firmai",
@@ -21359,7 +21434,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://www.sov.ai/"
     },
     {
-      "rankOrder": 863,
+      "rankOrder": 866,
       "full_name": "visenger/awesome-mlops",
       "name": "awesome-mlops",
       "owner": "visenger",
@@ -21367,8 +21442,8 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/visenger/awesome-mlops",
       "description": "A curated list of references for MLOps",
       "category": "MLOps & ML Infrastructure",
-      "stars": 14313,
-      "forks": 2140,
+      "stars": 14314,
+      "forks": 2141,
       "language": null,
       "license": null,
       "topics": [
@@ -21387,7 +21462,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": "https://ml-ops.org"
     },
     {
-      "rankOrder": 864,
+      "rankOrder": 867,
       "full_name": "eugeneyan/applied-ml",
       "name": "applied-ml",
       "owner": "eugeneyan",
@@ -21395,7 +21470,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/eugeneyan/applied-ml",
       "description": "📚 Papers & tech blogs by companies sharing their work on data science & machine learning in production.",
       "category": "MLOps & ML Infrastructure",
-      "stars": 31106,
+      "stars": 31108,
       "forks": 4065,
       "language": null,
       "license": "MIT",
@@ -21415,7 +21490,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 865,
+      "rankOrder": 868,
       "full_name": "floodsung/Deep-Learning-Papers-Reading-Roadmap",
       "name": "Deep-Learning-Papers-Reading-Roadmap",
       "owner": "floodsung",
@@ -21424,7 +21499,7 @@ window.AWESOME_REPOS_DATA = {
       "description": "Deep Learning papers reading roadmap for anyone who are eager to learn this amazing tech!",
       "category": "AI in Education & Courses",
       "stars": 39595,
-      "forks": 7220,
+      "forks": 7219,
       "language": "Python",
       "license": null,
       "topics": [
@@ -21436,7 +21511,7 @@ window.AWESOME_REPOS_DATA = {
       "homepage": null
     },
     {
-      "rankOrder": 866,
+      "rankOrder": 869,
       "full_name": "FavioVazquez/ds-cheatsheets",
       "name": "ds-cheatsheets",
       "owner": "FavioVazquez",
@@ -21444,7 +21519,7 @@ window.AWESOME_REPOS_DATA = {
       "url": "https://github.com/FavioVazquez/ds-cheatsheets",
       "description": "List of Data Science Cheatsheets to rule the world",
       "category": "AI in Education & Courses",
-      "stars": 16393,
+      "stars": 16394,
       "forks": 4005,
       "language": null,
       "license": "MIT",
